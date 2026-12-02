@@ -1,0 +1,2851 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "reviewedOn": "2026-12-03",
+  "sources": {
+    "eu-2024-1183": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2024/1183 · European Digital Identity Framework",
+        "es": "(EU) 2024/1183 · Marco europeo de identidad digital"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1183",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183"
+      }
+    },
+    "eu-2024-2977": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2024/2977 · Person identification data and attestations",
+        "es": "(EU) 2024/2977 · Datos de identificación y declaraciones de atributos"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2977",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2977"
+      }
+    },
+    "eu-2024-2979": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2024/2979 · Wallet integrity and core functions",
+        "es": "(EU) 2024/2979 · Integridad y funciones esenciales de la cartera"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2979",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2979"
+      }
+    },
+    "eu-2024-2980": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2024/2980 · Wallet ecosystem notifications",
+        "es": "(EU) 2024/2980 · Notificaciones del ecosistema de la cartera"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2980",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980"
+      }
+    },
+    "eu-2024-2981": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2024/2981 · Wallet certification",
+        "es": "(EU) 2024/2981 · Certificación de carteras"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2981",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2981"
+      }
+    },
+    "eu-2024-2982": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2024/2982 · Wallet protocols and interfaces",
+        "es": "(EU) 2024/2982 · Protocolos e interfaces de la cartera"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2982",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2982"
+      }
+    },
+    "eu-2025-846": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/846 · Cross-border identity matching",
+        "es": "(EU) 2025/846 · Correspondencia transfronteriza de identidad"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R0846",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846"
+      }
+    },
+    "eu-2025-847": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/847 · Response to wallet security breaches",
+        "es": "(EU) 2025/847 · Respuesta a violaciones de seguridad de las carteras"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R0847",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847"
+      }
+    },
+    "eu-2025-848": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/848 · Wallet-relying party registration",
+        "es": "(EU) 2025/848 · Registro de partes usuarias de la cartera"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R0848",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0848"
+      }
+    },
+    "eu-2025-849": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/849 · List of certified wallets",
+        "es": "(EU) 2025/849 · Lista de carteras certificadas"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R0849",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0849"
+      }
+    },
+    "eu-2025-1569": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/1569 · Attestations of attributes",
+        "es": "(EU) 2025/1569 · Declaraciones de atributos"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1569",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569"
+      }
+    },
+    "eu-2025-2164": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/2164 · Trusted list template",
+        "es": "(EU) 2025/2164 · Formato común de las listas de confianza"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025D2164",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025D2164"
+      }
+    },
+    "eu-2025-2527": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/2527 · Website authentication certificates",
+        "es": "(EU) 2025/2527 · Certificados de autenticación de sitios web"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R2527",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527"
+      }
+    },
+    "eu-2026-248": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2026/248 · Advanced signature and seal formats",
+        "es": "(EU) 2026/248 · Formatos de firmas y sellos avanzados"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0248",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248"
+      }
+    },
+    "eu-2026-798": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2026/798 · Remote wallet onboarding",
+        "es": "(EU) 2026/798 · Incorporación remota a la cartera"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0798",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0798"
+      }
+    },
+    "eu-2026-1730": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2026/1730 · Amendment on wallet-relying party registration",
+        "es": "(EU) 2026/1730 · Modificación del registro de partes usuarias"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1730",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1730"
+      }
+    },
+    "eu-2026-1731": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2026/1731 · Amendment on wallet standards",
+        "es": "(EU) 2026/1731 · Modificación de las normas técnicas de la cartera"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1731",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731"
+      }
+    },
+    "eu-2026-1735": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2026/1735 · Amendment on attribute attestations",
+        "es": "(EU) 2026/1735 · Modificación de las declaraciones de atributos"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1735",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735"
+      }
+    },
+    "eu-2024-1183-corrigendum": {
+      "type": "law",
+      "label": {
+        "en": "2025/90317 · Corrigendum to Regulation (EU) 2024/1183",
+        "es": "2025/90317 · Corrección de errores del Reglamento (UE) 2024/1183"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1183R(02)",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183R(02)"
+      }
+    },
+    "eu-2014-910": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 910/2014 · eIDAS, consolidated text",
+        "es": "(EU) 910/2014 · eIDAS, texto consolidado"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0910-20241018",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018"
+      }
+    },
+    "eu-2025-848-consolidated": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/848 · Consolidated text",
+        "es": "(EU) 2025/848 · Texto consolidado"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02025R0848-20260811",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02025R0848-20260811"
+      }
+    },
+    "eu-1182-71": {
+      "type": "law",
+      "label": {
+        "en": "1182/71 · Calculation of periods and time limits",
+        "es": "1182/71 · Cómputo de plazos, fechas y términos"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31971R1182",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A31971R1182"
+      }
+    },
+    "eu-commission-wallet": {
+      "type": "guidance",
+      "label": {
+        "en": "European Commission · European Digital Identity Regulation",
+        "es": "Comisión Europea · Reglamento europeo de identidad digital"
+      },
+      "url": {
+        "en": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+        "es": "https://digital-strategy.ec.europa.eu/es/policies/eudi-regulation"
+      }
+    },
+    "es-2020-6": {
+      "type": "law",
+      "label": {
+        "en": "BOE · Law 6/2020 on electronic trust services",
+        "es": "BOE · Ley 6/2020 de servicios electrónicos de confianza"
+      },
+      "url": {
+        "en": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046",
+        "es": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046"
+      }
+    },
+    "es-wallet-hearing": {
+      "type": "notice",
+      "label": {
+        "en": "Ministry for Digital Transformation · Public hearing on Spain’s wallet ecosystem",
+        "es": "Ministerio para la Transformación Digital · Audiencia sobre el ecosistema español de la cartera"
+      },
+      "url": {
+        "en": "https://digital.gob.es/ministerio/participacion-proyectos-normativos/informacion-publica/2026-09-30.html",
+        "es": "https://digital.gob.es/ministerio/participacion-proyectos-normativos/informacion-publica/2026-09-30.html"
+      }
+    },
+    "es-trust-ministry": {
+      "type": "guidance",
+      "label": {
+        "en": "Ministry for Digital Transformation · Trust service providers",
+        "es": "Ministerio para la Transformación Digital · Prestadores de servicios electrónicos de confianza"
+      },
+      "url": {
+        "en": "https://digital.gob.es/digitalizacion/servicios/servicios-electronicos-confianza/prestadores-servicios-electronicos-confianza",
+        "es": "https://digital.gob.es/digitalizacion/servicios/servicios-electronicos-confianza/prestadores-servicios-electronicos-confianza"
+      }
+    },
+    "eu-commission-digital-decade-2026": {
+      "type": "guidance",
+      "label": {
+        "en": "European Commission · State of the Digital Decade 2026",
+        "es": "Comisión Europea · Estado de la Década Digital 2026"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0156#page=58",
+        "es": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0156#page=58"
+      }
+    }
+  },
+  "events": [
+    {
+      "id": "es-trust-services-law-publication",
+      "jurisdiction": "ES",
+      "kind": "publication",
+      "date": "2020-11-12",
+      "status": "confirmed",
+      "title": {
+        "en": "Publish Spain’s Trust Services Law 6/2020",
+        "es": "Publicación de la Ley española 6/2020 de servicios de confianza"
+      },
+      "audience": {
+        "en": "Trust service providers in scope in Spain",
+        "es": "Prestadores de servicios de confianza sujetos a la ley en España"
+      },
+      "obligation": {
+        "en": "The BOE publishes the national law supplementing the EU trust service framework.",
+        "es": "El BOE publica la ley nacional que complementa el marco europeo de servicios de confianza."
+      },
+      "references": [
+        {
+          "source": "es-2020-6",
+          "article": {
+            "en": "BOE No 297",
+            "es": "BOE núm. 297"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "es-trust-services-law-entry",
+      "jurisdiction": "ES",
+      "kind": "entry-into-force",
+      "date": "2020-11-13",
+      "status": "confirmed",
+      "title": {
+        "en": "Spain’s Trust Services Law 6/2020 enters into force",
+        "es": "Entrada en vigor de la Ley española 6/2020 de servicios de confianza"
+      },
+      "audience": {
+        "en": "Trust service providers in scope in Spain",
+        "es": "Prestadores de servicios de confianza sujetos a la ley en España"
+      },
+      "obligation": {
+        "en": "The law enters into force the day after publication in the BOE.",
+        "es": "La ley entra en vigor el día siguiente al de su publicación en el BOE."
+      },
+      "references": [
+        {
+          "source": "es-2020-6",
+          "article": {
+            "en": "Final provision 7",
+            "es": "Disposición final séptima"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "es-trust-services-law-publication"
+        ],
+        "unit": "days",
+        "amount": 1
+      }
+    },
+    {
+      "id": "eu-2024-1183-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2024-04-30",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2024/1183",
+        "es": "Publicación · (EU) 2024/1183"
+      },
+      "audience": {
+        "en": "EU Member States and entities in scope",
+        "es": "Estados miembros y entidades sujetas al Reglamento"
+      },
+      "obligation": {
+        "en": "European Digital Identity Framework. The final act was published in the Official Journal.",
+        "es": "Marco europeo de identidad digital. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2024-1183-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2024-05-20",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2024/1183",
+        "es": "Entrada en vigor · (EU) 2024/1183"
+      },
+      "audience": {
+        "en": "EU Member States and entities in scope",
+        "es": "Estados miembros y entidades sujetas al Reglamento"
+      },
+      "obligation": {
+        "en": "The instrument enters into force on the twentieth day following publication.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 2",
+            "es": "Art. 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2024-1183-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-commission-wallet-acts-mandate",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2024-11-21",
+      "status": "confirmed",
+      "title": {
+        "en": "Deadline for the Commission to set initial wallet standards",
+        "es": "Vence el plazo para que la Comisión fije las normas iniciales de la cartera"
+      },
+      "audience": {
+        "en": "European Commission",
+        "es": "Comisión Europea"
+      },
+      "obligation": {
+        "en": "Set the initial implementing standards, specifications and procedures under Articles 5a(23) and 5c(6). This is the deadline in the parent act. Adoption and publication of the resulting acts are distinct milestones.",
+        "es": "Fijar las normas, especificaciones y procedimientos iniciales de los artículos 5 bis.23 y 5 quater.6. Este es el vencimiento del Reglamento de base. La adopción y la publicación de los actos resultantes son hitos distintos."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(5) · Art. 5a(23), 5c(6)",
+            "es": "Art. 1.5 · Art. 5 bis.23 y 5 quater.6"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 5a(23), 5c(6)",
+            "es": "Art. 5 bis.23 y 5 quater.6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2024-2977-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2024-12-04",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2024/2977",
+        "es": "Publicación · (EU) 2024/2977"
+      },
+      "audience": {
+        "en": "Person identification data and wallet providers",
+        "es": "Proveedores de datos de identificación y de carteras"
+      },
+      "obligation": {
+        "en": "Person identification data and attestations. The final act was published in the Official Journal.",
+        "es": "Datos de identificación y declaraciones de atributos. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2977",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2024-2979-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2024-12-04",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2024/2979",
+        "es": "Publicación · (EU) 2024/2979"
+      },
+      "audience": {
+        "en": "Wallet providers and Member States",
+        "es": "Proveedores de carteras y Estados miembros"
+      },
+      "obligation": {
+        "en": "Wallet integrity and core functions. The final act was published in the Official Journal.",
+        "es": "Integridad y funciones esenciales de la cartera. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2979",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2024-2980-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2024-12-04",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2024/2980",
+        "es": "Publicación · (EU) 2024/2980"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Wallet ecosystem notifications. The final act was published in the Official Journal.",
+        "es": "Notificaciones del ecosistema de la cartera. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2980",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2024-2981-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2024-12-04",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2024/2981",
+        "es": "Publicación · (EU) 2024/2981"
+      },
+      "audience": {
+        "en": "Member States, certification bodies and wallet providers",
+        "es": "Estados miembros, organismos de certificación y proveedores de carteras"
+      },
+      "obligation": {
+        "en": "Wallet certification. The final act was published in the Official Journal.",
+        "es": "Certificación de carteras. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2981",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2024-2982-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2024-12-04",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2024/2982",
+        "es": "Publicación · (EU) 2024/2982"
+      },
+      "audience": {
+        "en": "Wallet providers and Member States",
+        "es": "Proveedores de carteras y Estados miembros"
+      },
+      "obligation": {
+        "en": "Wallet protocols and interfaces. The final act was published in the Official Journal.",
+        "es": "Protocolos e interfaces de la cartera. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2982",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2024-2977-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2024-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2024/2977",
+        "es": "Entrada en vigor · (EU) 2024/2977"
+      },
+      "audience": {
+        "en": "Person identification data and wallet providers",
+        "es": "Proveedores de datos de identificación y de carteras"
+      },
+      "obligation": {
+        "en": "The instrument enters into force on the twentieth day following publication.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2977",
+          "article": {
+            "en": "Art. 6",
+            "es": "Art. 6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2024-2977-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2024-2979-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2024-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2024/2979",
+        "es": "Entrada en vigor · (EU) 2024/2979"
+      },
+      "audience": {
+        "en": "Wallet providers and Member States",
+        "es": "Proveedores de carteras y Estados miembros"
+      },
+      "obligation": {
+        "en": "The instrument enters into force on the twentieth day following publication.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2979",
+          "article": {
+            "en": "Art. 15",
+            "es": "Art. 15"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2024-2979-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2024-2980-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2024-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2024/2980",
+        "es": "Entrada en vigor · (EU) 2024/2980"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "The instrument enters into force on the twentieth day following publication.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2980",
+          "article": {
+            "en": "Art. 6",
+            "es": "Art. 6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2024-2980-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2024-2981-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2024-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2024/2981",
+        "es": "Entrada en vigor · (EU) 2024/2981"
+      },
+      "audience": {
+        "en": "Member States, certification bodies and wallet providers",
+        "es": "Estados miembros, organismos de certificación y proveedores de carteras"
+      },
+      "obligation": {
+        "en": "The instrument enters into force on the twentieth day following publication.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2981",
+          "article": {
+            "en": "Art. 22",
+            "es": "Art. 22"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2024-2981-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2024-2982-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2024-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2024/2982",
+        "es": "Entrada en vigor · (EU) 2024/2982"
+      },
+      "audience": {
+        "en": "Wallet providers and Member States",
+        "es": "Proveedores de carteras y Estados miembros"
+      },
+      "obligation": {
+        "en": "The instrument enters into force on the twentieth day following publication.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación."
+      },
+      "references": [
+        {
+          "source": "eu-2024-2982",
+          "article": {
+            "en": "Art. 8",
+            "es": "Art. 8"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2024-2982-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-eidas-corrigendum-2025-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-04-09",
+      "status": "confirmed",
+      "title": {
+        "en": "Publish the April 2025 eIDAS corrigendum",
+        "es": "Publicación de la corrección de errores de eIDAS de abril de 2025"
+      },
+      "audience": {
+        "en": "Readers of Regulation (EU) 2024/1183",
+        "es": "Lectores del Reglamento (UE) 2024/1183"
+      },
+      "obligation": {
+        "en": "The Official Journal published a corrigendum to the amending regulation; the wallet deadline clauses tracked here retain their original reference periods.",
+        "es": "El Diario Oficial publicó una corrección del Reglamento modificativo. Los plazos de la cartera recogidos aquí conservan sus períodos de referencia originales."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183-corrigendum",
+          "article": {
+            "en": "Official Journal L, 2025/90317",
+            "es": "DO L, 2025/90317"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2025-846-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-05-07",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/846",
+        "es": "Publicación · (EU) 2025/846"
+      },
+      "audience": {
+        "en": "Member States and relying parties",
+        "es": "Estados miembros y partes usuarias"
+      },
+      "obligation": {
+        "en": "Cross-border identity matching. The final act was published in the Official Journal.",
+        "es": "Correspondencia transfronteriza de identidad. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-846",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2025-847-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-05-07",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/847",
+        "es": "Publicación · (EU) 2025/847"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Response to wallet security breaches. The final act was published in the Official Journal.",
+        "es": "Respuesta a violaciones de seguridad de las carteras. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-847",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2025-848-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-05-07",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/848",
+        "es": "Publicación · (EU) 2025/848"
+      },
+      "audience": {
+        "en": "Member States, registrars and wallet-relying parties",
+        "es": "Estados miembros, responsables del registro y partes usuarias de la cartera"
+      },
+      "obligation": {
+        "en": "Wallet-relying party registration. The final act was published in the Official Journal.",
+        "es": "Registro de partes usuarias de la cartera. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-848",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2025-849-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-05-07",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/849",
+        "es": "Publicación · (EU) 2025/849"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "List of certified wallets. The final act was published in the Official Journal.",
+        "es": "Lista de carteras certificadas. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-849",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2025-846-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2025-05-27",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/846",
+        "es": "Entrada en vigor · (EU) 2025/846"
+      },
+      "audience": {
+        "en": "Member States and relying parties",
+        "es": "Estados miembros y partes usuarias"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2025-846",
+          "article": {
+            "en": "Art. 6",
+            "es": "Art. 6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2025-846-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2025-847-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2025-05-27",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/847",
+        "es": "Entrada en vigor · (EU) 2025/847"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2025-847",
+          "article": {
+            "en": "Art. 11",
+            "es": "Art. 11"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2025-847-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2025-848-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2025-05-27",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/848",
+        "es": "Entrada en vigor · (EU) 2025/848"
+      },
+      "audience": {
+        "en": "Member States, registrars and wallet-relying parties",
+        "es": "Estados miembros, responsables del registro y partes usuarias de la cartera"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2025-848",
+          "article": {
+            "en": "Art. 11",
+            "es": "Art. 11"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2025-848-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2025-849-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2025-05-27",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/849",
+        "es": "Entrada en vigor · (EU) 2025/849"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "The instrument enters into force on the twentieth day following publication.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación."
+      },
+      "references": [
+        {
+          "source": "eu-2025-849",
+          "article": {
+            "en": "Art. 4",
+            "es": "Art. 4"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2025-849-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2025-1569-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-07-30",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/1569",
+        "es": "Publicación · (EU) 2025/1569"
+      },
+      "audience": {
+        "en": "Member States, Commission and attestation providers",
+        "es": "Estados miembros, Comisión y proveedores de declaraciones"
+      },
+      "obligation": {
+        "en": "Attestations of attributes. The final act was published in the Official Journal.",
+        "es": "Declaraciones de atributos. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1569",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2025-1569-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2025-08-19",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/1569",
+        "es": "Entrada en vigor · (EU) 2025/1569"
+      },
+      "audience": {
+        "en": "Member States, Commission and attestation providers",
+        "es": "Estados miembros, Comisión y proveedores de declaraciones"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1569",
+          "article": {
+            "en": "Art. 11",
+            "es": "Art. 11"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2025-1569-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2025-2164-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-10-28",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/2164",
+        "es": "Publicación · (EU) 2025/2164"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Trusted list template. The final act was published in the Official Journal.",
+        "es": "Formato común de las listas de confianza. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-2164",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2025-2164-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2025-11-17",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/2164",
+        "es": "Entrada en vigor · (EU) 2025/2164"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2025-2164",
+          "article": {
+            "en": "Art. 2",
+            "es": "Art. 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2025-2164-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2025-2527-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-12-17",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/2527",
+        "es": "Publicación · (EU) 2025/2527"
+      },
+      "audience": {
+        "en": "Issuers of qualified website authentication certificates",
+        "es": "Emisores de certificados cualificados de autenticación de sitios web"
+      },
+      "obligation": {
+        "en": "Website authentication certificates. The final act was published in the Official Journal.",
+        "es": "Certificados de autenticación de sitios web. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-2527",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2025-2527-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2026-01-06",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/2527",
+        "es": "Entrada en vigor · (EU) 2025/2527"
+      },
+      "audience": {
+        "en": "Issuers of qualified website authentication certificates",
+        "es": "Emisores de certificados cualificados de autenticación de sitios web"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2025-2527",
+          "article": {
+            "en": "Art. 2",
+            "es": "Art. 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2025-2527-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2026-248-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2026-02-03",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2026/248",
+        "es": "Publicación · (EU) 2026/248"
+      },
+      "audience": {
+        "en": "Member States and public sector bodies",
+        "es": "Estados miembros y organismos del sector público"
+      },
+      "obligation": {
+        "en": "Advanced signature and seal formats. The final act was published in the Official Journal.",
+        "es": "Formatos de firmas y sellos avanzados. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2026-248",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2026-248-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2026-02-23",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2026/248",
+        "es": "Entrada en vigor · (EU) 2026/248"
+      },
+      "audience": {
+        "en": "Member States and public sector bodies",
+        "es": "Estados miembros y organismos del sector público"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2026-248",
+          "article": {
+            "en": "Art. 6",
+            "es": "Art. 6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2026-248-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2026-798-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2026-04-08",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2026/798",
+        "es": "Publicación · (EU) 2026/798"
+      },
+      "audience": {
+        "en": "Wallet providers and Member States",
+        "es": "Proveedores de carteras y Estados miembros"
+      },
+      "obligation": {
+        "en": "Remote wallet onboarding. The final act was published in the Official Journal.",
+        "es": "Incorporación remota a la cartera. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2026-798",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2026-798-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2026-04-28",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2026/798",
+        "es": "Entrada en vigor · (EU) 2026/798"
+      },
+      "audience": {
+        "en": "Wallet providers and Member States",
+        "es": "Proveedores de carteras y Estados miembros"
+      },
+      "obligation": {
+        "en": "The instrument enters into force on the twentieth day following publication.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación."
+      },
+      "references": [
+        {
+          "source": "eu-2026-798",
+          "article": {
+            "en": "Art. 2",
+            "es": "Art. 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2026-798-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-trusted-list-format-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2026-04-29",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply the updated trusted list template",
+        "es": "Aplicar el formato actualizado de listas de confianza"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Apply the amended Annex I to Implementing Decision (EU) 2015/1505 for national trusted lists, including the updated reference standard.",
+        "es": "Aplicar el anexo I modificado de la Decisión de Ejecución (UE) 2015/1505 para las listas nacionales de confianza, incluida la norma de referencia actualizada."
+      },
+      "references": [
+        {
+          "source": "eu-2025-2164",
+          "article": {
+            "en": "Arts. 1–2 and Annex",
+            "es": "Arts. 1–2 y anexo"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-wallet-security-reporting-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2026-05-07",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply the wallet security incident reporting channel",
+        "es": "Aplicar el canal de notificación de incidentes de la cartera"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Use CIRAS or an equivalent agreed system to send the wallet incident information specified in Article 10 to the Commission and national single points of contact.",
+        "es": "Utilizar CIRAS o un sistema equivalente acordado para remitir la información sobre incidentes indicada en el artículo 10 a la Comisión y los puntos de contacto únicos nacionales."
+      },
+      "references": [
+        {
+          "source": "eu-2025-847",
+          "article": {
+            "en": "Arts. 10–11",
+            "es": "Arts. 10–11"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-commission-eidas-review-report",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2026-05-21",
+      "status": "confirmed",
+      "title": {
+        "en": "Submit the Commission review of eIDAS implementation",
+        "es": "Presentar el informe de la Comisión sobre la aplicación de eIDAS"
+      },
+      "audience": {
+        "en": "European Commission",
+        "es": "Comisión Europea"
+      },
+      "obligation": {
+        "en": "Report to the European Parliament and the Council on the application of the Regulation.",
+        "es": "Informar al Parlamento Europeo y al Consejo sobre la aplicación del Reglamento."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(50) · Art. 49(1)",
+            "es": "Art. 1.50 · Art. 49.1"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 49(1)",
+            "es": "Art. 49.1"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-legacy-signature-certificates-transition-end",
+      "jurisdiction": "EU",
+      "kind": "transition-end",
+      "date": "2026-05-21",
+      "status": "confirmed",
+      "title": {
+        "en": "End of the transition for legacy qualified signature certificates",
+        "es": "Fin de la transición de los certificados cualificados de firma anteriores"
+      },
+      "audience": {
+        "en": "Certificate issuers and holders of legacy qualified certificates",
+        "es": "Emisores y titulares de certificados cualificados anteriores"
+      },
+      "obligation": {
+        "en": "Ends the transitional recognition of qualified signature certificates issued to natural persons under Directive 1999/93/EC.",
+        "es": "Finaliza el reconocimiento transitorio de los certificados cualificados de firma expedidos a personas físicas conforme a la Directiva 1999/93/CE."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(51) · Art. 51(2)",
+            "es": "Art. 1.51 · Art. 51.2"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 51(2)",
+            "es": "Art. 51.2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-qualified-provider-conformity-report",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2026-05-21",
+      "status": "confirmed",
+      "title": {
+        "en": "Submit the transitional qualified provider conformity report",
+        "es": "Presentar el informe transitorio de conformidad de prestadores cualificados"
+      },
+      "audience": {
+        "en": "Trust service providers granted qualified status before 20 May 2024",
+        "es": "Prestadores de servicios de confianza cualificados antes del 20 de mayo de 2024"
+      },
+      "obligation": {
+        "en": "Submit a conformity assessment report for Article 24(1), (1a) and (1b) to the supervisory body as soon as possible and by this date.",
+        "es": "Presentar al organismo de supervisión, cuanto antes y a más tardar en esta fecha, el informe de evaluación de la conformidad con el artículo 24.1, 1 bis y 1 ter."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(51) · Art. 51(4)",
+            "es": "Art. 1.51 · Art. 51.4"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 51(4)",
+            "es": "Art. 51.4"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-remote-device-management-transition-end",
+      "jurisdiction": "EU",
+      "kind": "transition-end",
+      "date": "2026-05-21",
+      "status": "confirmed",
+      "title": {
+        "en": "End of the remote signature and seal device management transition",
+        "es": "Fin de la transición para la gestión remota de dispositivos de firma y sello"
+      },
+      "audience": {
+        "en": "Qualified trust service providers",
+        "es": "Prestadores cualificados de servicios de confianza"
+      },
+      "obligation": {
+        "en": "Ends the exception allowing qualified trust service providers to manage remote qualified signature and seal devices without qualified status for those management services.",
+        "es": "Finaliza la excepción que permitía a prestadores cualificados gestionar dispositivos cualificados remotos de firma y sello sin cualificación para esos servicios de gestión."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(51) · Art. 51(3)",
+            "es": "Art. 1.51 · Art. 51.3"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 51(3)",
+            "es": "Art. 51.3"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2026-1730-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2026-07-22",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2026/1730",
+        "es": "Publicación · (EU) 2026/1730"
+      },
+      "audience": {
+        "en": "Member States, registrars and certificate providers",
+        "es": "Estados miembros, responsables del registro y proveedores de certificados"
+      },
+      "obligation": {
+        "en": "Amendment on wallet-relying party registration. The final act was published in the Official Journal.",
+        "es": "Modificación del registro de partes usuarias. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2026-1730",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2026-1731-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2026-07-22",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2026/1731",
+        "es": "Publicación · (EU) 2026/1731"
+      },
+      "audience": {
+        "en": "Wallet providers and Member States",
+        "es": "Proveedores de carteras y Estados miembros"
+      },
+      "obligation": {
+        "en": "Amendment on wallet standards. The final act was published in the Official Journal.",
+        "es": "Modificación de las normas técnicas de la cartera. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2026-1731",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2026-1735-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2026-07-22",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2026/1735",
+        "es": "Publicación · (EU) 2026/1735"
+      },
+      "audience": {
+        "en": "Member States, authentic sources and attestation providers",
+        "es": "Estados miembros, fuentes auténticas y proveedores de declaraciones"
+      },
+      "obligation": {
+        "en": "Amendment on attribute attestations. The final act was published in the Official Journal.",
+        "es": "Modificación de las declaraciones de atributos. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2026-1735",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2026-1730-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2026-08-11",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2026/1730",
+        "es": "Entrada en vigor · (EU) 2026/1730"
+      },
+      "audience": {
+        "en": "Member States, registrars and certificate providers",
+        "es": "Estados miembros, responsables del registro y proveedores de certificados"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2026-1730",
+          "article": {
+            "en": "Art. 2",
+            "es": "Art. 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2026-1730-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2026-1731-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2026-08-11",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2026/1731",
+        "es": "Entrada en vigor · (EU) 2026/1731"
+      },
+      "audience": {
+        "en": "Wallet providers and Member States",
+        "es": "Proveedores de carteras y Estados miembros"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2026-1731",
+          "article": {
+            "en": "Art. 5",
+            "es": "Art. 5"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2026-1731-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-2026-1735-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2026-08-11",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2026/1735",
+        "es": "Entrada en vigor · (EU) 2026/1735"
+      },
+      "audience": {
+        "en": "Member States, authentic sources and attestation providers",
+        "es": "Estados miembros, fuentes auténticas y proveedores de declaraciones"
+      },
+      "obligation": {
+        "en": "The instrument enters into force. Specific provisions or the amended instrument have a separate application date.",
+        "es": "El instrumento entra en vigor. Algunas disposiciones o el instrumento modificado tienen una fecha de aplicación distinta."
+      },
+      "references": [
+        {
+          "source": "eu-2026-1735",
+          "article": {
+            "en": "Art. 2",
+            "es": "Art. 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2026-1735-publication"
+        ],
+        "unit": "days",
+        "amount": 20
+      }
+    },
+    {
+      "id": "eu-attribute-attestation-partial-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2026-08-19",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply the authentic-source and attestation catalogue rules",
+        "es": "Aplicar las reglas sobre fuentes auténticas y catálogos de atributos"
+      },
+      "audience": {
+        "en": "Member States, Commission and attestation providers",
+        "es": "Estados miembros, Comisión y proveedores de declaraciones"
+      },
+      "obligation": {
+        "en": "Articles 6–9 on notified public bodies, the catalogues and attribute verification apply. The 2026 amendment gives the new requirements for verification mechanisms and signed results their own application date.",
+        "es": "Se aplican los artículos 6 a 9, sobre los organismos públicos notificados, los catálogos y la verificación de atributos. La modificación de 2026 fija otra fecha para los requisitos nuevos del mecanismo de verificación y de la firma de resultados."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1569",
+          "article": {
+            "en": "Arts. 6–9, 11",
+            "es": "Arts. 6–9, 11"
+          }
+        },
+        {
+          "source": "eu-2026-1735",
+          "article": {
+            "en": "Arts. 1(3), 2",
+            "es": "Arts. 1.3 y 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "es-wallet-hearing-close",
+      "jurisdiction": "ES",
+      "kind": "consultation",
+      "date": "2026-10-13",
+      "status": "confirmed",
+      "title": {
+        "en": "Close of Spain’s wallet draft public hearing",
+        "es": "Cierre de la audiencia del proyecto español sobre la cartera"
+      },
+      "audience": {
+        "en": "People and organisations wishing to comment",
+        "es": "Personas y entidades interesadas en presentar observaciones"
+      },
+      "obligation": {
+        "en": "The ministry accepted comments until 13 October 2026. This is the date for public participation in the draft decree process. The ministry published the notice on 1 October 2026 and opened the hearing on 2 October.",
+        "es": "El Ministerio admitió observaciones hasta el 13 de octubre de 2026. Es el plazo de participación pública en la tramitación del proyecto de real decreto. El Ministerio publicó el anuncio el 1 de octubre de 2026 y abrió la audiencia el 2 de octubre."
+      },
+      "references": [
+        {
+          "source": "es-wallet-hearing",
+          "article": {
+            "en": "Deadline section; Law 50/1997, Art. 27(6)",
+            "es": "Apartado «Plazo»; Ley 50/1997, art. 27.6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-authentic-source-verification",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2026-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Enable verification against public authentic sources",
+        "es": "Habilitar la verificación en fuentes auténticas públicas"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Enable qualified providers of electronic attestations to verify at least the Annex VI attributes that rely on public-sector authentic sources, at the user's request. The 24-month period uses the same original entry-into-force dates as wallet provision.",
+        "es": "Permitir que los prestadores cualificados de declaraciones verifiquen electrónicamente, a petición del usuario, al menos los atributos del anexo VI que dependan de fuentes auténticas del sector público. Los 24 meses se cuentan desde la misma entrada en vigor que para la provisión de carteras."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(46) · Art. 45e(1)",
+            "es": "Art. 1.46 · Art. 45 sexies.1"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 45e(1)",
+            "es": "Art. 45 sexies.1"
+          }
+        },
+        {
+          "source": "eu-2025-1569",
+          "article": {
+            "en": "Art. 9",
+            "es": "Art. 9"
+          }
+        },
+        {
+          "source": "eu-2024-2977",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2979",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2980",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2981",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2982",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-1182-71",
+          "article": {
+            "en": "Arts. 2–3",
+            "es": "Arts. 2–3"
+          }
+        },
+        {
+          "source": "eu-commission-wallet",
+          "article": {
+            "en": "End-of-2026 overview",
+            "es": "Resumen de finales de 2026"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2024-2977-entry",
+          "eu-2024-2979-entry",
+          "eu-2024-2980-entry",
+          "eu-2024-2981-entry",
+          "eu-2024-2982-entry"
+        ],
+        "unit": "months",
+        "amount": 24
+      }
+    },
+    {
+      "id": "eu-cross-border-matching-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2026-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply cross-border identity matching rules",
+        "es": "Aplicar las reglas de correspondencia transfronteriza de identidad"
+      },
+      "audience": {
+        "en": "Member States and relying parties",
+        "es": "Estados miembros y partes usuarias"
+      },
+      "obligation": {
+        "en": "Apply rules for matching natural persons’ identity when they access online services across borders, including procedures for unequivocal matching and handling unresolved attempts.",
+        "es": "Aplicar las reglas de correspondencia de identidad de personas físicas en el acceso transfronterizo a servicios en línea, incluidos los procedimientos de correspondencia inequívoca y la gestión de intentos sin resolver."
+      },
+      "references": [
+        {
+          "source": "eu-2025-846",
+          "article": {
+            "en": "Arts. 1, 3–6",
+            "es": "Arts. 1, 3–6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-relying-party-registration-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2026-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply wallet-relying party registration rules",
+        "es": "Aplicar las reglas de registro de partes usuarias de la cartera"
+      },
+      "audience": {
+        "en": "Member States, registrars and wallet-relying parties",
+        "es": "Estados miembros, responsables del registro y partes usuarias de la cartera"
+      },
+      "obligation": {
+        "en": "Apply the requirements for registering wallet-relying parties and issuing access and, where applicable, registration certificates. Article 11 retains the application date after the standards amendment.",
+        "es": "Aplicar los requisitos de registro de las partes usuarias de la cartera y de emisión de certificados de acceso y, cuando proceda, de registro. El artículo 11 conserva la fecha de aplicación tras la modificación técnica."
+      },
+      "references": [
+        {
+          "source": "eu-2025-848",
+          "article": {
+            "en": "Arts. 1, 3–8, 11",
+            "es": "Arts. 1, 3–8, 11"
+          }
+        },
+        {
+          "source": "eu-2026-1730",
+          "article": {
+            "en": "Arts. 1–2",
+            "es": "Arts. 1–2"
+          }
+        },
+        {
+          "source": "eu-2025-848-consolidated",
+          "article": {
+            "en": "Art. 11",
+            "es": "Art. 11"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-wallet-provision",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2026-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Make at least one EU Digital Identity Wallet available",
+        "es": "Ofrecer al menos una cartera europea de identidad digital"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Each Member State must provide at least one wallet within 24 months of the original implementing acts under Articles 5a(23) and 5c(6). The displayed date is the calendar anniversary of their entry into force.",
+        "es": "Cada Estado miembro debe proporcionar al menos una cartera en los 24 meses siguientes a la entrada en vigor de los actos iniciales de los artículos 5 bis.23 y 5 quater.6. Se muestra el aniversario en el calendario."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(5) · Art. 5a(1)",
+            "es": "Art. 1.5 · Art. 5 bis.1"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 5a(1)",
+            "es": "Art. 5 bis.1"
+          }
+        },
+        {
+          "source": "eu-2024-2977",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2979",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2980",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2981",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2982",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-1182-71",
+          "article": {
+            "en": "Arts. 2–3",
+            "es": "Arts. 2–3"
+          }
+        },
+        {
+          "source": "eu-commission-wallet",
+          "article": {
+            "en": "End-of-2026 overview",
+            "es": "Resumen de finales de 2026"
+          }
+        },
+        {
+          "source": "eu-commission-digital-decade-2026",
+          "article": {
+            "en": "SWD(2026) 156, Section 16, p. 58 (English)",
+            "es": "SWD(2026) 156, apartado 16, p. 58 (en inglés)"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2024-2977-entry",
+          "eu-2024-2979-entry",
+          "eu-2024-2980-entry",
+          "eu-2024-2981-entry",
+          "eu-2024-2982-entry"
+        ],
+        "unit": "months",
+        "amount": 24
+      }
+    },
+    {
+      "id": "eu-attribute-verification-amendment-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2027-01-01",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply new rules for verifying attributes",
+        "es": "Aplicar las nuevas reglas de verificación de atributos"
+      },
+      "audience": {
+        "en": "Public bodies responsible for authentic sources and designated intermediaries",
+        "es": "Organismos públicos responsables de fuentes auténticas e intermediarios designados"
+      },
+      "obligation": {
+        "en": "Apply the amended specifications for verification mechanisms and for signing or sealing verification results under Article 9 of Implementing Regulation (EU) 2025/1569.",
+        "es": "Aplicar las especificaciones modificadas de los mecanismos de verificación y de firma o sellado de resultados del artículo 9 del Reglamento de Ejecución (UE) 2025/1569."
+      },
+      "references": [
+        {
+          "source": "eu-2026-1735",
+          "article": {
+            "en": "Arts. 1(3), 2 and Annex III",
+            "es": "Arts. 1.3 y 2 y anexo III"
+          }
+        },
+        {
+          "source": "eu-2025-1569",
+          "article": {
+            "en": "Art. 9",
+            "es": "Art. 9"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-qwac-standards-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2027-01-06",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply reference standards for qualified website certificates",
+        "es": "Aplicar las normas de referencia para certificados cualificados de sitios web"
+      },
+      "audience": {
+        "en": "Issuers of qualified website authentication certificates",
+        "es": "Emisores de certificados cualificados de autenticación de sitios web"
+      },
+      "obligation": {
+        "en": "Apply the reference standards and adaptations for qualified website authentication certificates under Article 45(1) of eIDAS.",
+        "es": "Aplicar las normas de referencia y adaptaciones para certificados cualificados de autenticación de sitios web del artículo 45.1 de eIDAS."
+      },
+      "references": [
+        {
+          "source": "eu-2025-2527",
+          "article": {
+            "en": "Arts. 1–2 and Annex",
+            "es": "Arts. 1–2 y anexo"
+          }
+        },
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(44)",
+            "es": "Art. 1.44"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 45(1)",
+            "es": "Art. 45.1"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "es-trust-provider-activity-report-2027",
+      "jurisdiction": "ES",
+      "kind": "deadline",
+      "date": "2027-02-01",
+      "status": "confirmed",
+      "title": {
+        "en": "Annual activity reporting date for qualified trust providers in Spain",
+        "es": "Fecha anual del informe de actividad de prestadores cualificados en España"
+      },
+      "audience": {
+        "en": "Qualified trust service providers supervised in Spain",
+        "es": "Prestadores cualificados de servicios de confianza supervisados en España"
+      },
+      "obligation": {
+        "en": "Article 17(3) sets 1 February as the annual reporting date for the preceding calendar year's activity. This entry concerns 2026 activity. Article 18(4)(d) phrases the related infringement as failure to submit before 1 February. The date shown is the statutory reference in Article 17(3).",
+        "es": "El artículo 17.3 fija el 1 de febrero como fecha anual de remisión de la actividad del año civil anterior. Esta ficha corresponde a la actividad de 2026. El artículo 18.4.d) describe la infracción asociada en términos de remisión antes del 1 de febrero. Se muestra la referencia del artículo 17.3."
+      },
+      "references": [
+        {
+          "source": "es-2020-6",
+          "article": {
+            "en": "Arts. 17(3), 18(4)(d)",
+            "es": "Arts. 17.3 y 18.4.d)"
+          }
+        },
+        {
+          "source": "es-trust-ministry",
+          "article": {
+            "en": "Supervisory authority",
+            "es": "Órgano de supervisión"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-public-signature-format-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2027-02-23",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply recognition rules for advanced signature and seal formats",
+        "es": "Aplicar las reglas de reconocimiento de formatos de firma y sello avanzados"
+      },
+      "audience": {
+        "en": "Member States and public sector bodies",
+        "es": "Estados miembros y organismos del sector público"
+      },
+      "obligation": {
+        "en": "The recognition rules for specified advanced electronic signature and seal formats in Articles 1(1) and 3(1) start to apply.",
+        "es": "Comienzan a aplicarse las reglas de reconocimiento de los formatos de firma y sello electrónicos avanzados de los artículos 1.1 y 3.1."
+      },
+      "references": [
+        {
+          "source": "eu-2026-248",
+          "article": {
+            "en": "Arts. 1(1), 3(1), 6",
+            "es": "Arts. 1.1, 3.1 y 6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-legacy-signature-devices-transition-end",
+      "jurisdiction": "EU",
+      "kind": "transition-end",
+      "date": "2027-05-21",
+      "status": "confirmed",
+      "title": {
+        "en": "End of the transition for legacy secure signature creation devices",
+        "es": "Fin de la transición de los dispositivos seguros de creación de firma anteriores"
+      },
+      "audience": {
+        "en": "Legacy secure signature creation device providers and users",
+        "es": "Proveedores y usuarios de dispositivos seguros de creación de firma anteriores"
+      },
+      "obligation": {
+        "en": "Ends the transitional treatment as qualified for secure signature creation devices assessed under Article 3(4) of Directive 1999/93/EC.",
+        "es": "Finaliza el reconocimiento transitorio como cualificados de los dispositivos seguros de creación de firma evaluados conforme al artículo 3.4 de la Directiva 1999/93/CE."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(51) · Art. 51(1)",
+            "es": "Art. 1.51 · Art. 51.1"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 51(1)",
+            "es": "Art. 51.1"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-private-wallet-acceptance",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2027-12-24",
+      "status": "confirmed",
+      "title": {
+        "en": "Accept the wallet in covered private services",
+        "es": "Aceptar la cartera en los servicios privados sujetos a la obligación"
+      },
+      "audience": {
+        "en": "Private relying parties subject to strong user authentication",
+        "es": "Partes usuarias privadas sujetas a autenticación reforzada de usuarios"
+      },
+      "obligation": {
+        "en": "Where law or contract requires strong user authentication for online identification, covered private relying parties must also accept the wallet upon the user's voluntary request. Microenterprises and small enterprises are exempt. The displayed date is the 36-month calendar anniversary.",
+        "es": "Si la ley o un contrato exige autenticación reforzada para la identificación en línea, las partes usuarias privadas incluidas deben aceptar también la cartera a petición voluntaria del usuario. Se exceptúan las microempresas y pequeñas empresas. Se muestra el aniversario de 36 meses."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(5) · Art. 5f(2)",
+            "es": "Art. 1.5 · Art. 5 septies.2"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 5f(2)",
+            "es": "Art. 5 septies.2"
+          }
+        },
+        {
+          "source": "eu-2024-2977",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2979",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2980",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2981",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-2024-2982",
+          "article": {
+            "en": "Entry into force",
+            "es": "Entrada en vigor"
+          }
+        },
+        {
+          "source": "eu-1182-71",
+          "article": {
+            "en": "Arts. 2–3",
+            "es": "Arts. 2–3"
+          }
+        },
+        {
+          "source": "eu-commission-wallet",
+          "article": {
+            "en": "End-of-2026 overview",
+            "es": "Resumen de finales de 2026"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z",
+      "basis": {
+        "type": "calculated",
+        "anchors": [
+          "eu-2024-2977-entry",
+          "eu-2024-2979-entry",
+          "eu-2024-2980-entry",
+          "eu-2024-2981-entry",
+          "eu-2024-2982-entry"
+        ],
+        "unit": "months",
+        "amount": 36
+      }
+    },
+    {
+      "id": "eu-wallet-portrait-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2028-08-11",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply the new portrait requirements for wallet identity data",
+        "es": "Aplicar los requisitos sobre el retrato en los datos de identificación de la cartera"
+      },
+      "audience": {
+        "en": "Member States and person identification data providers",
+        "es": "Estados miembros y proveedores de datos de identificación"
+      },
+      "obligation": {
+        "en": "The new Annex I entry for the user's portrait applies. Member States may provide users an opt-out from inclusion of the portrait.",
+        "es": "Se aplica la nueva entrada del anexo I relativa al retrato del usuario. Los Estados miembros pueden permitir al usuario rechazar su inclusión."
+      },
+      "references": [
+        {
+          "source": "eu-2026-1731",
+          "article": {
+            "en": "Annex I, Annex I replacement for (EU) 2024/2977",
+            "es": "Anexo I, sustitución del anexo I del Reglamento (UE) 2024/2977"
+          }
+        },
+        {
+          "source": "eu-2024-2977",
+          "article": {
+            "en": "Annex I",
+            "es": "Anexo I"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-wallet-registration-cert-validation-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2028-08-11",
+      "status": "confirmed",
+      "title": {
+        "en": "Validate wallet-relying party registration certificates",
+        "es": "Validar los certificados de registro de partes usuarias de la cartera"
+      },
+      "audience": {
+        "en": "Wallet providers and wallet units",
+        "es": "Proveedores y unidades de cartera"
+      },
+      "obligation": {
+        "en": "The requirement for wallet units to authenticate and validate wallet-relying party registration certificates starts to apply under Article 3(4) of Implementing Regulation (EU) 2024/2982 as amended.",
+        "es": "Comienza a aplicarse el requisito de autenticar y validar en las unidades de cartera los certificados de registro de partes usuarias conforme al artículo 3.4 del Reglamento de Ejecución (UE) 2024/2982 modificado."
+      },
+      "references": [
+        {
+          "source": "eu-2026-1731",
+          "article": {
+            "en": "Art. 4(2)(d) and (5)",
+            "es": "Art. 4.2.d) y 4.5"
+          }
+        },
+        {
+          "source": "eu-2024-2982",
+          "article": {
+            "en": "Arts. 3(4), 8",
+            "es": "Arts. 3.4 y 8"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-commission-progress-report-2030",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2030-05-21",
+      "status": "confirmed",
+      "title": {
+        "en": "Submit the Commission report on progress towards eIDAS objectives",
+        "es": "Presentar el informe de la Comisión sobre los avances en los objetivos de eIDAS"
+      },
+      "audience": {
+        "en": "European Commission",
+        "es": "Comisión Europea"
+      },
+      "obligation": {
+        "en": "Report to the Parliament and Council by this date and every four years thereafter. This entry covers the first occurrence.",
+        "es": "Presentar un informe al Parlamento y al Consejo a más tardar en esta fecha y posteriormente cada cuatro años. Esta ficha corresponde al primer vencimiento."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(50) · Art. 49(3)",
+            "es": "Art. 1.50 · Art. 49.3"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 49(3)",
+            "es": "Art. 49.3"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:19:45Z"
+    }
+  ],
+  "uncertainties": [
+    {
+      "id": "es-wallet-decree",
+      "jurisdiction": "ES",
+      "status": "draft",
+      "title": {
+        "en": "Spain’s national wallet governance decree",
+        "es": "Real decreto de gobernanza de la cartera en España"
+      },
+      "audience": {
+        "en": "Spanish competent authorities and wallet ecosystem participants",
+        "es": "Autoridades competentes y participantes del ecosistema de la cartera en España"
+      },
+      "obligation": {
+        "en": "The ministry published a draft for hearing. The review did not identify a final BOE publication with an entry-into-force date. The EU wallet provision deadline also applies to Spain.",
+        "es": "El Ministerio publicó un proyecto en audiencia. La revisión no localizó una publicación definitiva en el BOE con fecha de entrada en vigor. El plazo europeo de provisión de la cartera también se aplica a España."
+      },
+      "references": [
+        {
+          "source": "es-wallet-hearing",
+          "article": {
+            "en": "Objectives of the instrument",
+            "es": "Objetivos de la norma"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "eu-public-wallet-acceptance",
+      "jurisdiction": "EU",
+      "status": "conditional",
+      "title": {
+        "en": "Wallet acceptance in public online services",
+        "es": "Aceptación de la cartera en servicios públicos en línea"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Article 5f(1) requires acceptance of compliant wallets where Member States require electronic identification and authentication for access to a public online service. It supplies no separate fixed calendar date.",
+        "es": "El artículo 5 septies.1 exige aceptar las carteras conformes cuando un Estado miembro requiera identificación y autenticación electrónicas para acceder a un servicio público en línea. El apartado no fija una fecha propia."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(5) · Art. 5f(1)",
+            "es": "Art. 1.5 · Art. 5 septies.1"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 5f(1)",
+            "es": "Art. 5 septies.1"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "eu-very-large-platform-wallet-acceptance",
+      "jurisdiction": "EU",
+      "status": "conditional",
+      "title": {
+        "en": "Wallet acceptance by very large online platforms",
+        "es": "Aceptación de la cartera por plataformas en línea de muy gran tamaño"
+      },
+      "audience": {
+        "en": "Very large online platforms under the Digital Services Act",
+        "es": "Plataformas en línea de muy gran tamaño según el Reglamento de Servicios Digitales"
+      },
+      "obligation": {
+        "en": "Article 5f(3) requires covered platforms that require user authentication to accept compliant wallets on voluntary request for only the data necessary to authenticate. It supplies no separate fixed calendar date.",
+        "es": "El artículo 5 septies.3 exige que las plataformas incluidas que requieran autenticación acepten carteras conformes a petición voluntaria y solo respecto a los datos necesarios para autenticar. El apartado no fija una fecha propia."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(5) · Art. 5f(3)",
+            "es": "Art. 1.5 · Art. 5 septies.3"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 5f(3)",
+            "es": "Art. 5 septies.3"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "eu-wallet-post-deployment-assessment",
+      "jurisdiction": "EU",
+      "status": "conditional",
+      "title": {
+        "en": "Commission assessment after wallet deployment",
+        "es": "Evaluación de la Comisión tras el despliegue de carteras"
+      },
+      "audience": {
+        "en": "European Commission",
+        "es": "Comisión Europea"
+      },
+      "obligation": {
+        "en": "The 24-month period runs after deployment of the wallets. The review did not establish the deployment trigger date needed to convert the period into a single calendar date.",
+        "es": "El plazo de 24 meses corre tras el despliegue de las carteras. La revisión no determinó la fecha de despliegue necesaria para convertirlo en una fecha única."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(5) · Art. 5f(5)",
+            "es": "Art. 1.5 · Art. 5 septies.5"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 5f(5)",
+            "es": "Art. 5 septies.5"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "eu-remote-wallet-date-adjustments",
+      "jurisdiction": "EU",
+      "status": "conditional",
+      "title": {
+        "en": "Public holidays and computed wallet deadlines",
+        "es": "Festivos y plazos calculados de la cartera"
+      },
+      "audience": {
+        "en": "Member States and private relying parties in scope",
+        "es": "Estados miembros y partes usuarias privadas incluidas"
+      },
+      "obligation": {
+        "en": "The displayed 24- and 36-month dates are nominal calendar anniversaries. Verify whether the rules on non-working days affect an individual action in the relevant jurisdiction.",
+        "es": "Las fechas de 24 y 36 meses son aniversarios de calendario. Debe comprobarse si las reglas sobre días inhábiles afectan a una actuación concreta en la jurisdicción correspondiente."
+      },
+      "references": [
+        {
+          "source": "eu-1182-71",
+          "article": {
+            "en": "Arts. 2–3",
+            "es": "Arts. 2–3"
+          }
+        },
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(5) and (46)",
+            "es": "Art. 1.5 y 1.46"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 5a(1), 5f(2), 45e(1)",
+            "es": "Art. 5 bis.1, 5 septies.2 y 45 sexies.1"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03"
+    }
+  ]
+}
