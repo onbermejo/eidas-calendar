@@ -1,0 +1,247 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import test from 'node:test';
+import { validateCalendar, validateUpdate } from '../src/calendar.mjs';
+import { addCivilDate, formatDate, isCivilDate, jurisdictionDate } from '../src/dates.mjs';
+import { escapeText, foldLine, makeCalendar } from '../src/ics.mjs';
+import { renderPages } from '../src/pages.mjs';
+import { selectDates } from '../src/public/filters.mjs';
+
+const release = JSON.parse(await readFile(new URL('../data/calendar.v1.json', import.meta.url), 'utf8'));
+const event = (id, data = release) => data.events.find((item) => item.id === id);
+const corrected = (id, update) => {
+  const data = structuredClone(release);
+  data.version = '1.0.1';
+  data.reviewedOn = '2026-12-04';
+  Object.assign(event(id, data), {
+    sequence: 1, revisedAt: '2026-12-04T10:00:00Z', reviewedOn: '2026-12-04', ...update,
+  });
+  return data;
+};
+
+function readEvents(file) {
+  return file.replace(/\r\n[ \t]/g, '').split('BEGIN:VEVENT\r\n').slice(1).map((part) =>
+    Object.fromEntries(part.split('END:VEVENT\r\n')[0].trimEnd().split('\r\n').map((line) => {
+      const colon = line.indexOf(':');
+      return [line.slice(0, colon), line.slice(colon + 1)];
+    })));
+}
+
+test('release schema identifies official sources and keeps unresolved records undated', () => {
+  assert.equal(validateCalendar(release), release);
+  assert.ok(release.events.some((entry) => entry.jurisdiction === 'ES'));
+  assert.ok(release.events.some((entry) => entry.jurisdiction === 'EU'));
+  const draft = release.uncertainties.find((item) => item.id === 'es-wallet-decree');
+  assert.equal(draft.status, 'draft');
+  assert.ok(!('date' in draft));
+  const invalid = structuredClone(release);
+  invalid.uncertainties[0].date = '2027-01-01';
+  assert.throws(() => validateCalendar(invalid), /Undated item/);
+});
+
+test('dates for the parent act and original wallet package use OJ publication plus 20 days', () => {
+  assert.equal(event('eu-2024-1183-publication').date, '2024-04-30');
+  assert.equal(event('eu-2024-1183-entry').date, '2024-05-20');
+  for (const id of ['2977', '2979', '2980', '2981', '2982']) {
+    assert.equal(event('eu-2024-' + id + '-publication').date, '2024-12-04');
+    assert.equal(event('eu-2024-' + id + '-entry').date, '2024-12-24');
+  }
+});
+
+test('Articles 5a, 45e and 5f use the original 24- or 36-month window', () => {
+  const cases = [
+    ['eu-wallet-provision', '2026-12-24', '5a(1)', 24],
+    ['eu-authentic-source-verification', '2026-12-24', '45e(1)', 24],
+    ['eu-private-wallet-acceptance', '2027-12-24', '5f(2)', 36],
+  ];
+  for (const [id, date, article, period] of cases) {
+    const record = event(id);
+    assert.equal(record.date, date);
+    assert.equal(record.kind, 'deadline');
+    assert.equal(record.basis.amount, period);
+    assert.ok(record.references[0].article.en.includes(article));
+  }
+});
+
+test('rejects a deadline that drifts from its official trigger', () => {
+  const badDate = corrected('eu-private-wallet-acceptance', { date: '2027-12-31' });
+  assert.throws(() => validateCalendar(badDate), /does not match the cited trigger/);
+});
+
+test('application is independent from entry into force, including amended provisions', () => {
+  assert.equal(event('eu-2025-848-entry').date, '2025-05-27');
+  assert.equal(event('eu-2026-1730-entry').date, '2026-08-11');
+  assert.equal(event('eu-relying-party-registration-application').date, '2026-12-24');
+  assert.equal(event('eu-cross-border-matching-application').date, '2026-12-24');
+  assert.equal(event('eu-attribute-attestation-partial-application').date, '2026-08-19');
+  assert.equal(event('eu-attribute-verification-amendment-application').date, '2027-01-01');
+  assert.equal(event('eu-qwac-standards-application').date, '2027-01-06');
+  assert.equal(event('eu-public-signature-format-application').date, '2027-02-23');
+  assert.equal(event('eu-wallet-portrait-application').date, '2028-08-11');
+  const certificate = event('eu-wallet-registration-cert-validation-application');
+  assert.equal(certificate.date, '2028-08-11');
+  assert.equal(certificate.references[0].article.en, 'Art. 4(2)(d) and (5)');
+});
+
+test('Article 51 transitions and Spanish statutory and public hearing dates stay distinct', () => {
+  assert.equal(event('eu-legacy-signature-certificates-transition-end').date, '2026-05-21');
+  assert.equal(event('eu-legacy-signature-devices-transition-end').date, '2027-05-21');
+  assert.equal(event('eu-qualified-provider-conformity-report').kind, 'deadline');
+  assert.equal(event('es-wallet-hearing-close').kind, 'consultation');
+  assert.equal(event('es-wallet-hearing-close').date, '2026-10-13');
+  const report = event('es-trust-provider-activity-report-2027');
+  assert.equal(report.date, '2027-02-01');
+  assert.match(report.references[0].article.en, /17\(3\).*18\(4\)\(d\)/);
+});
+
+test('rejects duplicate IDs, duplicate legal milestones and unofficial sources', () => {
+  const copy = structuredClone(release);
+  const first = copy.events[0];
+  copy.events.push(structuredClone(first));
+  assert.throws(() => validateCalendar(copy), /duplicate ID/);
+  copy.events.at(-1).id = 'same-milestone-with-a-different-id';
+  assert.throws(() => validateCalendar(copy), /Duplicate milestone/);
+  copy.events.pop();
+  copy.sources[first.references[0].source].url.es = 'https://example.com/';
+  assert.throws(() => validateCalendar(copy), /official URL/);
+});
+
+test('civil date arithmetic handles leap days, short months and DST boundaries', () => {
+  assert.equal(isCivilDate('2026-02-29'), false);
+  assert.equal(isCivilDate('2028-02-29'), true);
+  assert.equal(isCivilDate('2028-2-29'), false);
+  assert.equal(addCivilDate('2028-02-29', 'days', 1), '2028-03-01');
+  assert.equal(addCivilDate('2026-01-31', 'months', 1), '2026-02-28');
+  assert.equal(addCivilDate('2026-03-29', 'days', 1), '2026-03-30');
+  assert.equal(addCivilDate('2026-12-31', 'days', 1), '2027-01-01');
+  assert.equal(formatDate('2026-12-24', 'en'), '24 December 2026');
+});
+
+test('upcoming uses the civil date of the jurisdiction and includes the current date', () => {
+  const instant = new Date('2026-12-23T23:15:00Z');
+  const today = { EU: jurisdictionDate('EU', instant), ES: jurisdictionDate('ES', instant) };
+  assert.deepEqual(today, { EU: '2026-12-24', ES: '2026-12-24' });
+  assert.equal(jurisdictionDate('ES', new Date('2026-06-20T22:15:00Z')), '2026-06-21');
+  const dates = [
+    { date: '2026-12-23', jurisdiction: 'EU', status: 'confirmed', kind: 'deadline', index: 'Old deadline' },
+    { date: '2026-12-24', jurisdiction: 'EU', status: 'confirmed', kind: 'deadline', index: 'Cartera e identificación' },
+    { date: '2026-12-24', jurisdiction: 'ES', status: 'confirmed', kind: 'application', index: 'Cartera' },
+    { date: '2027-02-01', jurisdiction: 'ES', status: 'cancelled', kind: 'deadline', index: 'Retirado' },
+  ];
+  assert.deepEqual(selectDates(dates, { period: 'upcoming', jurisdiction: 'EU', kind: 'deadline', search: 'identificacion cartera' }, today), [dates[1]]);
+  assert.deepEqual(selectDates(dates, { period: 'past', search: '' }, today), [dates[0]]);
+  assert.deepEqual(selectDates(dates, { period: 'all', jurisdiction: 'ES', search: '' }, today), dates.slice(2));
+  assert.deepEqual(selectDates(dates, { period: 'upcoming', search: 'missing' }, today), []);
+});
+
+test('feed has stable unique UIDs and deterministic output across rebuild order', () => {
+  const feed = makeCalendar(release);
+  assert.equal(feed, makeCalendar({ ...release, events: [...release.events].reverse() }));
+  const items = readEvents(feed);
+  assert.equal(items.length, release.events.length);
+  assert.equal(new Set(items.map((item) => item.UID)).size, items.length);
+  for (const entry of release.uncertainties) assert.ok(!feed.includes(entry.id + '@'));
+});
+
+test('feed uses exclusive all-day DTEND and UTC revision timestamps', () => {
+  const sample = 'eu-qwac-standards-application';
+  const items = readEvents(makeCalendar(release));
+  const item = items.find((item) => item.UID.startsWith(sample + '@'));
+  assert.equal(item['DTSTART;VALUE=DATE'], '20270106');
+  assert.equal(item['DTEND;VALUE=DATE'], '20270107');
+  assert.equal(item.DTSTAMP, item['LAST-MODIFIED']);
+  assert.match(item.DTSTAMP, /^\d{8}T\d{6}Z$/);
+  for (const entry of items) {
+    assert.match(entry['DTSTART;VALUE=DATE'], /^\d{8}$/);
+    assert.ok(entry['DTEND;VALUE=DATE'] > entry['DTSTART;VALUE=DATE']);
+    assert.ok(Object.keys(entry).every((key) => !key.includes('TZID')));
+  }
+  const nextYear = corrected(sample, { date: '2027-12-31' });
+  const rollover = readEvents(makeCalendar(nextYear)).find((item) => item.UID.startsWith(sample + '@'));
+  assert.equal(rollover['DTEND;VALUE=DATE'], '20280101');
+});
+
+test('feed folds by UTF-8 bytes with CRLF and escapes calendar TEXT values', () => {
+  const mixed = 'a,b;c\\d\r\né\nf\rg';
+  assert.equal(escapeText(mixed), 'a\\,b\\;c\\\\d\\né\\nf\\ng');
+  const line = 'DESCRIPTION:' + 'á'.repeat(30) + '🪪'.repeat(30);
+  const folded = foldLine(line);
+  assert.equal(folded.replace(/\r\n /g, ''), line);
+  assert.ok(folded.split('\r\n').every((part) => Buffer.byteLength(part) <= 75));
+  const feed = makeCalendar(release);
+  assert.ok(feed.startsWith('BEGIN:VCALENDAR\r\nVERSION:2.0\r\n'));
+  assert.ok(feed.endsWith('END:VCALENDAR\r\n'));
+  assert.doesNotMatch(feed.replaceAll('\r\n', ''), /[\r\n]/);
+  assert.ok(feed.split('\r\n').every((part) => Buffer.byteLength(part) <= 75));
+});
+
+test('a changed date keeps the UID and must advance sequence and timestamp', () => {
+  const id = 'eu-qwac-standards-application';
+  const next = corrected(id, { date: '2027-02-01' });
+  validateUpdate(release, next);
+  const find = (data) => readEvents(makeCalendar(data)).find((item) => item.UID.startsWith(id + '@'));
+  const original = find(release);
+  const change = find(next);
+  assert.equal(change.UID, original.UID);
+  assert.equal(change.SEQUENCE, '1');
+  assert.equal(change['DTSTART;VALUE=DATE'], '20270201');
+  assert.ok(change.DTSTAMP > original.DTSTAMP);
+  event(id, next).sequence = 0;
+  assert.throws(() => validateUpdate(release, next), /Advance SEQUENCE/);
+  event(id, next).sequence = 1;
+  event(id, next).revisedAt = event(id).revisedAt;
+  assert.throws(() => validateUpdate(release, next), /Advance SEQUENCE/);
+});
+
+test('cancellation is a tombstone with the same UID and date, and cannot be dropped', () => {
+  const id = 'es-trust-provider-activity-report-2027';
+  const next = corrected(id, { status: 'cancelled', changeNote: { en: 'Replacement act', es: 'Norma sustitutiva' } });
+  validateUpdate(release, next);
+  const items = readEvents(makeCalendar(next));
+  const cancelled = items.find((item) => item.UID.startsWith(id + '@'));
+  assert.equal(cancelled.STATUS, 'CANCELLED');
+  assert.equal(cancelled['DTSTART;VALUE=DATE'], '20270201');
+  assert.equal(cancelled.SEQUENCE, '1');
+  assert.match(cancelled.DESCRIPTION, /Replacement act/);
+  event(id, next).date = '2027-02-02';
+  assert.throws(() => validateUpdate(release, next), /Keep the last calendar date/);
+  next.events = next.events.filter((item) => item.id !== id);
+  assert.throws(() => validateUpdate(release, next), /Keep the existing UID/);
+});
+
+test('review-only changes preserve calendar bytes and embedded source edits require a revision', () => {
+  const id = 'es-wallet-hearing-close';
+  const next = structuredClone(release);
+  next.version = '1.0.1';
+  next.reviewedOn = '2026-12-04';
+  event(id, next).reviewedOn = next.reviewedOn;
+  validateUpdate(release, next);
+  assert.equal(makeCalendar(next), makeCalendar(release));
+  next.sources['es-wallet-hearing'].label.en += ' (ministry notice)';
+  assert.throws(() => validateUpdate(release, next), /Advance SEQUENCE/);
+  next.version = release.version;
+  assert.throws(() => validateUpdate(release, next), /Advance the dataset version/);
+});
+
+test('both site languages have stable detail pages and working relative internal links under a prefix', () => {
+  const pages = renderPages(release);
+  const staticFiles = ['calendar.ics', 'calendar.json', 'styles.css', 'client.mjs', 'filters.mjs', 'dates.mjs'];
+  assert.equal(pages.size, (1 + release.events.length + release.uncertainties.length) * 2);
+  for (const [path, html] of pages) {
+    assert.match(html, /^<!doctype html>\n<html lang="(?:es|en)">/);
+    for (const [, href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+      const target = new URL(href.replaceAll('&amp;', '&'), 'https://example.test/preview/' + path);
+      if (target.host !== 'example.test') continue;
+      assert.ok(target.pathname.startsWith('/preview/'), href + ' from ' + path);
+      const relative = target.pathname.slice('/preview/'.length);
+      const targetFile = relative.endsWith('/') || !relative ? relative + 'index.html' : relative;
+      assert.ok(pages.has(targetFile) || staticFiles.includes(targetFile), href + ' from ' + path);
+      if (target.hash) assert.ok(pages.get(targetFile).includes('id="' + target.hash.slice(1) + '"'), href);
+    }
+  }
+  const wallet = pages.get('plazos/eu-wallet-provision/index.html');
+  assert.match(wallet, /2026-12-24/);
+  assert.match(wallet, /eu-2024-2981-entry/);
+  assert.match(wallet, /hreflang="en".*en\/deadlines\/eu-wallet-provision\//);
+  assert.match(pages.get('en/deadlines/es-wallet-decree/index.html'), /No confirmed date/);
+});

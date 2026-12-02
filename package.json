@@ -1,0 +1,13 @@
+{
+  "name": "eidas-calendar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test --test-concurrency=1",
+    "start": "node scripts/serve.mjs",
+    "check:update": "node scripts/check-update.mjs"
+  }
+}
