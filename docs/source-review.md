@@ -1,9 +1,9 @@
 # Source review
 
-Reviewed on 3 December 2026 in Madrid. Dataset 1.0.0 has 61 verified dated milestones, including 13 on or
-after the review date, and five undated watch items. The source registry contains 27 official references
+Reviewed on 3 December 2026 in Madrid. Dataset 1.0.1 has 64 verified dated milestones, including 16 on or
+after the review date, and six undated watch items. The source registry contains 28 official references
 and reading aids. The dated records comprise 20 publications, 19 entries into force, 10 applications,
-eight deadlines, three transition ends and one public hearing closure.
+11 deadlines, three transition ends and one public hearing closure.
 
 ## European Union
 
@@ -33,9 +33,20 @@ records the civil anniversary. Application of holiday rules to specific actors a
 | 1 January 2027 | The changed Article 9 verification mechanisms and signed or sealed results apply. [Regulation 2026/1735, Articles 1(3) and 2](https://eur-lex.europa.eu/eli/reg_impl/2026/1735/oj) |
 | 6 January 2027 | Reference standards for qualified website authentication certificates. [Regulation 2025/2527, Article 2](https://eur-lex.europa.eu/eli/reg_impl/2025/2527/oj) |
 | 23 February 2027 | Selected signature and seal format rules, distinct from the instrument's February 2026 entry into force. [Regulation 2026/248, Article 6](https://eur-lex.europa.eu/eli/reg_impl/2026/248/oj) |
+| 31 March 2027 | Annual reports from wallet supervisory bodies, trust service supervisory bodies and Member States. [Regulation 2024/1183, Article 1(47) and (49), new Articles 46a(6), 46b(6), 48a(4)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) |
 | 21 May 2027 | The transition for legacy secure signature creation devices reaches its stated end. [Regulation 2024/1183, Article 1(51), amended Article 51(1)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) |
 | 11 August 2028 | Portrait provisions and wallet validation of relying-party registration certificates. [Regulation 2026/1731, Annex I and Article 4(2)(d), (5)](https://eur-lex.europa.eu/eli/reg_impl/2026/1731/oj) |
-| 21 May 2030 | First four-yearly Commission progress report. [Regulation 2024/1183, Article 1(50), amended Article 49(3)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) |
+| 21 May 2030 | Commission progress report. [Regulation 2024/1183, Article 1(50), amended Article 49(3)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) |
+
+The English and Spanish versions name the same dates for Articles 49(3), 51(3) and 51(4). The English
+text specifies a four-year follow-up after the 2030 report, describes the Article 51(3) transition
+in terms of remote device management, and says the conformity report is due by 21 May 2026. The Spanish
+text gives the 2030 report date without a follow-up interval, mentions signing certificate management
+in the Article 51(3) operative clause and uses a cutoff before 21 May 2026. The dated records link
+both texts and the watch list identifies the interpretive questions. The April 2025 corrigendum
+addresses delegated powers. [Official Journal in English](https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng)
+· [Official Journal in Spanish, p. 49](https://www.boe.es/doue/2024/1183/L00001-00056.pdf#page=49)
+· [Spanish corrigendum](https://www.boe.es/doue/2025/90317/L00001-00001.pdf)
 
 ## Spain
 

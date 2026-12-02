@@ -27,7 +27,7 @@ revision. The JSON export contains the same source registry, dated records and u
 - `events` identifies the stable record ID, jurisdiction, date, kind, status, title, affected parties,
   obligation or legal effect, provisions and date of review. Calculated dates also name the triggering records,
   unit and amount. The jurisdiction is the rule's level, so EU records include Spain where the EU rule applies.
-- `uncertainties` tracks drafts and conditional rules without an assigned calendar date. A confirmed public
+- `uncertainties` tracks drafts, conditional rules and unresolved interpretations without an assigned calendar date. A confirmed public
   participation deadline can have a dated record linked to the ministry's announcement.
 
 See the [source review](docs/source-review.md) for the initial coverage, date checks and limitations.

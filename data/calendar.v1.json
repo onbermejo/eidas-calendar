@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "reviewedOn": "2026-12-03",
   "sources": {
     "eu-2024-1183": {
@@ -298,6 +298,17 @@
       "url": {
         "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0156#page=58",
         "es": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0156#page=58"
+      }
+    },
+    "es-oj-2024-1183": {
+      "type": "law",
+      "label": {
+        "en": "Official Journal · Spanish version of (EU) 2024/1183",
+        "es": "DOUE · Versión española del Reglamento (UE) 2024/1183"
+      },
+      "url": {
+        "en": "https://www.boe.es/doue/2024/1183/L00001-00056.pdf#page=49",
+        "es": "https://www.boe.es/doue/2024/1183/L00001-00056.pdf#page=49"
       }
     }
   },
@@ -1644,8 +1655,8 @@
         "es": "Prestadores de servicios de confianza cualificados antes del 20 de mayo de 2024"
       },
       "obligation": {
-        "en": "Submit a conformity assessment report for Article 24(1), (1a) and (1b) to the supervisory body as soon as possible and by this date.",
-        "es": "Presentar al organismo de supervisión, cuanto antes y a más tardar en esta fecha, el informe de evaluación de la conformidad con el artículo 24.1, 1 bis y 1 ter."
+        "en": "Submit a conformity assessment report for Article 24(1), (1a) and (1b) to the supervisory body as soon as possible. The English version says by 21 May 2026. The Spanish version says before 21 May 2026. The date shown is the reference date named in both texts.",
+        "es": "Presentar cuanto antes al organismo de supervisión el informe de evaluación de conformidad con el artículo 24.1, 1 bis y 1 ter. La versión española dice antes del 21 de mayo de 2026. La inglesa utiliza una fórmula equivalente a a más tardar el 21 de mayo de 2026. Se muestra la fecha de referencia citada en ambos textos."
       },
       "references": [
         {
@@ -1661,11 +1672,18 @@
             "en": "Art. 51(4)",
             "es": "Art. 51.4"
           }
+        },
+        {
+          "source": "es-oj-2024-1183",
+          "article": {
+            "en": "Article 51(4), p. 49 (Spanish)",
+            "es": "Artículo 51(4), p. 49"
+          }
         }
       ],
       "reviewedOn": "2026-12-03",
-      "sequence": 0,
-      "revisedAt": "2026-12-02T23:19:45Z"
+      "sequence": 1,
+      "revisedAt": "2026-12-02T23:30:16Z"
     },
     {
       "id": "eu-remote-device-management-transition-end",
@@ -1674,16 +1692,16 @@
       "date": "2026-05-21",
       "status": "confirmed",
       "title": {
-        "en": "End of the remote signature and seal device management transition",
-        "es": "Fin de la transición para la gestión remota de dispositivos de firma y sello"
+        "en": "End of the management-services transition under Article 51(3)",
+        "es": "Fin de la transición de los servicios de gestión del artículo 51.3"
       },
       "audience": {
         "en": "Qualified trust service providers",
         "es": "Prestadores cualificados de servicios de confianza"
       },
       "obligation": {
-        "en": "Ends the exception allowing qualified trust service providers to manage remote qualified signature and seal devices without qualified status for those management services.",
-        "es": "Finaliza la excepción que permitía a prestadores cualificados gestionar dispositivos cualificados remotos de firma y sello sin cualificación para esos servicios de gestión."
+        "en": "The English version describes the transitional exception in terms of managing remote qualified signature and seal creation devices. The Spanish version refers to managing qualified electronic signature certificates in its operative clause. Both specify 21 May 2026 as the transition date.",
+        "es": "La versión inglesa describe la excepción transitoria en términos de gestión de dispositivos cualificados remotos de creación de firma y sello. La versión española se refiere a la gestión de certificados cualificados de firma electrónica en la cláusula que permite continuar la actividad. Ambas indican el 21 de mayo de 2026 como fecha de transición."
       },
       "references": [
         {
@@ -1699,11 +1717,18 @@
             "en": "Art. 51(3)",
             "es": "Art. 51.3"
           }
+        },
+        {
+          "source": "es-oj-2024-1183",
+          "article": {
+            "en": "Article 51(3), p. 49 (Spanish)",
+            "es": "Artículo 51(3), p. 49"
+          }
         }
       ],
       "reviewedOn": "2026-12-03",
-      "sequence": 0,
-      "revisedAt": "2026-12-02T23:19:45Z"
+      "sequence": 1,
+      "revisedAt": "2026-12-02T23:30:16Z"
     },
     {
       "id": "eu-2026-1730-publication",
@@ -2425,6 +2450,120 @@
       "revisedAt": "2026-12-02T23:19:45Z"
     },
     {
+      "id": "eu-eidas-statistics-report-2027",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2027-03-31",
+      "status": "confirmed",
+      "title": {
+        "en": "Submit annual wallet and trust service statistics",
+        "es": "Presentar las estadísticas anuales de carteras y servicios de confianza"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Send the Commission a report by 31 March each year on the wallet and qualified trust service statistics collected under Article 48a(2). This occurrence covers 2027 reporting.",
+        "es": "Remitir a la Comisión a más tardar el 31 de marzo de cada año un informe sobre las estadísticas de carteras y servicios de confianza cualificados recogidas conforme al artículo 48 bis.2. Esta ficha corresponde al envío de 2027."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(49) · Art. 48a(4)",
+            "es": "Art. 1.49 · Art. 48 bis.4"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 48a(4)",
+            "es": "Art. 48 bis.4"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:30:16Z"
+    },
+    {
+      "id": "eu-trust-supervision-report-2027",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2027-03-31",
+      "status": "confirmed",
+      "title": {
+        "en": "Submit annual trust service supervision reports",
+        "es": "Presentar los informes anuales de supervisión de servicios de confianza"
+      },
+      "audience": {
+        "en": "Designated trust service supervisory bodies",
+        "es": "Organismos designados para supervisar los servicios de confianza"
+      },
+      "obligation": {
+        "en": "Report the main supervisory activities of the previous calendar year to the Commission by 31 March each year. This occurrence covers 2026 activity.",
+        "es": "Informar a la Comisión antes de que termine el 31 de marzo de cada año sobre las principales actividades de supervisión del año natural anterior. Esta ficha corresponde a la actividad de 2026."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(47) · Art. 46b(6)",
+            "es": "Art. 1.47 · Art. 46 ter.6"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 46b(6)",
+            "es": "Art. 46 ter.6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:30:16Z"
+    },
+    {
+      "id": "eu-wallet-supervision-report-2027",
+      "jurisdiction": "EU",
+      "kind": "deadline",
+      "date": "2027-03-31",
+      "status": "confirmed",
+      "title": {
+        "en": "Submit annual wallet supervision reports",
+        "es": "Presentar los informes anuales de supervisión de carteras"
+      },
+      "audience": {
+        "en": "Designated European Digital Identity Wallet supervisory bodies",
+        "es": "Organismos designados para supervisar la cartera europea de identidad digital"
+      },
+      "obligation": {
+        "en": "Report the main supervisory activities of the previous calendar year to the Commission by 31 March each year. This occurrence covers 2026 activity.",
+        "es": "Informar a la Comisión antes de que termine el 31 de marzo de cada año sobre las principales actividades de supervisión del año natural anterior. Esta ficha corresponde a la actividad de 2026."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Art. 1(47) · Art. 46a(6)",
+            "es": "Art. 1.47 · Art. 46 bis.6"
+          }
+        },
+        {
+          "source": "eu-2014-910",
+          "article": {
+            "en": "Art. 46a(6)",
+            "es": "Art. 46 bis.6"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-02T23:30:16Z"
+    },
+    {
       "id": "eu-legacy-signature-devices-transition-end",
       "jurisdiction": "EU",
       "kind": "transition-end",
@@ -2652,8 +2791,8 @@
         "es": "Comisión Europea"
       },
       "obligation": {
-        "en": "Report to the Parliament and Council by this date and every four years thereafter. This entry covers the first occurrence.",
-        "es": "Presentar un informe al Parlamento y al Consejo a más tardar en esta fecha y posteriormente cada cuatro años. Esta ficha corresponde al primer vencimiento."
+        "en": "Report to the European Parliament and the Council on progress towards the Regulation's objectives by 21 May 2030. The English version specifies a four-year interval thereafter. The Spanish Official Journal text specifies the 2030 deadline. This record covers 2030.",
+        "es": "Informar al Parlamento Europeo y al Consejo sobre los avances en los objetivos del Reglamento a más tardar el 21 de mayo de 2030. El texto inglés añade una periodicidad posterior de cuatro años. Esta ficha corresponde a 2030."
       },
       "references": [
         {
@@ -2669,11 +2808,18 @@
             "en": "Art. 49(3)",
             "es": "Art. 49.3"
           }
+        },
+        {
+          "source": "es-oj-2024-1183",
+          "article": {
+            "en": "Article 49(3), p. 49 (Spanish)",
+            "es": "Artículo 49(3), p. 49"
+          }
         }
       ],
       "reviewedOn": "2026-12-03",
-      "sequence": 0,
-      "revisedAt": "2026-12-02T23:19:45Z"
+      "sequence": 1,
+      "revisedAt": "2026-12-02T23:30:16Z"
     }
   ],
   "uncertainties": [
@@ -2842,6 +2988,40 @@
           "article": {
             "en": "Art. 5a(1), 5f(2), 45e(1)",
             "es": "Art. 5 bis.1, 5 septies.2 y 45 sexies.1"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "eu-language-differences-articles-49-and-51",
+      "jurisdiction": "EU",
+      "status": "interpretation",
+      "title": {
+        "en": "Differences between the official Spanish and English texts",
+        "es": "Diferencias entre las versiones oficiales española e inglesa"
+      },
+      "audience": {
+        "en": "The European Commission and qualified trust service providers",
+        "es": "Comisión Europea y prestadores cualificados de servicios de confianza"
+      },
+      "obligation": {
+        "en": "The versions differ on recurrence after the 2030 report, the scope of the Article 51(3) transition, and whether the conformity report cutoff includes 21 May 2026. The dated entries identify the dates named in the texts. This record leaves those interpretive points open.",
+        "es": "Las versiones difieren en la periodicidad posterior al informe de 2030, el alcance de la transición del artículo 51.3 y la inclusión del 21 de mayo de 2026 en el plazo del informe de conformidad. Las fichas fechadas identifican las fechas citadas en los textos. Esta ficha deja abiertas esas cuestiones de interpretación."
+      },
+      "references": [
+        {
+          "source": "eu-2024-1183",
+          "article": {
+            "en": "Arts. 49(3), 51(3)–(4) (English)",
+            "es": "Arts. 49.3 y 51.3–4"
+          }
+        },
+        {
+          "source": "es-oj-2024-1183",
+          "article": {
+            "en": "Arts. 49(3), 51(3)–(4), p. 49 (Spanish)",
+            "es": "Arts. 49.3 y 51.3–4, p. 49 (español)"
           }
         }
       ],

@@ -75,7 +75,7 @@ export function validateCalendar(data) {
   }
 
   for (const item of data.uncertainties) {
-    assert(['draft', 'conditional'].includes(item.status)
+    assert(['draft', 'conditional', 'interpretation'].includes(item.status)
       && !['date', 'sequence', 'revisedAt'].some((key) => Object.hasOwn(item, key)), 'Undated item has calendar fields: ' + item.id);
   }
   return data;

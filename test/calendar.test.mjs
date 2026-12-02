@@ -9,12 +9,16 @@ import { selectDates } from '../src/public/filters.mjs';
 
 const release = JSON.parse(await readFile(new URL('../data/calendar.v1.json', import.meta.url), 'utf8'));
 const event = (id, data = release) => data.events.find((item) => item.id === id);
+const [major, minor, patch] = release.version.split('.').map(Number);
+const nextVersion = [major, minor, patch + 1].join('.');
+const nextDay = addCivilDate(release.reviewedOn, 'days', 1);
 const corrected = (id, update) => {
   const data = structuredClone(release);
-  data.version = '1.0.1';
-  data.reviewedOn = '2026-12-04';
-  Object.assign(event(id, data), {
-    sequence: 1, revisedAt: '2026-12-04T10:00:00Z', reviewedOn: '2026-12-04', ...update,
+  data.version = nextVersion;
+  data.reviewedOn = nextDay;
+  const entry = event(id, data);
+  Object.assign(entry, {
+    sequence: entry.sequence + 1, revisedAt: nextDay + 'T10:00:00Z', reviewedOn: nextDay, ...update,
   });
   return data;
 };
@@ -34,6 +38,7 @@ test('release schema identifies official sources and keeps unresolved records un
   const draft = release.uncertainties.find((item) => item.id === 'es-wallet-decree');
   assert.equal(draft.status, 'draft');
   assert.ok(!('date' in draft));
+  assert.equal(release.uncertainties.find((item) => item.id === 'eu-language-differences-articles-49-and-51').status, 'interpretation');
   const invalid = structuredClone(release);
   invalid.uncertainties[0].date = '2027-01-01';
   assert.throws(() => validateCalendar(invalid), /Undated item/);
@@ -87,11 +92,26 @@ test('Article 51 transitions and Spanish statutory and public hearing dates stay
   assert.equal(event('eu-legacy-signature-certificates-transition-end').date, '2026-05-21');
   assert.equal(event('eu-legacy-signature-devices-transition-end').date, '2027-05-21');
   assert.equal(event('eu-qualified-provider-conformity-report').kind, 'deadline');
+  assert.match(event('eu-qualified-provider-conformity-report').obligation.en, /Spanish version says before/);
   assert.equal(event('es-wallet-hearing-close').kind, 'consultation');
   assert.equal(event('es-wallet-hearing-close').date, '2026-10-13');
   const report = event('es-trust-provider-activity-report-2027');
   assert.equal(report.date, '2027-02-01');
   assert.match(report.references[0].article.en, /17\(3\).*18\(4\)\(d\)/);
+});
+
+test('the 31 March reports remain separate obligations with distinct articles and audiences', () => {
+  const records = [
+    ['eu-wallet-supervision-report-2027', '46a(6)'],
+    ['eu-trust-supervision-report-2027', '46b(6)'],
+    ['eu-eidas-statistics-report-2027', '48a(4)'],
+  ].map(([id, article]) => {
+    const record = event(id);
+    assert.equal(record.date, '2027-03-31');
+    assert.ok(record.references[0].article.en.includes(article));
+    return record;
+  });
+  assert.equal(new Set(records.map((record) => record.audience.en)).size, records.length);
 });
 
 test('rejects duplicate IDs, duplicate legal milestones and unofficial sources', () => {
@@ -212,8 +232,8 @@ test('cancellation is a tombstone with the same UID and date, and cannot be drop
 test('review-only changes preserve calendar bytes and embedded source edits require a revision', () => {
   const id = 'es-wallet-hearing-close';
   const next = structuredClone(release);
-  next.version = '1.0.1';
-  next.reviewedOn = '2026-12-04';
+  next.version = nextVersion;
+  next.reviewedOn = nextDay;
   event(id, next).reviewedOn = next.reviewedOn;
   validateUpdate(release, next);
   assert.equal(makeCalendar(next), makeCalendar(release));
