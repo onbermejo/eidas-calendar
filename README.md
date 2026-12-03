@@ -27,6 +27,9 @@ revision. The JSON export contains the same source registry, dated records and u
 - `events` identifies the stable record ID, jurisdiction, date, kind, status, title, affected parties,
   obligation or legal effect, provisions and date of review. Calculated dates also name the triggering records,
   unit and amount. The jurisdiction is the rule's level, so EU records include Spain where the EU rule applies.
+- `dateRole: "reference"` marks a statutory date or civil anniversary whose exact cutoff remains open.
+  The website shows the reason in both languages. These dates have a visibly marked title and tentative
+  status in the feed.
 - `uncertainties` tracks drafts, conditional rules and unresolved interpretations without an assigned calendar date. A confirmed public
   participation deadline can have a dated record linked to the ministry's announcement.
 
@@ -59,7 +62,9 @@ For future releases, use the following editorial workflow.
    releases so a subscriber can see the withdrawal after missing a refresh. Client handling depends on
    the calendar application. The feed is a subscription snapshot.
 4. Run `npm run check:update -- <previous-release-git-ref>`, then `npm test` and `npm run build`.
-   Compare with the last distributed release so UID and revision continuity can be checked across edits.
+   The update check compares the previous tagged dataset and archived feed with the candidate. Feed archives
+   start at version 1.0.1. Preserve the final `dist/calendar.ics` bytes in `data/releases/<version>.ics`
+   and tag the release so the next revision can compare the actual feeds.
 
 For a genuinely new occurrence give it a new ID and use sequence zero. When an undated watch item gains a
 confirmed date, move it to the dated records with the same ID so its link remains valid. A replacement obligation

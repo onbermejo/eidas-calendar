@@ -11,8 +11,12 @@ const sourceTypes = ['law', 'notice', 'guidance'];
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const version = /^\d+\.\d+\.\d+$/;
 const utcStamp = /^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\dZ$/;
-const text = (value) => typeof value === 'string' && value.trim().length > 0;
+const text = (value) => typeof value === 'string' && value.trim().length > 0 && value.isWellFormed()
+  && !/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/.test(value);
 const localized = (value) => ['en', 'es'].every((lang) => text(value?.[lang]));
+const articleKey = (article) => article.normalize('NFKC').toLowerCase()
+  .replace(/\.(?=\s|$)/g, '').replace(/\p{Dash_Punctuation}/gu, '-')
+  .replace(/\s*-\s*/g, '-').replace(/\s+/g, ' ').trim();
 
 function assert(ok, message) {
   if (!ok) throw new Error(message);
@@ -51,13 +55,18 @@ export function validateCalendar(data) {
   const keys = new Set();
   for (const event of data.events) {
     const { id, jurisdiction, date, kind, status, sequence, revisedAt, basis, references } = event;
-    assert(kinds.includes(kind) && isCivilDate(date) && ['confirmed', 'cancelled'].includes(status), 'Invalid dated event ' + id);
+    assert(kinds.includes(kind) && isCivilDate(date) && date < '9999-12-31'
+      && ['confirmed', 'cancelled'].includes(status), 'Invalid dated event ' + id);
+    if (Object.hasOwn(event, 'dateRole') || Object.hasOwn(event, 'dateNote')) {
+      assert(kind === 'deadline' && event.dateRole === 'reference' && localized(event.dateNote),
+        'Expected a bilingual reference-date note for ' + id);
+    }
     assert(Number.isInteger(sequence) && sequence >= 0 && sequence <= 2147483647 && typeof revisedAt === 'string'
       && utcStamp.test(revisedAt) && isCivilDate(revisedAt.slice(0, 10))
       && revisedAt.slice(0, 10) <= event.reviewedOn, 'Invalid calendar revision for ' + id);
     assert(status !== 'cancelled' || (sequence > 0 && localized(event.changeNote)), 'Missing cancellation revision or reason for ' + id);
     assert(status !== 'confirmed' || !Object.hasOwn(event, 'changeNote') || localized(event.changeNote), 'Invalid revision note for ' + id);
-    const key = JSON.stringify([jurisdiction, kind, date, references[0].source, references[0].article.en]);
+    const key = JSON.stringify([jurisdiction, kind, date, references[0].source, articleKey(references[0].article.en)]);
     assert(!keys.has(key), 'Duplicate milestone ' + id);
     keys.add(key);
     assert(data.sources[references[0].source].type === (kind === 'consultation' ? 'notice' : 'law'), 'Invalid primary source for ' + id);
@@ -75,8 +84,8 @@ export function validateCalendar(data) {
   }
 
   for (const item of data.uncertainties) {
-    assert(['draft', 'conditional', 'interpretation'].includes(item.status)
-      && !['date', 'sequence', 'revisedAt'].some((key) => Object.hasOwn(item, key)), 'Undated item has calendar fields: ' + item.id);
+    assert(['draft', 'conditional', 'interpretation', 'closed'].includes(item.status)
+      && !['date', 'dateRole', 'dateNote', 'sequence', 'revisedAt'].some((key) => Object.hasOwn(item, key)), 'Invalid undated item: ' + item.id);
   }
   return data;
 }
@@ -90,6 +99,10 @@ export function validateUpdate(previous, next) {
   assert(difference > 0 && next.reviewedOn >= previous.reviewedOn, 'Advance the dataset version and preserve the review chronology');
 
   const nextEvents = new Map(next.events.map((event) => [event.id, event]));
+  const nextUncertainties = new Set(next.uncertainties.map((item) => item.id));
+  for (const old of previous.uncertainties) {
+    assert(nextUncertainties.has(old.id) || nextEvents.has(old.id), 'Keep the existing detail URL for ' + old.id);
+  }
   for (const old of previous.events) {
     const current = nextEvents.get(old.id);
     assert(current, 'Keep the existing UID and publish a cancellation for ' + old.id);
@@ -102,7 +115,7 @@ export function validateUpdate(previous, next) {
     } else {
       assert(current.revisedAt === old.revisedAt, 'Keep revision time stable when calendar content is unchanged for ' + old.id);
     }
-    if (old.status !== 'cancelled' && current.status === 'cancelled') {
+    if (current.status === 'cancelled') {
       assert(current.date === old.date, 'Keep the last calendar date on cancellation for ' + old.id);
     }
   }

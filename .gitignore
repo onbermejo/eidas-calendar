@@ -1,2 +1,4 @@
 /dist/
+/.build-*/
+/.build-lock/
 /node_modules/

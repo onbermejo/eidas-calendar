@@ -1,8 +1,14 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { cp, mkdir, mkdtemp, readFile, realpath, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+import { promisify } from 'node:util';
 import { validateCalendar, validateUpdate } from '../src/calendar.mjs';
 import { addCivilDate, formatDate, isCivilDate, jurisdictionDate } from '../src/dates.mjs';
+import { validateFeedUpdate } from '../src/feed-update.mjs';
 import { escapeText, foldLine, makeCalendar } from '../src/ics.mjs';
 import { renderPages } from '../src/pages.mjs';
 import { selectDates } from '../src/public/filters.mjs';
@@ -41,7 +47,7 @@ test('release schema identifies official sources and keeps unresolved records un
   assert.equal(release.uncertainties.find((item) => item.id === 'eu-language-differences-articles-49-and-51').status, 'interpretation');
   const invalid = structuredClone(release);
   invalid.uncertainties[0].date = '2027-01-01';
-  assert.throws(() => validateCalendar(invalid), /Undated item/);
+  assert.throws(() => validateCalendar(invalid), /Invalid undated item/);
 });
 
 test('dates for the parent act and original wallet package use OJ publication plus 20 days', () => {
@@ -221,7 +227,7 @@ test('cancellation is a tombstone with the same UID and date, and cannot be drop
   const cancelled = items.find((item) => item.UID.startsWith(id + '@'));
   assert.equal(cancelled.STATUS, 'CANCELLED');
   assert.equal(cancelled['DTSTART;VALUE=DATE'], '20270201');
-  assert.equal(cancelled.SEQUENCE, '1');
+  assert.equal(cancelled.SEQUENCE, String(event(id).sequence + 1));
   assert.match(cancelled.DESCRIPTION, /Replacement act/);
   event(id, next).date = '2027-02-02';
   assert.throws(() => validateUpdate(release, next), /Keep the last calendar date/);
@@ -264,4 +270,89 @@ test('both site languages have stable detail pages and working relative internal
   assert.match(wallet, /eu-2024-2981-entry/);
   assert.match(wallet, /hreflang="en".*en\/deadlines\/eu-wallet-provision\//);
   assert.match(pages.get('en/deadlines/es-wallet-decree/index.html'), /No confirmed date/);
+});
+
+test('a frozen release detects incompatible changes from the encoder itself', async () => {
+  const frozen = await readFile(new URL('../data/releases/1.0.1.ics', import.meta.url), 'utf8');
+  const updated = makeCalendar(release);
+  assert.deepEqual(validateFeedUpdate(frozen, updated), { retained: 64, added: release.events.length - 64 });
+  assert.throws(() => validateFeedUpdate(frozen, updated.replaceAll('@eidas-calendar.onbermejo.github.io', '@example.test')),
+    /Missing previous feed UID/);
+  assert.throws(() => validateFeedUpdate(frozen, frozen.replace('STATUS:CONFIRMED', 'STATUS:TENTATIVE')),
+    /Invalid feed revision/);
+  const referenceUid = 'es-trust-provider-activity-report-2027@eidas-calendar.onbermejo.github.io';
+  const before = readEvents(frozen).find((item) => item.UID === referenceUid);
+  const after = readEvents(updated).find((item) => item.UID === referenceUid);
+  assert.equal(after.STATUS, 'TENTATIVE');
+  assert.equal(after['X-EIDAS-DATE-ROLE'], 'REFERENCE');
+  assert.match(after['SUMMARY;LANGUAGE=es'], /^Fecha de referencia/);
+  assert.equal(Number(after.SEQUENCE), Number(before.SEQUENCE) + 1);
+});
+
+test('confirmed application dates include both 2027 acts and the corrected 2025 act', () => {
+  for (const id of ['eu-2025-1566-application', 'eu-2025-1567-application']) {
+    assert.equal(event(id).date, '2027-08-19');
+    assert.equal(event(id).kind, 'application');
+  }
+  const notification = event('eu-2025-1570-application');
+  assert.equal(notification.date, '2025-11-19');
+  assert.equal(notification.references[0].source, 'eu-2025-1570-corrigendum');
+});
+
+test('normalizes duplicate citation punctuation and rejects ICS-incompatible dates and TEXT', () => {
+  const recordId = 'eu-qwac-standards-application';
+  const duplicate = structuredClone(release);
+  const copy = structuredClone(event(recordId));
+  copy.id += '-copy';
+  copy.references[0].article.en = '  ARTS 1–2 and Annex ';
+  duplicate.events.push(copy);
+  assert.throws(() => validateCalendar(duplicate), /Duplicate milestone/);
+  copy.references[0].article.en = 'Arts. 12 and Annex';
+  assert.doesNotThrow(() => validateCalendar(duplicate));
+  assert.throws(() => validateCalendar(corrected(recordId, { date: '9999-12-31' })), /Invalid dated event/);
+  assert.throws(() => validateCalendar(corrected(recordId, { title: { en: 'Before\0after', es: 'Título' } })),
+    /Missing bilingual text/);
+});
+
+test('historic cancellation dates and review URLs survive later versions', () => {
+  const id = 'eu-qwac-standards-application';
+  const cancelled = corrected(id, { status: 'cancelled', changeNote: { en: 'Withdrawn', es: 'Retirado' } });
+  const later = structuredClone(cancelled);
+  const day = addCivilDate(nextDay, 'days', 1);
+  later.version = [major, minor, patch + 2].join('.');
+  later.reviewedOn = day;
+  Object.assign(event(id, later), { date: '2027-01-07', sequence: 2, reviewedOn: day, revisedAt: day + 'T09:00:00Z' });
+  assert.throws(() => validateUpdate(cancelled, later), /Keep the last calendar date/);
+  assert.throws(() => validateFeedUpdate(makeCalendar(cancelled), makeCalendar(later)), /Keep the last calendar date/);
+
+  const withoutDraft = structuredClone(release);
+  withoutDraft.version = nextVersion;
+  withoutDraft.uncertainties = withoutDraft.uncertainties.filter((item) => item.id !== 'es-wallet-decree');
+  assert.throws(() => validateUpdate(release, withoutDraft), /Keep the existing detail URL/);
+});
+
+test('a failed asset copy preserves the complete previous build', async (context) => {
+  const root = fileURLToPath(new URL('../', import.meta.url));
+  const temp = await realpath(tmpdir());
+  const fixture = await mkdtemp(join(temp, 'eidas-build-test-'));
+  context.after(async () => {
+    if (dirname(await realpath(fixture)) === temp) await rm(fixture, { recursive: true, force: true });
+  });
+  for (const directory of ['scripts', 'src']) {
+    await cp(join(root, directory), join(fixture, directory), { recursive: true });
+  }
+  await mkdir(join(fixture, 'data'));
+  const sample = { ...release, events: [event('es-wallet-hearing-close')], uncertainties: [] };
+  await writeFile(join(fixture, 'data', 'calendar.v1.json'), JSON.stringify(sample));
+  const build = () => promisify(execFile)(process.execPath, ['scripts/build.mjs'], { cwd: fixture });
+  await build();
+  const css = join(fixture, 'dist', 'styles.css');
+  const feed = join(fixture, 'dist', 'calendar.ics');
+  const old = await readFile(feed, 'utf8');
+  await rm(join(fixture, 'src', 'public', 'styles.css'));
+  sample.events[0] = { ...sample.events[0], title: { en: 'Changed date', es: 'Fecha corregida' } };
+  await writeFile(join(fixture, 'data', 'calendar.v1.json'), JSON.stringify(sample));
+  await assert.rejects(build(), /ENOENT.*styles.css/s);
+  assert.equal(await readFile(feed, 'utf8'), old);
+  assert.ok((await readFile(css, 'utf8')).length > 0);
 });

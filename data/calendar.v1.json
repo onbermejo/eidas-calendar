@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "reviewedOn": "2026-12-03",
   "sources": {
     "eu-2024-1183": {
@@ -309,6 +309,50 @@
       "url": {
         "en": "https://www.boe.es/doue/2024/1183/L00001-00056.pdf#page=49",
         "es": "https://www.boe.es/doue/2024/1183/L00001-00056.pdf#page=49"
+      }
+    },
+    "eu-2025-1566": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/1566 · Identity and attribute verification",
+        "es": "(EU) 2025/1566 · Verificación de identidad y atributos"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1566",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1566"
+      }
+    },
+    "eu-2025-1567": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/1567 · Remote qualified signature and seal device management",
+        "es": "(EU) 2025/1567 · Gestión de dispositivos cualificados remotos de firma y sello"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1567",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1567"
+      }
+    },
+    "eu-2025-1570": {
+      "type": "law",
+      "label": {
+        "en": "(EU) 2025/1570 · Notification of certified signature and seal creation devices",
+        "es": "(EU) 2025/1570 · Notificación de dispositivos certificados de creación de firma y sello"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1570",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1570"
+      }
+    },
+    "eu-2025-1570-corrigendum": {
+      "type": "law",
+      "label": {
+        "en": "2025/90654 · Corrigendum to Regulation (EU) 2025/1570",
+        "es": "2025/90654 · Corrección de errores del Reglamento (UE) 2025/1570"
+      },
+      "url": {
+        "en": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1570R%2801%29",
+        "es": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1570R%2801%29"
       }
     }
   },
@@ -1153,6 +1197,68 @@
       }
     },
     {
+      "id": "eu-2025-1566-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-07-30",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/1566",
+        "es": "Publicación · (EU) 2025/1566"
+      },
+      "audience": {
+        "en": "Providers issuing qualified certificates or qualified electronic attestations of attributes",
+        "es": "Prestadores que expiden certificados cualificados o declaraciones electrónicas cualificadas de atributos"
+      },
+      "obligation": {
+        "en": "Identity and attribute verification. The final act was published in the Official Journal.",
+        "es": "Verificación de identidad y atributos. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1566",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z"
+    },
+    {
+      "id": "eu-2025-1567-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-07-30",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/1567",
+        "es": "Publicación · (EU) 2025/1567"
+      },
+      "audience": {
+        "en": "Providers of qualified services managing remote signature or seal creation devices",
+        "es": "Prestadores de servicios cualificados de gestión de dispositivos remotos de creación de firma o sello"
+      },
+      "obligation": {
+        "en": "Remote qualified signature and seal device management. The final act was published in the Official Journal.",
+        "es": "Gestión de dispositivos cualificados remotos de firma y sello. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1567",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z"
+    },
+    {
       "id": "eu-2025-1569-publication",
       "jurisdiction": "EU",
       "kind": "publication",
@@ -1182,6 +1288,115 @@
       "reviewedOn": "2026-12-03",
       "sequence": 0,
       "revisedAt": "2026-12-02T23:19:45Z"
+    },
+    {
+      "id": "eu-2025-1570-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-07-30",
+      "status": "confirmed",
+      "title": {
+        "en": "Published · (EU) 2025/1570",
+        "es": "Publicación · (EU) 2025/1570"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Notification of certified signature and seal creation devices. The final act was published in the Official Journal.",
+        "es": "Notificación de dispositivos certificados de creación de firma y sello. El acto definitivo se publicó en el Diario Oficial de la Unión Europea."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1570",
+          "article": {
+            "en": "Official Journal, L series",
+            "es": "Diario Oficial de la Unión Europea, serie L"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z"
+    },
+    {
+      "id": "eu-2025-1566-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2025-08-19",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/1566",
+        "es": "Entrada en vigor · (EU) 2025/1566"
+      },
+      "audience": {
+        "en": "Providers issuing qualified certificates or qualified electronic attestations of attributes",
+        "es": "Prestadores que expiden certificados cualificados o declaraciones electrónicas cualificadas de atributos"
+      },
+      "obligation": {
+        "en": "The instrument enters into force twenty days after publication. Article 2 fixes a separate date of application.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación. El artículo 2 fija otra fecha para su aplicación."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1566",
+          "article": {
+            "en": "Art. 2",
+            "es": "Art. 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z",
+      "basis": {
+        "type": "calculated",
+        "unit": "days",
+        "amount": 20,
+        "anchors": [
+          "eu-2025-1566-publication"
+        ]
+      }
+    },
+    {
+      "id": "eu-2025-1567-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2025-08-19",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/1567",
+        "es": "Entrada en vigor · (EU) 2025/1567"
+      },
+      "audience": {
+        "en": "Providers of qualified services managing remote signature or seal creation devices",
+        "es": "Prestadores de servicios cualificados de gestión de dispositivos remotos de creación de firma o sello"
+      },
+      "obligation": {
+        "en": "The instrument enters into force twenty days after publication. Article 2 fixes a separate date of application.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación. El artículo 2 fija otra fecha para su aplicación."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1567",
+          "article": {
+            "en": "Art. 2",
+            "es": "Art. 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z",
+      "basis": {
+        "type": "calculated",
+        "unit": "days",
+        "amount": 20,
+        "anchors": [
+          "eu-2025-1567-publication"
+        ]
+      }
     },
     {
       "id": "eu-2025-1569-entry",
@@ -1221,6 +1436,76 @@
         "unit": "days",
         "amount": 20
       }
+    },
+    {
+      "id": "eu-2025-1570-entry",
+      "jurisdiction": "EU",
+      "kind": "entry-into-force",
+      "date": "2025-08-19",
+      "status": "confirmed",
+      "title": {
+        "en": "Entry into force · (EU) 2025/1570",
+        "es": "Entrada en vigor · (EU) 2025/1570"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "The instrument enters into force twenty days after publication. Article 2 fixes a separate date of application.",
+        "es": "El instrumento entra en vigor veinte días después de su publicación. El artículo 2 fija otra fecha para su aplicación."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1570",
+          "article": {
+            "en": "Art. 2",
+            "es": "Art. 2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z",
+      "basis": {
+        "type": "calculated",
+        "unit": "days",
+        "amount": 20,
+        "anchors": [
+          "eu-2025-1570-publication"
+        ]
+      }
+    },
+    {
+      "id": "eu-2025-1570-corrigendum-publication",
+      "jurisdiction": "EU",
+      "kind": "publication",
+      "date": "2025-08-20",
+      "status": "confirmed",
+      "title": {
+        "en": "Publication of the corrigendum to Regulation (EU) 2025/1570",
+        "es": "Publicación de la corrección del Reglamento (UE) 2025/1570"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "The Official Journal corrected the application date in Article 2.",
+        "es": "El Diario Oficial corrigió la fecha de aplicación del artículo 2."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1570-corrigendum",
+          "article": {
+            "en": "Official Journal L, 2025/90654",
+            "es": "DO L, 2025/90654"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z"
     },
     {
       "id": "eu-2025-2164-publication",
@@ -1291,6 +1576,44 @@
         "unit": "days",
         "amount": 20
       }
+    },
+    {
+      "id": "eu-2025-1570-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2025-11-19",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply notification rules for certified signature and seal devices",
+        "es": "Aplicar las reglas de notificación de dispositivos certificados de firma y sello"
+      },
+      "audience": {
+        "en": "EU Member States",
+        "es": "Estados miembros de la UE"
+      },
+      "obligation": {
+        "en": "Notify the Commission about certified qualified electronic signature and seal creation devices through the specified electronic channel. The Official Journal corrigendum changed the application date from 19 December to 19 November 2025.",
+        "es": "Notificar a la Comisión los dispositivos certificados de creación de firma y sello cualificados mediante el canal electrónico previsto. La corrección del Diario Oficial cambió la fecha de aplicación del 19 de diciembre al 19 de noviembre de 2025."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1570-corrigendum",
+          "article": {
+            "en": "Correction to Art. 2 of Regulation (EU) 2025/1570",
+            "es": "Corrección del art. 2 del Reglamento (UE) 2025/1570"
+          }
+        },
+        {
+          "source": "eu-2025-1570",
+          "article": {
+            "en": "Arts. 1–2",
+            "es": "Arts. 1–2"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z"
     },
     {
       "id": "eu-2025-2527-publication",
@@ -1682,8 +2005,13 @@
         }
       ],
       "reviewedOn": "2026-12-03",
-      "sequence": 1,
-      "revisedAt": "2026-12-02T23:30:16Z"
+      "sequence": 2,
+      "revisedAt": "2026-12-03T06:48:49Z",
+      "dateRole": "reference",
+      "dateNote": {
+        "en": "The English and Spanish texts use different wording for whether the date shown is included.",
+        "es": "Las versiones inglesa y española emplean fórmulas distintas sobre la inclusión del día indicado."
+      }
     },
     {
       "id": "eu-remote-device-management-transition-end",
@@ -2100,8 +2428,8 @@
         }
       ],
       "reviewedOn": "2026-12-03",
-      "sequence": 0,
-      "revisedAt": "2026-12-02T23:19:45Z",
+      "sequence": 1,
+      "revisedAt": "2026-12-03T06:48:49Z",
       "basis": {
         "type": "calculated",
         "anchors": [
@@ -2113,6 +2441,11 @@
         ],
         "unit": "months",
         "amount": 24
+      },
+      "dateRole": "reference",
+      "dateNote": {
+        "en": "This is the nominal calendar anniversary. The applicable rules on non-working days can affect the cutoff for a particular action.",
+        "es": "Es el aniversario civil. Las reglas aplicables sobre días inhábiles pueden afectar al vencimiento de una actuación concreta."
       }
     },
     {
@@ -2282,8 +2615,8 @@
         }
       ],
       "reviewedOn": "2026-12-03",
-      "sequence": 0,
-      "revisedAt": "2026-12-02T23:19:45Z",
+      "sequence": 1,
+      "revisedAt": "2026-12-03T06:48:49Z",
       "basis": {
         "type": "calculated",
         "anchors": [
@@ -2295,6 +2628,11 @@
         ],
         "unit": "months",
         "amount": 24
+      },
+      "dateRole": "reference",
+      "dateNote": {
+        "en": "This is the nominal calendar anniversary. The applicable rules on non-working days can affect the cutoff for a particular action.",
+        "es": "Es el aniversario civil. Las reglas aplicables sobre días inhábiles pueden afectar al vencimiento de una actuación concreta."
       }
     },
     {
@@ -2415,8 +2753,13 @@
         }
       ],
       "reviewedOn": "2026-12-03",
-      "sequence": 0,
-      "revisedAt": "2026-12-02T23:19:45Z"
+      "sequence": 1,
+      "revisedAt": "2026-12-03T06:48:49Z",
+      "dateRole": "reference",
+      "dateNote": {
+        "en": "This is the date named in Article 17(3). Article 18(4)(d) refers to filing before that date. Whether filing on the date avoids the related infringement remains open.",
+        "es": "Es la fecha indicada en el artículo 17.3. El artículo 18.4.d) habla de presentar el informe antes de esa fecha. La inclusión del propio día en el plazo a efectos de la infracción queda abierta."
+      }
     },
     {
       "id": "eu-public-signature-format-application",
@@ -2602,6 +2945,68 @@
       "revisedAt": "2026-12-02T23:19:45Z"
     },
     {
+      "id": "eu-2025-1566-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2027-08-19",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply standards for verification of identity and attributes",
+        "es": "Aplicar las normas de verificación de identidad y atributos"
+      },
+      "audience": {
+        "en": "Providers issuing qualified certificates or qualified electronic attestations of attributes",
+        "es": "Prestadores que expiden certificados cualificados o declaraciones electrónicas cualificadas de atributos"
+      },
+      "obligation": {
+        "en": "Apply the reference standards and specifications for identity and attribute verification at issuance under Article 24(1c) of eIDAS.",
+        "es": "Aplicar las normas de referencia y especificaciones para verificar la identidad y los atributos en la expedición, conforme al artículo 24.1 quater de eIDAS."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1566",
+          "article": {
+            "en": "Arts. 1–2 and Annex",
+            "es": "Arts. 1–2 y anexo"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z"
+    },
+    {
+      "id": "eu-2025-1567-application",
+      "jurisdiction": "EU",
+      "kind": "application",
+      "date": "2027-08-19",
+      "status": "confirmed",
+      "title": {
+        "en": "Apply standards for qualified remote signature and seal device management",
+        "es": "Aplicar las normas de gestión cualificada de dispositivos remotos de firma y sello"
+      },
+      "audience": {
+        "en": "Providers of qualified services managing remote signature or seal creation devices",
+        "es": "Prestadores de servicios cualificados de gestión de dispositivos remotos de creación de firma o sello"
+      },
+      "obligation": {
+        "en": "Apply the reference standards and specifications for qualified services managing remote qualified signature and seal creation devices.",
+        "es": "Aplicar las normas de referencia y especificaciones para los servicios cualificados de gestión de dispositivos cualificados remotos de creación de firma y sello."
+      },
+      "references": [
+        {
+          "source": "eu-2025-1567",
+          "article": {
+            "en": "Arts. 1–2 and Annex",
+            "es": "Arts. 1–2 y anexo"
+          }
+        }
+      ],
+      "reviewedOn": "2026-12-03",
+      "sequence": 0,
+      "revisedAt": "2026-12-03T06:48:49Z"
+    },
+    {
       "id": "eu-private-wallet-acceptance",
       "jurisdiction": "EU",
       "kind": "deadline",
@@ -2685,8 +3090,8 @@
         }
       ],
       "reviewedOn": "2026-12-03",
-      "sequence": 0,
-      "revisedAt": "2026-12-02T23:19:45Z",
+      "sequence": 1,
+      "revisedAt": "2026-12-03T06:48:49Z",
       "basis": {
         "type": "calculated",
         "anchors": [
@@ -2698,6 +3103,11 @@
         ],
         "unit": "months",
         "amount": 36
+      },
+      "dateRole": "reference",
+      "dateNote": {
+        "en": "This is the nominal calendar anniversary. The applicable rules on non-working days can affect the cutoff for a particular action.",
+        "es": "Es el aniversario civil. Las reglas aplicables sobre días inhábiles pueden afectar al vencimiento de una actuación concreta."
       }
     },
     {

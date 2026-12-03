@@ -6,17 +6,24 @@ const list = document.querySelector('[data-timeline]');
 const rows = [...list.children];
 const count = document.querySelector('.result-count');
 const empty = document.querySelector('.empty');
+let showingPast = false;
+let displayedDay;
+
+function localToday() {
+  const now = new Date();
+  return { EU: jurisdictionDate('EU', now), ES: jurisdictionDate('ES', now) };
+}
 
 function refresh() {
   const filters = Object.fromEntries(new FormData(form));
-  const now = new Date();
-  const today = { EU: jurisdictionDate('EU', now), ES: jurisdictionDate('ES', now) };
-  const matches = new Set(selectDates(rows.map((row) => row.dataset), filters, today));
-  const ordered = filters.period === 'past' ? [...rows].reverse() : rows;
-  for (const row of ordered) {
-    row.hidden = !matches.has(row.dataset);
-    list.append(row);
+  displayedDay = localToday();
+  const matches = new Set(selectDates(rows.map((row) => row.dataset), filters, displayedDay));
+  const past = filters.period === 'past';
+  if (showingPast !== past) {
+    for (const row of past ? [...rows].reverse() : rows) list.append(row);
+    showingPast = past;
   }
+  for (const row of rows) row.hidden = !matches.has(row.dataset);
   const label = matches.size === 1 ? count.dataset.one : count.dataset.many;
   count.textContent = matches.size + ' ' + label;
   empty.hidden = matches.size > 0;
@@ -31,6 +38,10 @@ document.addEventListener('visibilitychange', () => {
 });
 refresh();
 form.hidden = false;
+setInterval(() => {
+  const today = localToday();
+  if (today.EU !== displayedDay.EU || today.ES !== displayedDay.ES) refresh();
+}, 60_000);
 
 const subscription = document.querySelector('[data-subscription]');
 const feed = document.querySelector('link[type="text/calendar"]');

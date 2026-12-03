@@ -1,9 +1,10 @@
 # Source review
 
-Reviewed on 3 December 2026 in Madrid. Dataset 1.0.1 has 64 verified dated milestones, including 16 on or
-after the review date, and six undated watch items. The source registry contains 28 official references
-and reading aids. The dated records comprise 20 publications, 19 entries into force, 10 applications,
-11 deadlines, three transition ends and one public hearing closure.
+Reviewed on 3 December 2026 in Madrid. Dataset 1.0.2 has 74 dated milestones, including 18 on or after
+the review date, and six undated watch items. The source registry contains 32 official references and
+reading aids. The dated records comprise 24 publications, 22 entries into force, 13 applications,
+11 deadlines, three transition ends and one public hearing closure. Five dated records display a
+reference date with an explicit interpretation note.
 
 ## European Union
 
@@ -27,7 +28,8 @@ records the civil anniversary. Application of holiday rules to specific actors a
 | --- | --- |
 | 29 April 2026 | Updated trusted-list format, [Decision 2025/2164, Article 2](https://eur-lex.europa.eu/eli/dec_impl/2025/2164/oj). |
 | 7 May 2026 | Security incident information system, [Regulation 2025/847, Articles 10–11](https://eur-lex.europa.eu/eli/reg_impl/2025/847/oj). |
-| 21 May 2026 | Review report, legacy certificate and remote-device management transitions, and conformity reports for providers qualified before 20 May 2024. [Regulation 2024/1183, Article 1(50)–(51)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) |
+| 19 November 2025 | Notification rules for certified qualified signature and seal creation devices apply from the November date in the August corrigendum. [Regulation 2025/1570, Article 2](https://eur-lex.europa.eu/eli/reg_impl/2025/1570/oj) · [Corrigendum](https://eur-lex.europa.eu/eli/reg_impl/2025/1570/corrigendum/2025-08-20/oj) |
+| 21 May 2026 | Review report, legacy certificate and remote-device management transitions, and the reference date for conformity reports by providers qualified before 20 May 2024. [Regulation 2024/1183, Article 1(50)–(51)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) |
 | 19 August 2026 | Attribute rules in Articles 6–9, [Regulation 2025/1569, Article 11](https://eur-lex.europa.eu/eli/reg_impl/2025/1569/oj). |
 | 24 December 2026 | Cross-border identity matching and wallet-relying party registration start to apply. Registration still has that date in consolidated Article 11 after the July 2026 amendment. [Regulation 2025/846, Article 6](https://eur-lex.europa.eu/eli/reg_impl/2025/846/oj) · [Consolidated Regulation 2025/848, Article 11](https://eur-lex.europa.eu/eli/reg_impl/2025/848/2026-08-11/eng) · [Regulation 2026/1730](https://eur-lex.europa.eu/eli/reg_impl/2026/1730/oj) |
 | 1 January 2027 | The changed Article 9 verification mechanisms and signed or sealed results apply. [Regulation 2026/1735, Articles 1(3) and 2](https://eur-lex.europa.eu/eli/reg_impl/2026/1735/oj) |
@@ -35,6 +37,7 @@ records the civil anniversary. Application of holiday rules to specific actors a
 | 23 February 2027 | Selected signature and seal format rules, distinct from the instrument's February 2026 entry into force. [Regulation 2026/248, Article 6](https://eur-lex.europa.eu/eli/reg_impl/2026/248/oj) |
 | 31 March 2027 | Annual reports from wallet supervisory bodies, trust service supervisory bodies and Member States. [Regulation 2024/1183, Article 1(47) and (49), new Articles 46a(6), 46b(6), 48a(4)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) |
 | 21 May 2027 | The transition for legacy secure signature creation devices reaches its stated end. [Regulation 2024/1183, Article 1(51), amended Article 51(1)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) |
+| 19 August 2027 | Standards start to apply for verifying identity and attributes before issuing qualified certificates or attestations, and for qualified remote signature and seal device management. Both acts were published on 30 July 2025 and entered into force on 19 August 2025. [Regulation 2025/1566, Article 2](https://eur-lex.europa.eu/eli/reg_impl/2025/1566/oj) · [Regulation 2025/1567, Article 2](https://eur-lex.europa.eu/eli/reg_impl/2025/1567/oj) |
 | 11 August 2028 | Portrait provisions and wallet validation of relying-party registration certificates. [Regulation 2026/1731, Annex I and Article 4(2)(d), (5)](https://eur-lex.europa.eu/eli/reg_impl/2026/1731/oj) |
 | 21 May 2030 | Commission progress report. [Regulation 2024/1183, Article 1(50), amended Article 49(3)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) |
 
@@ -53,8 +56,8 @@ addresses delegated powers. [Official Journal in English](https://eur-lex.europa
 Law 6/2020 was published on 12 November 2020 and entered into force the next day under its seventh final
 provision. Article 17(3) gives 1 February as the annual reporting date for the preceding year's trust
 service activity. The entry covers the 2026 reporting year. Article 18(4)(d) phrases the related
-infringement as failure to submit before 1 February. The record preserves both formulations and uses
-the Article 17(3) statutory date. It does not resolve filing cutoffs or sanctions in an individual case.
+infringement as failure to submit before 1 February. The record preserves both formulations and shows
+the Article 17(3) statutory date as a reference. The exact filing cutoff remains open.
 [BOE · Law 6/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046)
 · [Competent ministry · Trust service providers](https://digital.gob.es/digitalizacion/servicios/servicios-electronicos-confianza/prestadores-servicios-electronicos-confianza)
 
@@ -72,6 +75,10 @@ deadline also covers Spain. [Ministry hearing notice](https://digital.gob.es/min
   periods, individually scheduled reviews, generalisation of recurring obligations beyond the
   dated occurrences shown, and adjacent sector legislation. The Commission's age-verification
   recommendation is outside the binding eIDAS schedule. [Recommendation 2026/1035](https://eur-lex.europa.eu/eli/reco/2026/1035/oj)
+- The application entry for Regulation 2025/1566 links to its Annex. That annex also sets an effectiveness-test
+  deadline for the listed document-validation measures where the relevant bodies are designated, with testing
+  repeated every second year. The calendar does not enumerate those recurring test dates.
+  [Regulation 2025/1566, Annex (5)](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025R1566#page=3)
 - The date of review reflects a source check. A deadline alone does not establish implementation, compliance,
   the launch date of a particular wallet, or whether a particular entity is covered.
 - Sources were read via the web reader and checked with curl. Several direct EUR-Lex PDF requests returned

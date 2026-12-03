@@ -1,0 +1,1790 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//onbermejo//eIDAS Calendar//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Calendario eIDAS2
+BEGIN:VEVENT
+UID:es-trust-services-law-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201112
+DTEND;VALUE=DATE:20201113
+SUMMARY;LANGUAGE=es:Publicación de la Ley española 6/2020 de servicios de
+  confianza
+DESCRIPTION:Publicación de la Ley española 6/2020 de servicios de confian
+ za\nPrestadores de servicios de confianza sujetos a la ley en España\nEl 
+ BOE publica la ley nacional que complementa el marco europeo de servicios 
+ de confianza.\nBOE · Ley 6/2020 de servicios electrónicos de confianza 
+ · BOE núm. 297 · https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046\
+ n\nPublish Spain’s Trust Services Law 6/2020\nTrust service providers in
+  scope in Spain\nThe BOE publishes the national law supplementing the EU t
+ rust service framework.\nBOE · Law 6/2020 on electronic trust services ·
+  BOE No 297 · https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046
+URL:https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046
+CATEGORIES:ES,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trust-services-law-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201113
+DTEND;VALUE=DATE:20201114
+SUMMARY;LANGUAGE=es:Entrada en vigor de la Ley española 6/2020 de servicio
+ s de confianza
+DESCRIPTION:Entrada en vigor de la Ley española 6/2020 de servicios de con
+ fianza\nPrestadores de servicios de confianza sujetos a la ley en España\
+ nLa ley entra en vigor el día siguiente al de su publicación en el BOE.\
+ nBOE · Ley 6/2020 de servicios electrónicos de confianza · Disposición
+  final séptima · https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046\n
+ \nSpain’s Trust Services Law 6/2020 enters into force\nTrust service pro
+ viders in scope in Spain\nThe law enters into force the day after publicat
+ ion in the BOE.\nBOE · Law 6/2020 on electronic trust services · Final p
+ rovision 7 · https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046
+URL:https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046
+CATEGORIES:ES,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-1183-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240430
+DTEND;VALUE=DATE:20240501
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2024/1183
+DESCRIPTION:Publicación · (EU) 2024/1183\nEstados miembros y entidades su
+ jetas al Reglamento\nMarco europeo de identidad digital. El acto definitiv
+ o se publicó en el Diario Oficial de la Unión Europea.\n(EU) 2024/1183 
+ · Marco europeo de identidad digital · Diario Oficial de la Unión Europ
+ ea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%
+ 3A32024R1183\n\nPublished · (EU) 2024/1183\nEU Member States and entities
+  in scope\nEuropean Digital Identity Framework. The final act was publishe
+ d in the Official Journal.\n(EU) 2024/1183 · European Digital Identity Fr
+ amework · Official Journal\, L series · https://eur-lex.europa.eu/legal-
+ content/EN/TXT/?uri=CELEX%3A32024R1183
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-1183-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240520
+DTEND;VALUE=DATE:20240521
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2024/1183
+DESCRIPTION:Entrada en vigor · (EU) 2024/1183\nEstados miembros y entidade
+ s sujetas al Reglamento\nEl instrumento entra en vigor veinte días despu
+ és de su publicación.\n(EU) 2024/1183 · Marco europeo de identidad digi
+ tal · Art. 2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX
+ %3A32024R1183\n\nEntry into force · (EU) 2024/1183\nEU Member States and 
+ entities in scope\nThe instrument enters into force on the twentieth day f
+ ollowing publication.\n(EU) 2024/1183 · European Digital Identity Framewo
+ rk · Art. 2 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%
+ 3A32024R1183
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-commission-wallet-acts-mandate@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241121
+DTEND;VALUE=DATE:20241122
+SUMMARY;LANGUAGE=es:Vence el plazo para que la Comisión fije las normas in
+ iciales de la cartera
+DESCRIPTION:Vence el plazo para que la Comisión fije las normas iniciales 
+ de la cartera\nComisión Europea\nFijar las normas\, especificaciones y pr
+ ocedimientos iniciales de los artículos 5 bis.23 y 5 quater.6. Este es el
+  vencimiento del Reglamento de base. La adopción y la publicación de los
+  actos resultantes son hitos distintos.\n(EU) 2024/1183 · Marco europeo d
+ e identidad digital · Art. 1.5 · Art. 5 bis.23 y 5 quater.6 · https://e
+ ur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/20
+ 14 · eIDAS\, texto consolidado · Art. 5 bis.23 y 5 quater.6 · https://e
+ ur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\n
+ Deadline for the Commission to set initial wallet standards\nEuropean Comm
+ ission\nSet the initial implementing standards\, specifications and proced
+ ures under Articles 5a(23) and 5c(6). This is the deadline in the parent a
+ ct. Adoption and publication of the resulting acts are distinct milestones
+ .\n(EU) 2024/1183 · European Digital Identity Framework · Art. 1(5) · A
+ rt. 5a(23)\, 5c(6) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=
+ CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidated text · Art. 5a(
+ 23)\, 5c(6) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3
+ A02014R0910-20241018
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2977-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2024/2977
+DESCRIPTION:Publicación · (EU) 2024/2977\nProveedores de datos de identif
+ icación y de carteras\nDatos de identificación y declaraciones de atribu
+ tos. El acto definitivo se publicó en el Diario Oficial de la Unión Euro
+ pea.\n(EU) 2024/2977 · Datos de identificación y declaraciones de atribu
+ tos · Diario Oficial de la Unión Europea\, serie L · https://eur-lex.eu
+ ropa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2977\n\nPublished · (EU) 
+ 2024/2977\nPerson identification data and wallet providers\nPerson identif
+ ication data and attestations. The final act was published in the Official
+  Journal.\n(EU) 2024/2977 · Person identification data and attestations 
+ · Official Journal\, L series · https://eur-lex.europa.eu/legal-content/
+ EN/TXT/?uri=CELEX%3A32024R2977
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2977
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2979-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2024/2979
+DESCRIPTION:Publicación · (EU) 2024/2979\nProveedores de carteras y Estad
+ os miembros\nIntegridad y funciones esenciales de la cartera. El acto defi
+ nitivo se publicó en el Diario Oficial de la Unión Europea.\n(EU) 2024/2
+ 979 · Integridad y funciones esenciales de la cartera · Diario Oficial d
+ e la Unión Europea\, serie L · https://eur-lex.europa.eu/legal-content/E
+ S/TXT/?uri=CELEX%3A32024R2979\n\nPublished · (EU) 2024/2979\nWallet provi
+ ders and Member States\nWallet integrity and core functions. The final act
+  was published in the Official Journal.\n(EU) 2024/2979 · Wallet integrit
+ y and core functions · Official Journal\, L series · https://eur-lex.eur
+ opa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2979
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2979
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2980-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2024/2980
+DESCRIPTION:Publicación · (EU) 2024/2980\nEstados miembros de la UE\nNoti
+ ficaciones del ecosistema de la cartera. El acto definitivo se publicó en
+  el Diario Oficial de la Unión Europea.\n(EU) 2024/2980 · Notificaciones
+  del ecosistema de la cartera · Diario Oficial de la Unión Europea\, ser
+ ie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R
+ 2980\n\nPublished · (EU) 2024/2980\nEU Member States\nWallet ecosystem no
+ tifications. The final act was published in the Official Journal.\n(EU) 20
+ 24/2980 · Wallet ecosystem notifications · Official Journal\, L series 
+ · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2980
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2981-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2024/2981
+DESCRIPTION:Publicación · (EU) 2024/2981\nEstados miembros\, organismos d
+ e certificación y proveedores de carteras\nCertificación de carteras. El
+  acto definitivo se publicó en el Diario Oficial de la Unión Europea.\n(
+ EU) 2024/2981 · Certificación de carteras · Diario Oficial de la Unión
+  Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=
+ CELEX%3A32024R2981\n\nPublished · (EU) 2024/2981\nMember States\, certifi
+ cation bodies and wallet providers\nWallet certification. The final act wa
+ s published in the Official Journal.\n(EU) 2024/2981 · Wallet certificati
+ on · Official Journal\, L series · https://eur-lex.europa.eu/legal-conte
+ nt/EN/TXT/?uri=CELEX%3A32024R2981
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2981
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2982-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2024/2982
+DESCRIPTION:Publicación · (EU) 2024/2982\nProveedores de carteras y Estad
+ os miembros\nProtocolos e interfaces de la cartera. El acto definitivo se 
+ publicó en el Diario Oficial de la Unión Europea.\n(EU) 2024/2982 · Pro
+ tocolos e interfaces de la cartera · Diario Oficial de la Unión Europea\
+ , serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A3
+ 2024R2982\n\nPublished · (EU) 2024/2982\nWallet providers and Member Stat
+ es\nWallet protocols and interfaces. The final act was published in the Of
+ ficial Journal.\n(EU) 2024/2982 · Wallet protocols and interfaces · Offi
+ cial Journal\, L series · https://eur-lex.europa.eu/legal-content/EN/TXT/
+ ?uri=CELEX%3A32024R2982
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2982
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2977-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2024/2977
+DESCRIPTION:Entrada en vigor · (EU) 2024/2977\nProveedores de datos de ide
+ ntificación y de carteras\nEl instrumento entra en vigor veinte días des
+ pués de su publicación.\n(EU) 2024/2977 · Datos de identificación y de
+ claraciones de atributos · Art. 6 · https://eur-lex.europa.eu/legal-cont
+ ent/ES/TXT/?uri=CELEX%3A32024R2977\n\nEntry into force · (EU) 2024/2977\n
+ Person identification data and wallet providers\nThe instrument enters int
+ o force on the twentieth day following publication.\n(EU) 2024/2977 · Per
+ son identification data and attestations · Art. 6 · https://eur-lex.euro
+ pa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2977
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2977
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2979-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2024/2979
+DESCRIPTION:Entrada en vigor · (EU) 2024/2979\nProveedores de carteras y E
+ stados miembros\nEl instrumento entra en vigor veinte días después de su
+  publicación.\n(EU) 2024/2979 · Integridad y funciones esenciales de la 
+ cartera · Art. 15 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=
+ CELEX%3A32024R2979\n\nEntry into force · (EU) 2024/2979\nWallet providers
+  and Member States\nThe instrument enters into force on the twentieth day 
+ following publication.\n(EU) 2024/2979 · Wallet integrity and core functi
+ ons · Art. 15 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELE
+ X%3A32024R2979
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2979
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2980-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2024/2980
+DESCRIPTION:Entrada en vigor · (EU) 2024/2980\nEstados miembros de la UE\n
+ El instrumento entra en vigor veinte días después de su publicación.\n(
+ EU) 2024/2980 · Notificaciones del ecosistema de la cartera · Art. 6 · 
+ https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980\n\n
+ Entry into force · (EU) 2024/2980\nEU Member States\nThe instrument enter
+ s into force on the twentieth day following publication.\n(EU) 2024/2980 
+ · Wallet ecosystem notifications · Art. 6 · https://eur-lex.europa.eu/l
+ egal-content/EN/TXT/?uri=CELEX%3A32024R2980
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2981-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2024/2981
+DESCRIPTION:Entrada en vigor · (EU) 2024/2981\nEstados miembros\, organism
+ os de certificación y proveedores de carteras\nEl instrumento entra en vi
+ gor veinte días después de su publicación.\n(EU) 2024/2981 · Certifica
+ ción de carteras · Art. 22 · https://eur-lex.europa.eu/legal-content/ES
+ /TXT/?uri=CELEX%3A32024R2981\n\nEntry into force · (EU) 2024/2981\nMember
+  States\, certification bodies and wallet providers\nThe instrument enters
+  into force on the twentieth day following publication.\n(EU) 2024/2981 ·
+  Wallet certification · Art. 22 · https://eur-lex.europa.eu/legal-conten
+ t/EN/TXT/?uri=CELEX%3A32024R2981
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2981
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2982-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2024/2982
+DESCRIPTION:Entrada en vigor · (EU) 2024/2982\nProveedores de carteras y E
+ stados miembros\nEl instrumento entra en vigor veinte días después de su
+  publicación.\n(EU) 2024/2982 · Protocolos e interfaces de la cartera ·
+  Art. 8 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A320
+ 24R2982\n\nEntry into force · (EU) 2024/2982\nWallet providers and Member
+  States\nThe instrument enters into force on the twentieth day following p
+ ublication.\n(EU) 2024/2982 · Wallet protocols and interfaces · Art. 8 
+ · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2982
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2982
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-eidas-corrigendum-2025-publication@eidas-calendar.onbermejo.github.i
+ o
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY;LANGUAGE=es:Publicación de la corrección de errores de eIDAS de a
+ bril de 2025
+DESCRIPTION:Publicación de la corrección de errores de eIDAS de abril de 
+ 2025\nLectores del Reglamento (UE) 2024/1183\nEl Diario Oficial publicó u
+ na corrección del Reglamento modificativo. Los plazos de la cartera recog
+ idos aquí conservan sus períodos de referencia originales.\n2025/90317 
+ · Corrección de errores del Reglamento (UE) 2024/1183 · DO L\, 2025/903
+ 17 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R11
+ 83R(02)\n\nPublish the April 2025 eIDAS corrigendum\nReaders of Regulation
+  (EU) 2024/1183\nThe Official Journal published a corrigendum to the amend
+ ing regulation\; the wallet deadline clauses tracked here retain their ori
+ ginal reference periods.\n2025/90317 · Corrigendum to Regulation (EU) 202
+ 4/1183 · Official Journal L\, 2025/90317 · https://eur-lex.europa.eu/leg
+ al-content/EN/TXT/?uri=CELEX%3A32024R1183R(02)
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183R
+ (02)
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-846-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2025/846
+DESCRIPTION:Publicación · (EU) 2025/846\nEstados miembros y partes usuari
+ as\nCorrespondencia transfronteriza de identidad. El acto definitivo se pu
+ blicó en el Diario Oficial de la Unión Europea.\n(EU) 2025/846 · Corres
+ pondencia transfronteriza de identidad · Diario Oficial de la Unión Euro
+ pea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX
+ %3A32025R0846\n\nPublished · (EU) 2025/846\nMember States and relying par
+ ties\nCross-border identity matching. The final act was published in the O
+ fficial Journal.\n(EU) 2025/846 · Cross-border identity matching · Offic
+ ial Journal\, L series · https://eur-lex.europa.eu/legal-content/EN/TXT/?
+ uri=CELEX%3A32025R0846
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-847-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2025/847
+DESCRIPTION:Publicación · (EU) 2025/847\nEstados miembros de la UE\nRespu
+ esta a violaciones de seguridad de las carteras. El acto definitivo se pub
+ licó en el Diario Oficial de la Unión Europea.\n(EU) 2025/847 · Respues
+ ta a violaciones de seguridad de las carteras · Diario Oficial de la Uni
+ ón Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?u
+ ri=CELEX%3A32025R0847\n\nPublished · (EU) 2025/847\nEU Member States\nRes
+ ponse to wallet security breaches. The final act was published in the Offi
+ cial Journal.\n(EU) 2025/847 · Response to wallet security breaches · Of
+ ficial Journal\, L series · https://eur-lex.europa.eu/legal-content/EN/TX
+ T/?uri=CELEX%3A32025R0847
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-848-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2025/848
+DESCRIPTION:Publicación · (EU) 2025/848\nEstados miembros\, responsables 
+ del registro y partes usuarias de la cartera\nRegistro de partes usuarias 
+ de la cartera. El acto definitivo se publicó en el Diario Oficial de la U
+ nión Europea.\n(EU) 2025/848 · Registro de partes usuarias de la cartera
+  · Diario Oficial de la Unión Europea\, serie L · https://eur-lex.europ
+ a.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0848\n\nPublished · (EU) 202
+ 5/848\nMember States\, registrars and wallet-relying parties\nWallet-relyi
+ ng party registration. The final act was published in the Official Journal
+ .\n(EU) 2025/848 · Wallet-relying party registration · Official Journal\
+ , L series · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A
+ 32025R0848
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0848
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-849-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2025/849
+DESCRIPTION:Publicación · (EU) 2025/849\nEstados miembros de la UE\nLista
+  de carteras certificadas. El acto definitivo se publicó en el Diario Ofi
+ cial de la Unión Europea.\n(EU) 2025/849 · Lista de carteras certificada
+ s · Diario Oficial de la Unión Europea\, serie L · https://eur-lex.euro
+ pa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0849\n\nPublished · (EU) 20
+ 25/849\nEU Member States\nList of certified wallets. The final act was pub
+ lished in the Official Journal.\n(EU) 2025/849 · List of certified wallet
+ s · Official Journal\, L series · https://eur-lex.europa.eu/legal-conten
+ t/EN/TXT/?uri=CELEX%3A32025R0849
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0849
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-846-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250527
+DTEND;VALUE=DATE:20250528
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2025/846
+DESCRIPTION:Entrada en vigor · (EU) 2025/846\nEstados miembros y partes us
+ uarias\nEl instrumento entra en vigor. Algunas disposiciones o el instrume
+ nto modificado tienen una fecha de aplicación distinta.\n(EU) 2025/846 ·
+  Correspondencia transfronteriza de identidad · Art. 6 · https://eur-lex
+ .europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846\n\nEntry into forc
+ e · (EU) 2025/846\nMember States and relying parties\nThe instrument ente
+ rs into force. Specific provisions or the amended instrument have a separa
+ te application date.\n(EU) 2025/846 · Cross-border identity matching · A
+ rt. 6 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025
+ R0846
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-847-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250527
+DTEND;VALUE=DATE:20250528
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2025/847
+DESCRIPTION:Entrada en vigor · (EU) 2025/847\nEstados miembros de la UE\nE
+ l instrumento entra en vigor. Algunas disposiciones o el instrumento modif
+ icado tienen una fecha de aplicación distinta.\n(EU) 2025/847 · Respuest
+ a a violaciones de seguridad de las carteras · Art. 11 · https://eur-lex
+ .europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847\n\nEntry into forc
+ e · (EU) 2025/847\nEU Member States\nThe instrument enters into force. Sp
+ ecific provisions or the amended instrument have a separate application da
+ te.\n(EU) 2025/847 · Response to wallet security breaches · Art. 11 · h
+ ttps://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R0847
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-848-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250527
+DTEND;VALUE=DATE:20250528
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2025/848
+DESCRIPTION:Entrada en vigor · (EU) 2025/848\nEstados miembros\, responsab
+ les del registro y partes usuarias de la cartera\nEl instrumento entra en 
+ vigor. Algunas disposiciones o el instrumento modificado tienen una fecha 
+ de aplicación distinta.\n(EU) 2025/848 · Registro de partes usuarias de 
+ la cartera · Art. 11 · https://eur-lex.europa.eu/legal-content/ES/TXT/?u
+ ri=CELEX%3A32025R0848\n\nEntry into force · (EU) 2025/848\nMember States\
+ , registrars and wallet-relying parties\nThe instrument enters into force.
+  Specific provisions or the amended instrument have a separate application
+  date.\n(EU) 2025/848 · Wallet-relying party registration · Art. 11 · h
+ ttps://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R0848
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0848
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-849-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250527
+DTEND;VALUE=DATE:20250528
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2025/849
+DESCRIPTION:Entrada en vigor · (EU) 2025/849\nEstados miembros de la UE\nE
+ l instrumento entra en vigor veinte días después de su publicación.\n(E
+ U) 2025/849 · Lista de carteras certificadas · Art. 4 · https://eur-lex
+ .europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0849\n\nEntry into forc
+ e · (EU) 2025/849\nEU Member States\nThe instrument enters into force on 
+ the twentieth day following publication.\n(EU) 2025/849 · List of certifi
+ ed wallets · Art. 4 · https://eur-lex.europa.eu/legal-content/EN/TXT/?ur
+ i=CELEX%3A32025R0849
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0849
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1569-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2025/1569
+DESCRIPTION:Publicación · (EU) 2025/1569\nEstados miembros\, Comisión y 
+ proveedores de declaraciones\nDeclaraciones de atributos. El acto definiti
+ vo se publicó en el Diario Oficial de la Unión Europea.\n(EU) 2025/1569 
+ · Declaraciones de atributos · Diario Oficial de la Unión Europea\, ser
+ ie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R
+ 1569\n\nPublished · (EU) 2025/1569\nMember States\, Commission and attest
+ ation providers\nAttestations of attributes. The final act was published i
+ n the Official Journal.\n(EU) 2025/1569 · Attestations of attributes · O
+ fficial Journal\, L series · https://eur-lex.europa.eu/legal-content/EN/T
+ XT/?uri=CELEX%3A32025R1569
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1569-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2025/1569
+DESCRIPTION:Entrada en vigor · (EU) 2025/1569\nEstados miembros\, Comisió
+ n y proveedores de declaraciones\nEl instrumento entra en vigor. Algunas d
+ isposiciones o el instrumento modificado tienen una fecha de aplicación d
+ istinta.\n(EU) 2025/1569 · Declaraciones de atributos · Art. 11 · https
+ ://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569\n\nEntry
+  into force · (EU) 2025/1569\nMember States\, Commission and attestation 
+ providers\nThe instrument enters into force. Specific provisions or the am
+ ended instrument have a separate application date.\n(EU) 2025/1569 · Atte
+ stations of attributes · Art. 11 · https://eur-lex.europa.eu/legal-conte
+ nt/EN/TXT/?uri=CELEX%3A32025R1569
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2164-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2025/2164
+DESCRIPTION:Publicación · (EU) 2025/2164\nEstados miembros de la UE\nForm
+ ato común de las listas de confianza. El acto definitivo se publicó en e
+ l Diario Oficial de la Unión Europea.\n(EU) 2025/2164 · Formato común d
+ e las listas de confianza · Diario Oficial de la Unión Europea\, serie L
+  · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025D2164
+ \n\nPublished · (EU) 2025/2164\nEU Member States\nTrusted list template. 
+ The final act was published in the Official Journal.\n(EU) 2025/2164 · Tr
+ usted list template · Official Journal\, L series · https://eur-lex.euro
+ pa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025D2164
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025D2164
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2164-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251117
+DTEND;VALUE=DATE:20251118
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2025/2164
+DESCRIPTION:Entrada en vigor · (EU) 2025/2164\nEstados miembros de la UE\n
+ El instrumento entra en vigor. Algunas disposiciones o el instrumento modi
+ ficado tienen una fecha de aplicación distinta.\n(EU) 2025/2164 · Format
+ o común de las listas de confianza · Art. 2 · https://eur-lex.europa.eu
+ /legal-content/ES/TXT/?uri=CELEX%3A32025D2164\n\nEntry into force · (EU) 
+ 2025/2164\nEU Member States\nThe instrument enters into force. Specific pr
+ ovisions or the amended instrument have a separate application date.\n(EU)
+  2025/2164 · Trusted list template · Art. 2 · https://eur-lex.europa.eu
+ /legal-content/EN/TXT/?uri=CELEX%3A32025D2164
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025D2164
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2527-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2025/2527
+DESCRIPTION:Publicación · (EU) 2025/2527\nEmisores de certificados cualif
+ icados de autenticación de sitios web\nCertificados de autenticación de 
+ sitios web. El acto definitivo se publicó en el Diario Oficial de la Uni
+ ón Europea.\n(EU) 2025/2527 · Certificados de autenticación de sitios w
+ eb · Diario Oficial de la Unión Europea\, serie L · https://eur-lex.eur
+ opa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527\n\nPublished · (EU) 2
+ 025/2527\nIssuers of qualified website authentication certificates\nWebsit
+ e authentication certificates. The final act was published in the Official
+  Journal.\n(EU) 2025/2527 · Website authentication certificates · Offici
+ al Journal\, L series · https://eur-lex.europa.eu/legal-content/EN/TXT/?u
+ ri=CELEX%3A32025R2527
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2527-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2025/2527
+DESCRIPTION:Entrada en vigor · (EU) 2025/2527\nEmisores de certificados cu
+ alificados de autenticación de sitios web\nEl instrumento entra en vigor.
+  Algunas disposiciones o el instrumento modificado tienen una fecha de apl
+ icación distinta.\n(EU) 2025/2527 · Certificados de autenticación de si
+ tios web · Art. 2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=
+ CELEX%3A32025R2527\n\nEntry into force · (EU) 2025/2527\nIssuers of quali
+ fied website authentication certificates\nThe instrument enters into force
+ . Specific provisions or the amended instrument have a separate applicatio
+ n date.\n(EU) 2025/2527 · Website authentication certificates · Art. 2 
+ · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R2527
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-248-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2026/248
+DESCRIPTION:Publicación · (EU) 2026/248\nEstados miembros y organismos de
+ l sector público\nFormatos de firmas y sellos avanzados. El acto definiti
+ vo se publicó en el Diario Oficial de la Unión Europea.\n(EU) 2026/248 
+ · Formatos de firmas y sellos avanzados · Diario Oficial de la Unión Eu
+ ropea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CEL
+ EX%3A32026R0248\n\nPublished · (EU) 2026/248\nMember States and public se
+ ctor bodies\nAdvanced signature and seal formats. The final act was publis
+ hed in the Official Journal.\n(EU) 2026/248 · Advanced signature and seal
+  formats · Official Journal\, L series · https://eur-lex.europa.eu/legal
+ -content/EN/TXT/?uri=CELEX%3A32026R0248
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-248-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2026/248
+DESCRIPTION:Entrada en vigor · (EU) 2026/248\nEstados miembros y organismo
+ s del sector público\nEl instrumento entra en vigor. Algunas disposicione
+ s o el instrumento modificado tienen una fecha de aplicación distinta.\n(
+ EU) 2026/248 · Formatos de firmas y sellos avanzados · Art. 6 · https:/
+ /eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248\n\nEntry i
+ nto force · (EU) 2026/248\nMember States and public sector bodies\nThe in
+ strument enters into force. Specific provisions or the amended instrument 
+ have a separate application date.\n(EU) 2026/248 · Advanced signature and
+  seal formats · Art. 6 · https://eur-lex.europa.eu/legal-content/EN/TXT/
+ ?uri=CELEX%3A32026R0248
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-798-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2026/798
+DESCRIPTION:Publicación · (EU) 2026/798\nProveedores de carteras y Estado
+ s miembros\nIncorporación remota a la cartera. El acto definitivo se publ
+ icó en el Diario Oficial de la Unión Europea.\n(EU) 2026/798 · Incorpor
+ ación remota a la cartera · Diario Oficial de la Unión Europea\, serie 
+ L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R079
+ 8\n\nPublished · (EU) 2026/798\nWallet providers and Member States\nRemot
+ e wallet onboarding. The final act was published in the Official Journal.\
+ n(EU) 2026/798 · Remote wallet onboarding · Official Journal\, L series 
+ · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0798
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0798
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-798-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2026/798
+DESCRIPTION:Entrada en vigor · (EU) 2026/798\nProveedores de carteras y Es
+ tados miembros\nEl instrumento entra en vigor veinte días después de su 
+ publicación.\n(EU) 2026/798 · Incorporación remota a la cartera · Art.
+  2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R07
+ 98\n\nEntry into force · (EU) 2026/798\nWallet providers and Member State
+ s\nThe instrument enters into force on the twentieth day following publica
+ tion.\n(EU) 2026/798 · Remote wallet onboarding · Art. 2 · https://eur-
+ lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0798
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0798
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-trusted-list-format-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY;LANGUAGE=es:Aplicar el formato actualizado de listas de confianza
+DESCRIPTION:Aplicar el formato actualizado de listas de confianza\nEstados 
+ miembros de la UE\nAplicar el anexo I modificado de la Decisión de Ejecuc
+ ión (UE) 2015/1505 para las listas nacionales de confianza\, incluida la 
+ norma de referencia actualizada.\n(EU) 2025/2164 · Formato común de las 
+ listas de confianza · Arts. 1–2 y anexo · https://eur-lex.europa.eu/le
+ gal-content/ES/TXT/?uri=CELEX%3A32025D2164\n\nApply the updated trusted li
+ st template\nEU Member States\nApply the amended Annex I to Implementing D
+ ecision (EU) 2015/1505 for national trusted lists\, including the updated 
+ reference standard.\n(EU) 2025/2164 · Trusted list template · Arts. 1–
+ 2 and Annex · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3
+ A32025D2164
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025D2164
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-security-reporting-application@eidas-calendar.onbermejo.githu
+ b.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY;LANGUAGE=es:Aplicar el canal de notificación de incidentes de la c
+ artera
+DESCRIPTION:Aplicar el canal de notificación de incidentes de la cartera\n
+ Estados miembros de la UE\nUtilizar CIRAS o un sistema equivalente acordad
+ o para remitir la información sobre incidentes indicada en el artículo 1
+ 0 a la Comisión y los puntos de contacto únicos nacionales.\n(EU) 2025/8
+ 47 · Respuesta a violaciones de seguridad de las carteras · Arts. 10–1
+ 1 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R084
+ 7\n\nApply the wallet security incident reporting channel\nEU Member State
+ s\nUse CIRAS or an equivalent agreed system to send the wallet incident in
+ formation specified in Article 10 to the Commission and national single po
+ ints of contact.\n(EU) 2025/847 · Response to wallet security breaches ·
+  Arts. 10–11 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELE
+ X%3A32025R0847
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-commission-eidas-review-report@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY;LANGUAGE=es:Presentar el informe de la Comisión sobre la aplicaci
+ ón de eIDAS
+DESCRIPTION:Presentar el informe de la Comisión sobre la aplicación de eI
+ DAS\nComisión Europea\nInformar al Parlamento Europeo y al Consejo sobre 
+ la aplicación del Reglamento.\n(EU) 2024/1183 · Marco europeo de identid
+ ad digital · Art. 1.50 · Art. 49.1 · https://eur-lex.europa.eu/legal-co
+ ntent/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, texto conso
+ lidado · Art. 49.1 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri
+ =CELEX%3A02014R0910-20241018\n\nSubmit the Commission review of eIDAS impl
+ ementation\nEuropean Commission\nReport to the European Parliament and the
+  Council on the application of the Regulation.\n(EU) 2024/1183 · European
+  Digital Identity Framework · Art. 1(50) · Art. 49(1) · https://eur-lex
+ .europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · 
+ eIDAS\, consolidated text · Art. 49(1) · https://eur-lex.europa.eu/legal
+ -content/EN/TXT/?uri=CELEX%3A02014R0910-20241018
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-legacy-signature-certificates-transition-end@eidas-calendar.onbermej
+ o.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY;LANGUAGE=es:Fin de la transición de los certificados cualificados 
+ de firma anteriores
+DESCRIPTION:Fin de la transición de los certificados cualificados de firma
+  anteriores\nEmisores y titulares de certificados cualificados anteriores\
+ nFinaliza el reconocimiento transitorio de los certificados cualificados d
+ e firma expedidos a personas físicas conforme a la Directiva 1999/93/CE.\
+ n(EU) 2024/1183 · Marco europeo de identidad digital · Art. 1.51 · Art.
+  51.2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024
+ R1183\n(EU) 910/2014 · eIDAS\, texto consolidado · Art. 51.2 · https://
+ eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\
+ nEnd of the transition for legacy qualified signature certificates\nCertif
+ icate issuers and holders of legacy qualified certificates\nEnds the trans
+ itional recognition of qualified signature certificates issued to natural 
+ persons under Directive 1999/93/EC.\n(EU) 2024/1183 · European Digital Id
+ entity Framework · Art. 1(51) · Art. 51(2) · https://eur-lex.europa.eu/
+ legal-content/EN/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, con
+ solidated text · Art. 51(2) · https://eur-lex.europa.eu/legal-content/EN
+ /TXT/?uri=CELEX%3A02014R0910-20241018
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,transition-end
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-qualified-provider-conformity-report@eidas-calendar.onbermejo.github
+ .io
+DTSTAMP:20261202T233016Z
+LAST-MODIFIED:20261202T233016Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY;LANGUAGE=es:Presentar el informe transitorio de conformidad de pres
+ tadores cualificados
+DESCRIPTION:Presentar el informe transitorio de conformidad de prestadores 
+ cualificados\nPrestadores de servicios de confianza cualificados antes del
+  20 de mayo de 2024\nPresentar cuanto antes al organismo de supervisión e
+ l informe de evaluación de conformidad con el artículo 24.1\, 1 bis y 1 
+ ter. La versión española dice antes del 21 de mayo de 2026. La inglesa u
+ tiliza una fórmula equivalente a a más tardar el 21 de mayo de 2026. Se 
+ muestra la fecha de referencia citada en ambos textos.\n(EU) 2024/1183 · 
+ Marco europeo de identidad digital · Art. 1.51 · Art. 51.4 · https://eu
+ r-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/201
+ 4 · eIDAS\, texto consolidado · Art. 51.4 · https://eur-lex.europa.eu/l
+ egal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\nDOUE · Versión esp
+ añola del Reglamento (UE) 2024/1183 · Artículo 51(4)\, p. 49 · https:/
+ /www.boe.es/doue/2024/1183/L00001-00056.pdf#page=49\n\nSubmit the transiti
+ onal qualified provider conformity report\nTrust service providers granted
+  qualified status before 20 May 2024\nSubmit a conformity assessment repor
+ t for Article 24(1)\, (1a) and (1b) to the supervisory body as soon as pos
+ sible. The English version says by 21 May 2026. The Spanish version says b
+ efore 21 May 2026. The date shown is the reference date named in both text
+ s.\n(EU) 2024/1183 · European Digital Identity Framework · Art. 1(51) ·
+  Art. 51(4) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3
+ A32024R1183\n(EU) 910/2014 · eIDAS\, consolidated text · Art. 51(4) · h
+ ttps://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0910-2024
+ 1018\nOfficial Journal · Spanish version of (EU) 2024/1183 · Article 51(
+ 4)\, p. 49 (Spanish) · https://www.boe.es/doue/2024/1183/L00001-00056.pdf
+ #page=49
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-remote-device-management-transition-end@eidas-calendar.onbermejo.git
+ hub.io
+DTSTAMP:20261202T233016Z
+LAST-MODIFIED:20261202T233016Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY;LANGUAGE=es:Fin de la transición de los servicios de gestión del 
+ artículo 51.3
+DESCRIPTION:Fin de la transición de los servicios de gestión del artícul
+ o 51.3\nPrestadores cualificados de servicios de confianza\nLa versión in
+ glesa describe la excepción transitoria en términos de gestión de dispo
+ sitivos cualificados remotos de creación de firma y sello. La versión es
+ pañola se refiere a la gestión de certificados cualificados de firma ele
+ ctrónica en la cláusula que permite continuar la actividad. Ambas indica
+ n el 21 de mayo de 2026 como fecha de transición.\n(EU) 2024/1183 · Marc
+ o europeo de identidad digital · Art. 1.51 · Art. 51.3 · https://eur-le
+ x.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 ·
+  eIDAS\, texto consolidado · Art. 51.3 · https://eur-lex.europa.eu/legal
+ -content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\nDOUE · Versión españo
+ la del Reglamento (UE) 2024/1183 · Artículo 51(3)\, p. 49 · https://www
+ .boe.es/doue/2024/1183/L00001-00056.pdf#page=49\n\nEnd of the management-s
+ ervices transition under Article 51(3)\nQualified trust service providers\
+ nThe English version describes the transitional exception in terms of mana
+ ging remote qualified signature and seal creation devices. The Spanish ver
+ sion refers to managing qualified electronic signature certificates in its
+  operative clause. Both specify 21 May 2026 as the transition date.\n(EU) 
+ 2024/1183 · European Digital Identity Framework · Art. 1(51) · Art. 51(
+ 3) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R11
+ 83\n(EU) 910/2014 · eIDAS\, consolidated text · Art. 51(3) · https://eu
+ r-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0910-20241018\nOff
+ icial Journal · Spanish version of (EU) 2024/1183 · Article 51(3)\, p. 4
+ 9 (Spanish) · https://www.boe.es/doue/2024/1183/L00001-00056.pdf#page=49
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,transition-end
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1730-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2026/1730
+DESCRIPTION:Publicación · (EU) 2026/1730\nEstados miembros\, responsables
+  del registro y proveedores de certificados\nModificación del registro de
+  partes usuarias. El acto definitivo se publicó en el Diario Oficial de l
+ a Unión Europea.\n(EU) 2026/1730 · Modificación del registro de partes 
+ usuarias · Diario Oficial de la Unión Europea\, serie L · https://eur-l
+ ex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1730\n\nPublished · 
+ (EU) 2026/1730\nMember States\, registrars and certificate providers\nAmen
+ dment on wallet-relying party registration. The final act was published in
+  the Official Journal.\n(EU) 2026/1730 · Amendment on wallet-relying part
+ y registration · Official Journal\, L series · https://eur-lex.europa.eu
+ /legal-content/EN/TXT/?uri=CELEX%3A32026R1730
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1730
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1731-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2026/1731
+DESCRIPTION:Publicación · (EU) 2026/1731\nProveedores de carteras y Estad
+ os miembros\nModificación de las normas técnicas de la cartera. El acto 
+ definitivo se publicó en el Diario Oficial de la Unión Europea.\n(EU) 20
+ 26/1731 · Modificación de las normas técnicas de la cartera · Diario O
+ ficial de la Unión Europea\, serie L · https://eur-lex.europa.eu/legal-c
+ ontent/ES/TXT/?uri=CELEX%3A32026R1731\n\nPublished · (EU) 2026/1731\nWall
+ et providers and Member States\nAmendment on wallet standards. The final a
+ ct was published in the Official Journal.\n(EU) 2026/1731 · Amendment on 
+ wallet standards · Official Journal\, L series · https://eur-lex.europa.
+ eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1731
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1735-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY;LANGUAGE=es:Publicación · (EU) 2026/1735
+DESCRIPTION:Publicación · (EU) 2026/1735\nEstados miembros\, fuentes aut
+ énticas y proveedores de declaraciones\nModificación de las declaracione
+ s de atributos. El acto definitivo se publicó en el Diario Oficial de la 
+ Unión Europea.\n(EU) 2026/1735 · Modificación de las declaraciones de a
+ tributos · Diario Oficial de la Unión Europea\, serie L · https://eur-l
+ ex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735\n\nPublished · 
+ (EU) 2026/1735\nMember States\, authentic sources and attestation provider
+ s\nAmendment on attribute attestations. The final act was published in the
+  Official Journal.\n(EU) 2026/1735 · Amendment on attribute attestations 
+ · Official Journal\, L series · https://eur-lex.europa.eu/legal-content/
+ EN/TXT/?uri=CELEX%3A32026R1735
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735
+CATEGORIES:EU,publication
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1730-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2026/1730
+DESCRIPTION:Entrada en vigor · (EU) 2026/1730\nEstados miembros\, responsa
+ bles del registro y proveedores de certificados\nEl instrumento entra en v
+ igor. Algunas disposiciones o el instrumento modificado tienen una fecha d
+ e aplicación distinta.\n(EU) 2026/1730 · Modificación del registro de p
+ artes usuarias · Art. 2 · https://eur-lex.europa.eu/legal-content/ES/TXT
+ /?uri=CELEX%3A32026R1730\n\nEntry into force · (EU) 2026/1730\nMember Sta
+ tes\, registrars and certificate providers\nThe instrument enters into for
+ ce. Specific provisions or the amended instrument have a separate applicat
+ ion date.\n(EU) 2026/1730 · Amendment on wallet-relying party registratio
+ n · Art. 2 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3
+ A32026R1730
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1730
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1731-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2026/1731
+DESCRIPTION:Entrada en vigor · (EU) 2026/1731\nProveedores de carteras y E
+ stados miembros\nEl instrumento entra en vigor. Algunas disposiciones o el
+  instrumento modificado tienen una fecha de aplicación distinta.\n(EU) 20
+ 26/1731 · Modificación de las normas técnicas de la cartera · Art. 5 
+ · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731\
+ n\nEntry into force · (EU) 2026/1731\nWallet providers and Member States\
+ nThe instrument enters into force. Specific provisions or the amended inst
+ rument have a separate application date.\n(EU) 2026/1731 · Amendment on w
+ allet standards · Art. 5 · https://eur-lex.europa.eu/legal-content/EN/TX
+ T/?uri=CELEX%3A32026R1731
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1735-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY;LANGUAGE=es:Entrada en vigor · (EU) 2026/1735
+DESCRIPTION:Entrada en vigor · (EU) 2026/1735\nEstados miembros\, fuentes 
+ auténticas y proveedores de declaraciones\nEl instrumento entra en vigor.
+  Algunas disposiciones o el instrumento modificado tienen una fecha de apl
+ icación distinta.\n(EU) 2026/1735 · Modificación de las declaraciones d
+ e atributos · Art. 2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?u
+ ri=CELEX%3A32026R1735\n\nEntry into force · (EU) 2026/1735\nMember States
+ \, authentic sources and attestation providers\nThe instrument enters into
+  force. Specific provisions or the amended instrument have a separate appl
+ ication date.\n(EU) 2026/1735 · Amendment on attribute attestations · Ar
+ t. 2 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R
+ 1735
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735
+CATEGORIES:EU,entry-into-force
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-attribute-attestation-partial-application@eidas-calendar.onbermejo.g
+ ithub.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY;LANGUAGE=es:Aplicar las reglas sobre fuentes auténticas y catálog
+ os de atributos
+DESCRIPTION:Aplicar las reglas sobre fuentes auténticas y catálogos de at
+ ributos\nEstados miembros\, Comisión y proveedores de declaraciones\nSe a
+ plican los artículos 6 a 9\, sobre los organismos públicos notificados\,
+  los catálogos y la verificación de atributos. La modificación de 2026 
+ fija otra fecha para los requisitos nuevos del mecanismo de verificación 
+ y de la firma de resultados.\n(EU) 2025/1569 · Declaraciones de atributos
+  · Arts. 6–9\, 11 · https://eur-lex.europa.eu/legal-content/ES/TXT/?ur
+ i=CELEX%3A32025R1569\n(EU) 2026/1735 · Modificación de las declaraciones
+  de atributos · Arts. 1.3 y 2 · https://eur-lex.europa.eu/legal-content/
+ ES/TXT/?uri=CELEX%3A32026R1735\n\nApply the authentic-source and attestati
+ on catalogue rules\nMember States\, Commission and attestation providers\n
+ Articles 6–9 on notified public bodies\, the catalogues and attribute ve
+ rification apply. The 2026 amendment gives the new requirements for verifi
+ cation mechanisms and signed results their own application date.\n(EU) 202
+ 5/1569 · Attestations of attributes · Arts. 6–9\, 11 · https://eur-le
+ x.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1569\n(EU) 2026/1735 
+ · Amendment on attribute attestations · Arts. 1(3)\, 2 · https://eur-le
+ x.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1735
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-wallet-hearing-close@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY;LANGUAGE=es:Cierre de la audiencia del proyecto español sobre la c
+ artera
+DESCRIPTION:Cierre de la audiencia del proyecto español sobre la cartera\n
+ Personas y entidades interesadas en presentar observaciones\nEl Ministerio
+  admitió observaciones hasta el 13 de octubre de 2026. Es el plazo de par
+ ticipación pública en la tramitación del proyecto de real decreto. El M
+ inisterio publicó el anuncio el 1 de octubre de 2026 y abrió la audienci
+ a el 2 de octubre.\nMinisterio para la Transformación Digital · Audienci
+ a sobre el ecosistema español de la cartera · Apartado «Plazo»\; Ley 5
+ 0/1997\, art. 27.6 · https://digital.gob.es/ministerio/participacion-proy
+ ectos-normativos/informacion-publica/2026-09-30.html\n\nClose of Spain’s
+  wallet draft public hearing\nPeople and organisations wishing to comment\
+ nThe ministry accepted comments until 13 October 2026. This is the date fo
+ r public participation in the draft decree process. The ministry published
+  the notice on 1 October 2026 and opened the hearing on 2 October.\nMinist
+ ry for Digital Transformation · Public hearing on Spain’s wallet ecosys
+ tem · Deadline section\; Law 50/1997\, Art. 27(6) · https://digital.gob.
+ es/ministerio/participacion-proyectos-normativos/informacion-publica/2026-
+ 09-30.html
+URL:https://digital.gob.es/ministerio/participacion-proyectos-normativos/in
+ formacion-publica/2026-09-30.html
+CATEGORIES:ES,consultation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-authentic-source-verification@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=es:Habilitar la verificación en fuentes auténticas públ
+ icas
+DESCRIPTION:Habilitar la verificación en fuentes auténticas públicas\nEs
+ tados miembros de la UE\nPermitir que los prestadores cualificados de decl
+ araciones verifiquen electrónicamente\, a petición del usuario\, al meno
+ s los atributos del anexo VI que dependan de fuentes auténticas del secto
+ r público. Los 24 meses se cuentan desde la misma entrada en vigor que pa
+ ra la provisión de carteras.\n(EU) 2024/1183 · Marco europeo de identida
+ d digital · Art. 1.46 · Art. 45 sexies.1 · https://eur-lex.europa.eu/le
+ gal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, texto
+  consolidado · Art. 45 sexies.1 · https://eur-lex.europa.eu/legal-conten
+ t/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n(EU) 2025/1569 · Declaraciones
+  de atributos · Art. 9 · https://eur-lex.europa.eu/legal-content/ES/TXT/
+ ?uri=CELEX%3A32025R1569\n(EU) 2024/2977 · Datos de identificación y decl
+ araciones de atributos · Entrada en vigor · https://eur-lex.europa.eu/le
+ gal-content/ES/TXT/?uri=CELEX%3A32024R2977\n(EU) 2024/2979 · Integridad y
+  funciones esenciales de la cartera · Entrada en vigor · https://eur-lex
+ .europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2979\n(EU) 2024/2980 ·
+  Notificaciones del ecosistema de la cartera · Entrada en vigor · https:
+ //eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980\n(EU) 202
+ 4/2981 · Certificación de carteras · Entrada en vigor · https://eur-le
+ x.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2981\n(EU) 2024/2982 
+ · Protocolos e interfaces de la cartera · Entrada en vigor · https://eu
+ r-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2982\n1182/71 · C
+ ómputo de plazos\, fechas y términos · Arts. 2–3 · https://eur-lex.e
+ uropa.eu/legal-content/ES/TXT/?uri=CELEX%3A31971R1182\nComisión Europea 
+ · Reglamento europeo de identidad digital · Resumen de finales de 2026 
+ · https://digital-strategy.ec.europa.eu/es/policies/eudi-regulation\n\nEn
+ able verification against public authentic sources\nEU Member States\nEnab
+ le qualified providers of electronic attestations to verify at least the A
+ nnex VI attributes that rely on public-sector authentic sources\, at the u
+ ser's request. The 24-month period uses the same original entry-into-force
+  dates as wallet provision.\n(EU) 2024/1183 · European Digital Identity F
+ ramework · Art. 1(46) · Art. 45e(1) · https://eur-lex.europa.eu/legal-c
+ ontent/EN/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidat
+ ed text · Art. 45e(1) · https://eur-lex.europa.eu/legal-content/EN/TXT/?
+ uri=CELEX%3A02014R0910-20241018\n(EU) 2025/1569 · Attestations of attribu
+ tes · Art. 9 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX
+ %3A32025R1569\n(EU) 2024/2977 · Person identification data and attestatio
+ ns · Entry into force · https://eur-lex.europa.eu/legal-content/EN/TXT/?
+ uri=CELEX%3A32024R2977\n(EU) 2024/2979 · Wallet integrity and core functi
+ ons · Entry into force · https://eur-lex.europa.eu/legal-content/EN/TXT/
+ ?uri=CELEX%3A32024R2979\n(EU) 2024/2980 · Wallet ecosystem notifications 
+ · Entry into force · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri
+ =CELEX%3A32024R2980\n(EU) 2024/2981 · Wallet certification · Entry into 
+ force · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024
+ R2981\n(EU) 2024/2982 · Wallet protocols and interfaces · Entry into for
+ ce · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R29
+ 82\n1182/71 · Calculation of periods and time limits · Arts. 2–3 · ht
+ tps://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31971R1182\nEuro
+ pean Commission · European Digital Identity Regulation · End-of-2026 ove
+ rview · https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-cross-border-matching-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=es:Aplicar las reglas de correspondencia transfronteriza d
+ e identidad
+DESCRIPTION:Aplicar las reglas de correspondencia transfronteriza de identi
+ dad\nEstados miembros y partes usuarias\nAplicar las reglas de corresponde
+ ncia de identidad de personas físicas en el acceso transfronterizo a serv
+ icios en línea\, incluidos los procedimientos de correspondencia inequív
+ oca y la gestión de intentos sin resolver.\n(EU) 2025/846 · Corresponden
+ cia transfronteriza de identidad · Arts. 1\, 3–6 · https://eur-lex.eur
+ opa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846\n\nApply cross-border 
+ identity matching rules\nMember States and relying parties\nApply rules fo
+ r matching natural persons’ identity when they access online services ac
+ ross borders\, including procedures for unequivocal matching and handling 
+ unresolved attempts.\n(EU) 2025/846 · Cross-border identity matching · A
+ rts. 1\, 3–6 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELE
+ X%3A32025R0846
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-relying-party-registration-application@eidas-calendar.onbermejo.gith
+ ub.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=es:Aplicar las reglas de registro de partes usuarias de la
+  cartera
+DESCRIPTION:Aplicar las reglas de registro de partes usuarias de la cartera
+ \nEstados miembros\, responsables del registro y partes usuarias de la car
+ tera\nAplicar los requisitos de registro de las partes usuarias de la cart
+ era y de emisión de certificados de acceso y\, cuando proceda\, de regist
+ ro. El artículo 11 conserva la fecha de aplicación tras la modificación
+  técnica.\n(EU) 2025/848 · Registro de partes usuarias de la cartera · 
+ Arts. 1\, 3–8\, 11 · https://eur-lex.europa.eu/legal-content/ES/TXT/?ur
+ i=CELEX%3A32025R0848\n(EU) 2026/1730 · Modificación del registro de part
+ es usuarias · Arts. 1–2 · https://eur-lex.europa.eu/legal-content/ES/T
+ XT/?uri=CELEX%3A32026R1730\n(EU) 2025/848 · Texto consolidado · Art. 11 
+ · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02025R0848-
+ 20260811\n\nApply wallet-relying party registration rules\nMember States\,
+  registrars and wallet-relying parties\nApply the requirements for registe
+ ring wallet-relying parties and issuing access and\, where applicable\, re
+ gistration certificates. Article 11 retains the application date after the
+  standards amendment.\n(EU) 2025/848 · Wallet-relying party registration 
+ · Arts. 1\, 3–8\, 11 · https://eur-lex.europa.eu/legal-content/EN/TXT/
+ ?uri=CELEX%3A32025R0848\n(EU) 2026/1730 · Amendment on wallet-relying par
+ ty registration · Arts. 1–2 · https://eur-lex.europa.eu/legal-content/
+ EN/TXT/?uri=CELEX%3A32026R1730\n(EU) 2025/848 · Consolidated text · Art.
+  11 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02025R0
+ 848-20260811
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0848
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-provision@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=es:Ofrecer al menos una cartera europea de identidad digit
+ al
+DESCRIPTION:Ofrecer al menos una cartera europea de identidad digital\nEsta
+ dos miembros de la UE\nCada Estado miembro debe proporcionar al menos una 
+ cartera en los 24 meses siguientes a la entrada en vigor de los actos inic
+ iales de los artículos 5 bis.23 y 5 quater.6. Se muestra el aniversario e
+ n el calendario.\n(EU) 2024/1183 · Marco europeo de identidad digital · 
+ Art. 1.5 · Art. 5 bis.1 · https://eur-lex.europa.eu/legal-content/ES/TXT
+ /?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, texto consolidado · Ar
+ t. 5 bis.1 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A
+ 02014R0910-20241018\n(EU) 2024/2977 · Datos de identificación y declarac
+ iones de atributos · Entrada en vigor · https://eur-lex.europa.eu/legal-
+ content/ES/TXT/?uri=CELEX%3A32024R2977\n(EU) 2024/2979 · Integridad y fun
+ ciones esenciales de la cartera · Entrada en vigor · https://eur-lex.eur
+ opa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2979\n(EU) 2024/2980 · Not
+ ificaciones del ecosistema de la cartera · Entrada en vigor · https://eu
+ r-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980\n(EU) 2024/29
+ 81 · Certificación de carteras · Entrada en vigor · https://eur-lex.eu
+ ropa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2981\n(EU) 2024/2982 · Pr
+ otocolos e interfaces de la cartera · Entrada en vigor · https://eur-lex
+ .europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2982\n1182/71 · Cómpu
+ to de plazos\, fechas y términos · Arts. 2–3 · https://eur-lex.europa
+ .eu/legal-content/ES/TXT/?uri=CELEX%3A31971R1182\nComisión Europea · Reg
+ lamento europeo de identidad digital · Resumen de finales de 2026 · http
+ s://digital-strategy.ec.europa.eu/es/policies/eudi-regulation\nComisión E
+ uropea · Estado de la Década Digital 2026 · SWD(2026) 156\, apartado 16
+ \, p. 58 (en inglés) · https://eur-lex.europa.eu/legal-content/EN/TXT/PD
+ F/?uri=CELEX%3A52026SC0156#page=58\n\nMake at least one EU Digital Identit
+ y Wallet available\nEU Member States\nEach Member State must provide at le
+ ast one wallet within 24 months of the original implementing acts under Ar
+ ticles 5a(23) and 5c(6). The displayed date is the calendar anniversary of
+  their entry into force.\n(EU) 2024/1183 · European Digital Identity Fram
+ ework · Art. 1(5) · Art. 5a(1) · https://eur-lex.europa.eu/legal-conten
+ t/EN/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidated te
+ xt · Art. 5a(1) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CE
+ LEX%3A02014R0910-20241018\n(EU) 2024/2977 · Person identification data an
+ d attestations · Entry into force · https://eur-lex.europa.eu/legal-cont
+ ent/EN/TXT/?uri=CELEX%3A32024R2977\n(EU) 2024/2979 · Wallet integrity and
+  core functions · Entry into force · https://eur-lex.europa.eu/legal-con
+ tent/EN/TXT/?uri=CELEX%3A32024R2979\n(EU) 2024/2980 · Wallet ecosystem no
+ tifications · Entry into force · https://eur-lex.europa.eu/legal-content
+ /EN/TXT/?uri=CELEX%3A32024R2980\n(EU) 2024/2981 · Wallet certification ·
+  Entry into force · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=C
+ ELEX%3A32024R2981\n(EU) 2024/2982 · Wallet protocols and interfaces · En
+ try into force · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELE
+ X%3A32024R2982\n1182/71 · Calculation of periods and time limits · Arts.
+  2–3 · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A3197
+ 1R1182\nEuropean Commission · European Digital Identity Regulation · End
+ -of-2026 overview · https://digital-strategy.ec.europa.eu/en/policies/eud
+ i-regulation\nEuropean Commission · State of the Digital Decade 2026 · S
+ WD(2026) 156\, Section 16\, p. 58 (English) · https://eur-lex.europa.eu/l
+ egal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0156#page=58
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-attribute-verification-amendment-application@eidas-calendar.onbermej
+ o.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY;LANGUAGE=es:Aplicar las nuevas reglas de verificación de atributos
+DESCRIPTION:Aplicar las nuevas reglas de verificación de atributos\nOrgani
+ smos públicos responsables de fuentes auténticas e intermediarios design
+ ados\nAplicar las especificaciones modificadas de los mecanismos de verifi
+ cación y de firma o sellado de resultados del artículo 9 del Reglamento 
+ de Ejecución (UE) 2025/1569.\n(EU) 2026/1735 · Modificación de las decl
+ araciones de atributos · Arts. 1.3 y 2 y anexo III · https://eur-lex.eur
+ opa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735\n(EU) 2025/1569 · Dec
+ laraciones de atributos · Art. 9 · https://eur-lex.europa.eu/legal-conte
+ nt/ES/TXT/?uri=CELEX%3A32025R1569\n\nApply new rules for verifying attribu
+ tes\nPublic bodies responsible for authentic sources and designated interm
+ ediaries\nApply the amended specifications for verification mechanisms and
+  for signing or sealing verification results under Article 9 of Implementi
+ ng Regulation (EU) 2025/1569.\n(EU) 2026/1735 · Amendment on attribute at
+ testations · Arts. 1(3)\, 2 and Annex III · https://eur-lex.europa.eu/le
+ gal-content/EN/TXT/?uri=CELEX%3A32026R1735\n(EU) 2025/1569 · Attestations
+  of attributes · Art. 9 · https://eur-lex.europa.eu/legal-content/EN/TXT
+ /?uri=CELEX%3A32025R1569
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-qwac-standards-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=es:Aplicar las normas de referencia para certificados cual
+ ificados de sitios web
+DESCRIPTION:Aplicar las normas de referencia para certificados cualificados
+  de sitios web\nEmisores de certificados cualificados de autenticación de
+  sitios web\nAplicar las normas de referencia y adaptaciones para certific
+ ados cualificados de autenticación de sitios web del artículo 45.1 de eI
+ DAS.\n(EU) 2025/2527 · Certificados de autenticación de sitios web · Ar
+ ts. 1–2 y anexo · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=C
+ ELEX%3A32025R2527\n(EU) 2024/1183 · Marco europeo de identidad digital ·
+  Art. 1.44 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A
+ 32024R1183\n(EU) 910/2014 · eIDAS\, texto consolidado · Art. 45.1 · htt
+ ps://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-202410
+ 18\n\nApply reference standards for qualified website certificates\nIssuer
+ s of qualified website authentication certificates\nApply the reference st
+ andards and adaptations for qualified website authentication certificates 
+ under Article 45(1) of eIDAS.\n(EU) 2025/2527 · Website authentication ce
+ rtificates · Arts. 1–2 and Annex · https://eur-lex.europa.eu/legal-con
+ tent/EN/TXT/?uri=CELEX%3A32025R2527\n(EU) 2024/1183 · European Digital Id
+ entity Framework · Art. 1(44) · https://eur-lex.europa.eu/legal-content/
+ EN/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidated text
+  · Art. 45(1) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELE
+ X%3A02014R0910-20241018
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trust-provider-activity-report-2027@eidas-calendar.onbermejo.github.
+ io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY;LANGUAGE=es:Fecha anual del informe de actividad de prestadores cua
+ lificados en España
+DESCRIPTION:Fecha anual del informe de actividad de prestadores cualificado
+ s en España\nPrestadores cualificados de servicios de confianza supervisa
+ dos en España\nEl artículo 17.3 fija el 1 de febrero como fecha anual de
+  remisión de la actividad del año civil anterior. Esta ficha corresponde
+  a la actividad de 2026. El artículo 18.4.d) describe la infracción asoc
+ iada en términos de remisión antes del 1 de febrero. Se muestra la refer
+ encia del artículo 17.3.\nBOE · Ley 6/2020 de servicios electrónicos de
+  confianza · Arts. 17.3 y 18.4.d) · https://www.boe.es/buscar/act.php?id
+ =BOE-A-2020-14046\nMinisterio para la Transformación Digital · Prestador
+ es de servicios electrónicos de confianza · Órgano de supervisión · h
+ ttps://digital.gob.es/digitalizacion/servicios/servicios-electronicos-conf
+ ianza/prestadores-servicios-electronicos-confianza\n\nAnnual activity repo
+ rting date for qualified trust providers in Spain\nQualified trust service
+  providers supervised in Spain\nArticle 17(3) sets 1 February as the annua
+ l reporting date for the preceding calendar year's activity. This entry co
+ ncerns 2026 activity. Article 18(4)(d) phrases the related infringement as
+  failure to submit before 1 February. The date shown is the statutory refe
+ rence in Article 17(3).\nBOE · Law 6/2020 on electronic trust services ·
+  Arts. 17(3)\, 18(4)(d) · https://www.boe.es/buscar/act.php?id=BOE-A-2020
+ -14046\nMinistry for Digital Transformation · Trust service providers · 
+ Supervisory authority · https://digital.gob.es/digitalizacion/servicios/s
+ ervicios-electronicos-confianza/prestadores-servicios-electronicos-confian
+ za
+URL:https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046
+CATEGORIES:ES,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-public-signature-format-application@eidas-calendar.onbermejo.github.
+ io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY;LANGUAGE=es:Aplicar las reglas de reconocimiento de formatos de fir
+ ma y sello avanzados
+DESCRIPTION:Aplicar las reglas de reconocimiento de formatos de firma y sel
+ lo avanzados\nEstados miembros y organismos del sector público\nComienzan
+  a aplicarse las reglas de reconocimiento de los formatos de firma y sello
+  electrónicos avanzados de los artículos 1.1 y 3.1.\n(EU) 2026/248 · Fo
+ rmatos de firmas y sellos avanzados · Arts. 1.1\, 3.1 y 6 · https://eur-
+ lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248\n\nApply recogn
+ ition rules for advanced signature and seal formats\nMember States and pub
+ lic sector bodies\nThe recognition rules for specified advanced electronic
+  signature and seal formats in Articles 1(1) and 3(1) start to apply.\n(EU
+ ) 2026/248 · Advanced signature and seal formats · Arts. 1(1)\, 3(1)\, 6
+  · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0248
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-eidas-statistics-report-2027@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T233016Z
+LAST-MODIFIED:20261202T233016Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY;LANGUAGE=es:Presentar las estadísticas anuales de carteras y servi
+ cios de confianza
+DESCRIPTION:Presentar las estadísticas anuales de carteras y servicios de 
+ confianza\nEstados miembros de la UE\nRemitir a la Comisión a más tardar
+  el 31 de marzo de cada año un informe sobre las estadísticas de cartera
+ s y servicios de confianza cualificados recogidas conforme al artículo 48
+  bis.2. Esta ficha corresponde al envío de 2027.\n(EU) 2024/1183 · Marco
+  europeo de identidad digital · Art. 1.49 · Art. 48 bis.4 · https://eur
+ -lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014
+  · eIDAS\, texto consolidado · Art. 48 bis.4 · https://eur-lex.europa.e
+ u/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nSubmit annual w
+ allet and trust service statistics\nEU Member States\nSend the Commission 
+ a report by 31 March each year on the wallet and qualified trust service s
+ tatistics collected under Article 48a(2). This occurrence covers 2027 repo
+ rting.\n(EU) 2024/1183 · European Digital Identity Framework · Art. 1(49
+ ) · Art. 48a(4) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CE
+ LEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidated text · Art. 48a(4
+ ) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R091
+ 0-20241018
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-trust-supervision-report-2027@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T233016Z
+LAST-MODIFIED:20261202T233016Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY;LANGUAGE=es:Presentar los informes anuales de supervisión de servi
+ cios de confianza
+DESCRIPTION:Presentar los informes anuales de supervisión de servicios de 
+ confianza\nOrganismos designados para supervisar los servicios de confianz
+ a\nInformar a la Comisión antes de que termine el 31 de marzo de cada añ
+ o sobre las principales actividades de supervisión del año natural anter
+ ior. Esta ficha corresponde a la actividad de 2026.\n(EU) 2024/1183 · Mar
+ co europeo de identidad digital · Art. 1.47 · Art. 46 ter.6 · https://e
+ ur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/20
+ 14 · eIDAS\, texto consolidado · Art. 46 ter.6 · https://eur-lex.europa
+ .eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nSubmit annual
+  trust service supervision reports\nDesignated trust service supervisory b
+ odies\nReport the main supervisory activities of the previous calendar yea
+ r to the Commission by 31 March each year. This occurrence covers 2026 act
+ ivity.\n(EU) 2024/1183 · European Digital Identity Framework · Art. 1(47
+ ) · Art. 46b(6) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CE
+ LEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidated text · Art. 46b(6
+ ) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R091
+ 0-20241018
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-supervision-report-2027@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T233016Z
+LAST-MODIFIED:20261202T233016Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY;LANGUAGE=es:Presentar los informes anuales de supervisión de carte
+ ras
+DESCRIPTION:Presentar los informes anuales de supervisión de carteras\nOrg
+ anismos designados para supervisar la cartera europea de identidad digital
+ \nInformar a la Comisión antes de que termine el 31 de marzo de cada año
+  sobre las principales actividades de supervisión del año natural anteri
+ or. Esta ficha corresponde a la actividad de 2026.\n(EU) 2024/1183 · Marc
+ o europeo de identidad digital · Art. 1.47 · Art. 46 bis.6 · https://eu
+ r-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/201
+ 4 · eIDAS\, texto consolidado · Art. 46 bis.6 · https://eur-lex.europa.
+ eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nSubmit annual 
+ wallet supervision reports\nDesignated European Digital Identity Wallet su
+ pervisory bodies\nReport the main supervisory activities of the previous c
+ alendar year to the Commission by 31 March each year. This occurrence cove
+ rs 2026 activity.\n(EU) 2024/1183 · European Digital Identity Framework 
+ · Art. 1(47) · Art. 46a(6) · https://eur-lex.europa.eu/legal-content/EN
+ /TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidated text 
+ · Art. 46a(6) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELE
+ X%3A02014R0910-20241018
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-legacy-signature-devices-transition-end@eidas-calendar.onbermejo.git
+ hub.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY;LANGUAGE=es:Fin de la transición de los dispositivos seguros de cr
+ eación de firma anteriores
+DESCRIPTION:Fin de la transición de los dispositivos seguros de creación 
+ de firma anteriores\nProveedores y usuarios de dispositivos seguros de cre
+ ación de firma anteriores\nFinaliza el reconocimiento transitorio como cu
+ alificados de los dispositivos seguros de creación de firma evaluados con
+ forme al artículo 3.4 de la Directiva 1999/93/CE.\n(EU) 2024/1183 · Marc
+ o europeo de identidad digital · Art. 1.51 · Art. 51.1 · https://eur-le
+ x.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 ·
+  eIDAS\, texto consolidado · Art. 51.1 · https://eur-lex.europa.eu/legal
+ -content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nEnd of the transition 
+ for legacy secure signature creation devices\nLegacy secure signature crea
+ tion device providers and users\nEnds the transitional treatment as qualif
+ ied for secure signature creation devices assessed under Article 3(4) of D
+ irective 1999/93/EC.\n(EU) 2024/1183 · European Digital Identity Framewor
+ k · Art. 1(51) · Art. 51(1) · https://eur-lex.europa.eu/legal-content/E
+ N/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidated text 
+ · Art. 51(1) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX
+ %3A02014R0910-20241018
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,transition-end
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-private-wallet-acceptance@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY;LANGUAGE=es:Aceptar la cartera en los servicios privados sujetos a 
+ la obligación
+DESCRIPTION:Aceptar la cartera en los servicios privados sujetos a la oblig
+ ación\nPartes usuarias privadas sujetas a autenticación reforzada de usu
+ arios\nSi la ley o un contrato exige autenticación reforzada para la iden
+ tificación en línea\, las partes usuarias privadas incluidas deben acept
+ ar también la cartera a petición voluntaria del usuario. Se exceptúan l
+ as microempresas y pequeñas empresas. Se muestra el aniversario de 36 mes
+ es.\n(EU) 2024/1183 · Marco europeo de identidad digital · Art. 1.5 · A
+ rt. 5 septies.2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CEL
+ EX%3A32024R1183\n(EU) 910/2014 · eIDAS\, texto consolidado · Art. 5 sept
+ ies.2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02014
+ R0910-20241018\n(EU) 2024/2977 · Datos de identificación y declaraciones
+  de atributos · Entrada en vigor · https://eur-lex.europa.eu/legal-conte
+ nt/ES/TXT/?uri=CELEX%3A32024R2977\n(EU) 2024/2979 · Integridad y funcione
+ s esenciales de la cartera · Entrada en vigor · https://eur-lex.europa.e
+ u/legal-content/ES/TXT/?uri=CELEX%3A32024R2979\n(EU) 2024/2980 · Notifica
+ ciones del ecosistema de la cartera · Entrada en vigor · https://eur-lex
+ .europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980\n(EU) 2024/2981 ·
+  Certificación de carteras · Entrada en vigor · https://eur-lex.europa.
+ eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2981\n(EU) 2024/2982 · Protoco
+ los e interfaces de la cartera · Entrada en vigor · https://eur-lex.euro
+ pa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2982\n1182/71 · Cómputo de
+  plazos\, fechas y términos · Arts. 2–3 · https://eur-lex.europa.eu/l
+ egal-content/ES/TXT/?uri=CELEX%3A31971R1182\nComisión Europea · Reglamen
+ to europeo de identidad digital · Resumen de finales de 2026 · https://d
+ igital-strategy.ec.europa.eu/es/policies/eudi-regulation\n\nAccept the wal
+ let in covered private services\nPrivate relying parties subject to strong
+  user authentication\nWhere law or contract requires strong user authentic
+ ation for online identification\, covered private relying parties must als
+ o accept the wallet upon the user's voluntary request. Microenterprises an
+ d small enterprises are exempt. The displayed date is the 36-month calenda
+ r anniversary.\n(EU) 2024/1183 · European Digital Identity Framework · A
+ rt. 1(5) · Art. 5f(2) · https://eur-lex.europa.eu/legal-content/EN/TXT/?
+ uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidated text · Art.
+  5f(2) · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A0201
+ 4R0910-20241018\n(EU) 2024/2977 · Person identification data and attestat
+ ions · Entry into force · https://eur-lex.europa.eu/legal-content/EN/TXT
+ /?uri=CELEX%3A32024R2977\n(EU) 2024/2979 · Wallet integrity and core func
+ tions · Entry into force · https://eur-lex.europa.eu/legal-content/EN/TX
+ T/?uri=CELEX%3A32024R2979\n(EU) 2024/2980 · Wallet ecosystem notification
+ s · Entry into force · https://eur-lex.europa.eu/legal-content/EN/TXT/?u
+ ri=CELEX%3A32024R2980\n(EU) 2024/2981 · Wallet certification · Entry int
+ o force · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A320
+ 24R2981\n(EU) 2024/2982 · Wallet protocols and interfaces · Entry into f
+ orce · https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R
+ 2982\n1182/71 · Calculation of periods and time limits · Arts. 2–3 · 
+ https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31971R1182\nEu
+ ropean Commission · European Digital Identity Regulation · End-of-2026 o
+ verview · https://digital-strategy.ec.europa.eu/en/policies/eudi-regulati
+ on
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-portrait-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280811
+DTEND;VALUE=DATE:20280812
+SUMMARY;LANGUAGE=es:Aplicar los requisitos sobre el retrato en los datos de
+  identificación de la cartera
+DESCRIPTION:Aplicar los requisitos sobre el retrato en los datos de identif
+ icación de la cartera\nEstados miembros y proveedores de datos de identif
+ icación\nSe aplica la nueva entrada del anexo I relativa al retrato del u
+ suario. Los Estados miembros pueden permitir al usuario rechazar su inclus
+ ión.\n(EU) 2026/1731 · Modificación de las normas técnicas de la carte
+ ra · Anexo I\, sustitución del anexo I del Reglamento (UE) 2024/2977 · 
+ https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731\n(E
+ U) 2024/2977 · Datos de identificación y declaraciones de atributos · A
+ nexo I · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A3202
+ 4R2977\n\nApply the new portrait requirements for wallet identity data\nMe
+ mber States and person identification data providers\nThe new Annex I entr
+ y for the user's portrait applies. Member States may provide users an opt-
+ out from inclusion of the portrait.\n(EU) 2026/1731 · Amendment on wallet
+  standards · Annex I\, Annex I replacement for (EU) 2024/2977 · https://
+ eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1731\n(EU) 2024/
+ 2977 · Person identification data and attestations · Annex I · https://
+ eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2977
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-registration-cert-validation-application@eidas-calendar.onber
+ mejo.github.io
+DTSTAMP:20261202T231945Z
+LAST-MODIFIED:20261202T231945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280811
+DTEND;VALUE=DATE:20280812
+SUMMARY;LANGUAGE=es:Validar los certificados de registro de partes usuarias
+  de la cartera
+DESCRIPTION:Validar los certificados de registro de partes usuarias de la c
+ artera\nProveedores y unidades de cartera\nComienza a aplicarse el requisi
+ to de autenticar y validar en las unidades de cartera los certificados de 
+ registro de partes usuarias conforme al artículo 3.4 del Reglamento de Ej
+ ecución (UE) 2024/2982 modificado.\n(EU) 2026/1731 · Modificación de la
+ s normas técnicas de la cartera · Art. 4.2.d) y 4.5 · https://eur-lex.e
+ uropa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731\n(EU) 2024/2982 · P
+ rotocolos e interfaces de la cartera · Arts. 3.4 y 8 · https://eur-lex.e
+ uropa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2982\n\nValidate wallet-r
+ elying party registration certificates\nWallet providers and wallet units\
+ nThe requirement for wallet units to authenticate and validate wallet-rely
+ ing party registration certificates starts to apply under Article 3(4) of 
+ Implementing Regulation (EU) 2024/2982 as amended.\n(EU) 2026/1731 · Amen
+ dment on wallet standards · Art. 4(2)(d) and (5) · https://eur-lex.europ
+ a.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1731\n(EU) 2024/2982 · Walle
+ t protocols and interfaces · Arts. 3(4)\, 8 · https://eur-lex.europa.eu/
+ legal-content/EN/TXT/?uri=CELEX%3A32024R2982
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731
+CATEGORIES:EU,application
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-commission-progress-report-2030@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261202T233016Z
+LAST-MODIFIED:20261202T233016Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20300521
+DTEND;VALUE=DATE:20300522
+SUMMARY;LANGUAGE=es:Presentar el informe de la Comisión sobre los avances 
+ en los objetivos de eIDAS
+DESCRIPTION:Presentar el informe de la Comisión sobre los avances en los o
+ bjetivos de eIDAS\nComisión Europea\nInformar al Parlamento Europeo y al 
+ Consejo sobre los avances en los objetivos del Reglamento a más tardar el
+  21 de mayo de 2030. El texto inglés añade una periodicidad posterior de
+  cuatro años. Esta ficha corresponde a 2030.\n(EU) 2024/1183 · Marco eur
+ opeo de identidad digital · Art. 1.50 · Art. 49.3 · https://eur-lex.eur
+ opa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDA
+ S\, texto consolidado · Art. 49.3 · https://eur-lex.europa.eu/legal-cont
+ ent/ES/TXT/?uri=CELEX%3A02014R0910-20241018\nDOUE · Versión española de
+ l Reglamento (UE) 2024/1183 · Artículo 49(3)\, p. 49 · https://www.boe.
+ es/doue/2024/1183/L00001-00056.pdf#page=49\n\nSubmit the Commission report
+  on progress towards eIDAS objectives\nEuropean Commission\nReport to the 
+ European Parliament and the Council on progress towards the Regulation's o
+ bjectives by 21 May 2030. The English version specifies a four-year interv
+ al thereafter. The Spanish Official Journal text specifies the 2030 deadli
+ ne. This record covers 2030.\n(EU) 2024/1183 · European Digital Identity 
+ Framework · Art. 1(50) · Art. 49(3) · https://eur-lex.europa.eu/legal-c
+ ontent/EN/TXT/?uri=CELEX%3A32024R1183\n(EU) 910/2014 · eIDAS\, consolidat
+ ed text · Art. 49(3) · https://eur-lex.europa.eu/legal-content/EN/TXT/?u
+ ri=CELEX%3A02014R0910-20241018\nOfficial Journal · Spanish version of (EU
+ ) 2024/1183 · Article 49(3)\, p. 49 (Spanish) · https://www.boe.es/doue/
+ 2024/1183/L00001-00056.pdf#page=49
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

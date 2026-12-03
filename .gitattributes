@@ -1,0 +1,2 @@
+# Keep the exact calendar bytes, including spaces at line folding boundaries.
+data/releases/*.ics -text whitespace=cr-at-eol,-blank-at-eol

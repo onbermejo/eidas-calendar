@@ -26,9 +26,11 @@ export function foldLine(line) {
 const compact = (value) => value.replace(/[-:]/g, '');
 
 export function eventLines(event, data) {
+  const referenceDate = event.dateRole === 'reference';
   const details = [];
   for (const lang of ['es', 'en']) {
     details.push(event.title[lang], event.audience[lang], event.obligation[lang]);
+    if (referenceDate) details.push(event.dateNote[lang]);
     if (event.changeNote) details.push(event.changeNote[lang]);
     for (const ref of event.references) {
       const source = data.sources[ref.source];
@@ -44,11 +46,12 @@ export function eventLines(event, data) {
     'SEQUENCE:' + event.sequence,
     'DTSTART;VALUE=DATE:' + compact(event.date),
     'DTEND;VALUE=DATE:' + compact(addCivilDate(event.date, 'days', 1)),
-    'SUMMARY;LANGUAGE=es:' + escapeText(event.title.es),
+    'SUMMARY;LANGUAGE=es:' + escapeText((referenceDate ? 'Fecha de referencia · ' : '') + event.title.es),
     'DESCRIPTION:' + escapeText(details.join('\n').trimEnd()),
     'URL:' + data.sources[event.references[0].source].url.es,
     'CATEGORIES:' + event.jurisdiction + ',' + event.kind,
-    'STATUS:' + (event.status === 'cancelled' ? 'CANCELLED' : 'CONFIRMED'),
+    ...(referenceDate ? ['X-EIDAS-DATE-ROLE:REFERENCE'] : []),
+    'STATUS:' + (event.status === 'cancelled' ? 'CANCELLED' : referenceDate ? 'TENTATIVE' : 'CONFIRMED'),
     'TRANSP:TRANSPARENT',
     'END:VEVENT',
   ];

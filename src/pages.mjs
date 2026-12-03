@@ -81,6 +81,7 @@ function timelineRow(event, data, lang, path) {
           <p>${escape(event.audience[lang])}</p>
         </div>
         <div class="row-meta">${tag(t, event)}
+          ${event.dateRole === 'reference' && event.status === 'confirmed' ? `<span class="tag neutral">${t.referenceDate}</span>` : ''}
           <a class="source" href="${escape(source.url[lang])}">${escape(source.label[lang])} <span>· ${escape(article)}</span></a>
         </div>
       </li>`;
@@ -164,7 +165,8 @@ function detailPage(event, data, lang) {
   const target = event.date ? '#milestones' : '#under-review';
   const back = escape(link(path, home(lang) + target));
   const basis = event.basis;
-  const dateLabel = event.status === 'cancelled' ? t.formerDate : basis ? t.calculated : t.official;
+  const dateLabel = event.status === 'cancelled' ? t.formerDate
+    : event.dateRole === 'reference' ? t.referenceDate : basis ? t.calculated : t.official;
   const basisHtml = basis && event.status !== 'cancelled' ? `
     <section class="detail-block">
       <h2>${t.basis}</h2>
@@ -181,6 +183,7 @@ function detailPage(event, data, lang) {
       <div>${tag(t, event)} <span class="jurisdiction">${t.jurisdiction[event.jurisdiction]}</span></div>
       <h1>${escape(heading)}</h1>
       ${event.date ? `<p class="detail-date">${dateHtml(event.date, lang)} <span>${dateLabel}</span></p>` : `<p class="detail-date">${t.uncertainty}</p>`}
+      ${event.dateNote && event.status === 'confirmed' ? `<p>${escape(event.dateNote[lang])}</p>` : ''}
     </header>
     <div class="detail-grid">
       <div>
