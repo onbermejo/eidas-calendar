@@ -1,12 +1,12 @@
 import { posix } from 'node:path';
 import { kinds, sortedEvents } from './calendar.mjs';
 import { formatDate } from './dates.mjs';
+import { feeds, topics } from './feeds.mjs';
 import { labels } from './labels.mjs';
+import { detail, home } from './paths.mjs';
 
 const escape = (value) => String(value).replace(/[&<>"']/g, (char) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
-const home = (lang) => lang === 'es' ? '' : 'en/';
-const detail = (lang, id) => home(lang) + (lang === 'es' ? 'plazos/' : 'deadlines/') + id + '/';
 const statusClass = (status) => status === 'confirmed' ? '' : ' neutral';
 
 function link(from, to) {
@@ -19,10 +19,13 @@ function dateHtml(value, lang) {
   return `<time datetime="${value}">${escape(formatDate(value, lang))}</time>`;
 }
 
-function layout({ lang, path, otherPath, title, description, body, release }) {
+function layout({ lang, path, otherPath, title, description, body, data }) {
   const t = labels[lang];
   const other = lang === 'es' ? 'en' : 'es';
   const languageLink = escape(link(path, otherPath));
+  const address = escape(data.site + path);
+  const otherAddress = escape(data.site + otherPath);
+  const spanish = lang === 'es' ? address : otherAddress;
   const schedule = escape(link(path, home(lang) + '#milestones'));
   const review = escape(link(path, home(lang) + '#under-review'));
   return `<!doctype html>
@@ -32,8 +35,21 @@ function layout({ lang, path, otherPath, title, description, body, release }) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${escape(description)}">
   <title>${escape(title)}</title>
-  <link rel="alternate" hreflang="${other}" href="${languageLink}">
-  <link rel="alternate" type="text/calendar" title="Calendario eIDAS2" href="${link(path, 'calendar.ics')}">
+  <link rel="canonical" href="${address}">
+  <link rel="alternate" hreflang="${lang}" href="${address}">
+  <link rel="alternate" hreflang="${other}" href="${otherAddress}">
+  <link rel="alternate" hreflang="x-default" href="${spanish}">
+  <link rel="alternate" type="text/calendar" title="${t.name}" href="${link(path, feeds[lang][0].path)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="${t.name}">
+  <meta property="og:locale" content="${lang === 'es' ? 'es_ES' : 'en_GB'}">
+  <meta property="og:title" content="${escape(title)}">
+  <meta property="og:description" content="${escape(description)}">
+  <meta property="og:url" content="${address}">
+  <meta property="og:image" content="${escape(data.site)}og-${lang}.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="${link(path, 'styles.css')}">
 </head>
 <body>
@@ -49,7 +65,7 @@ function layout({ lang, path, otherPath, title, description, body, release }) {
     </div>
   </header>
   <main id="content">${body}</main>
-  <footer class="footer"><div class="shell footer-inner"><span>${t.footer}</span><a href="${link(path, 'calendar.json')}">JSON ${escape(release)}</a></div></footer>
+  <footer class="footer"><div class="shell footer-inner"><p>${t.notice}</p><a href="${link(path, 'calendar.json')}">JSON ${escape(data.version)}</a></div></footer>
 </body>
 </html>`;
 }
@@ -66,17 +82,17 @@ function timelineRow(event, data, lang, path) {
   const t = labels[lang];
   const ref = event.references[0];
   const source = data.sources[ref.source];
-  const index = [event.title[lang], event.audience[lang], event.obligation[lang], t.kind[event.kind], t.jurisdiction[event.jurisdiction],
+  const index = [event.title[lang], event.audience[lang], event.obligation[lang], t.kind[event.kind], t.jurisdiction[event.jurisdiction], ...event.topics.map((topic) => t.topic[topic]),
     ...event.references.map(({ source, article }) => data.sources[source].label[lang] + ' ' + article[lang])].join(' ');
   const article = ref.article[lang];
   return `
-      <li class="timeline-row" data-date="${event.date}" data-jurisdiction="${event.jurisdiction}" data-kind="${event.kind}" data-status="${event.status}" data-index="${escape(index)}">
+      <li class="timeline-row" data-date="${event.date}" data-jurisdiction="${event.jurisdiction}" data-kind="${event.kind}" data-topics="${event.topics.join(' ')}" data-status="${event.status}" data-index="${escape(index)}">
         <time datetime="${event.date}" class="row-date" aria-label="${escape(formatDate(event.date, lang))}">
           <strong aria-hidden="true">${event.date.slice(-2)}</strong>
           <span aria-hidden="true">${escape(formatDate(event.date, lang, { month: 'short', year: 'numeric' }))}</span>
         </time>
         <div class="row-main">
-          <span class="jurisdiction">${t.jurisdiction[event.jurisdiction]}</span>
+          <span class="jurisdiction">${t.jurisdiction[event.jurisdiction]}</span> <span class="distance" hidden></span>
           <h3><a href="${link(path, detail(lang, event.id))}">${escape(event.title[lang])}</a></h3>
           <p>${escape(event.audience[lang])}</p>
         </div>
@@ -91,7 +107,7 @@ function homePage(data, lang) {
   const t = labels[lang];
   const path = home(lang);
   const other = lang === 'es' ? 'en' : 'es';
-  const calendarUrl = link(path, 'calendar.ics');
+  const calendarUrl = link(path, feeds[lang][0].path);
   const dated = sortedEvents(data.events);
   const body = `
   <section class="intro">
@@ -104,8 +120,9 @@ function homePage(data, lang) {
       </div>
       <section class="exports" aria-labelledby="exports">
         <h2 id="exports">${t.exports}</h2>
+        <label class="feed-choice" hidden>${t.feed}<select data-feed autocomplete="off">${feeds[lang].map((feed) => option(link(path, feed.path), feed.topic ? t.topic[feed.topic] : t.wholeFeed)).join('')}</select></label>
         <div class="download-row">
-          <a class="button primary" href="${calendarUrl}" download>${t.download}</a>
+          <a class="button primary" href="${calendarUrl}" download data-feed-download>${t.download}</a>
           <a class="button secondary" href="${link(path, 'calendar.json')}" download>${t.json}</a>
         </div>
         <details class="subscription" data-subscription>
@@ -115,6 +132,7 @@ function homePage(data, lang) {
             <p>${t.subscribeHint}</p>
             <label for="feed-address">${t.feedUrl}</label>
             <div class="address-tools"><input id="feed-address" readonly><button type="button" class="button secondary" data-copy data-copied="${t.copied}" data-copy-failed="${t.copyFailed}">${t.copy}</button></div>
+            <p><a href="${calendarUrl}" data-open-feed>${t.openInCalendar}</a></p>
             <p class="copy-status" role="status"></p>
           </div>
         </details>
@@ -128,9 +146,10 @@ function homePage(data, lang) {
     </div>
     <form class="filters" hidden aria-label="${t.milestones}">
       <label>${t.period}<select name="period">${option('upcoming', t.upcoming)}${option('past', t.past)}${option('all', t.all)}</select></label>
+      <label>${t.topicFilter}<select name="topic">${option('', t.anyTopic)}${topics.map((topic) => option(topic, t.topic[topic])).join('')}</select></label>
       <label>${t.geographyFilter}<select name="jurisdiction">${option('', t.anyGeography)}${option('EU', t.jurisdiction.EU)}${option('ES', t.nationalOnly)}</select></label>
       <label>${t.kindFilter}<select name="kind">${option('', t.anyKind)}${kinds.map((kind) => option(kind, t.kind[kind])).join('')}</select></label>
-      <label>${t.search}<input name="search" type="search" placeholder="${t.searchHint}"></label>
+      <label class="wide">${t.search}<input name="search" type="search" placeholder="${t.searchHint}"></label>
       <button class="button secondary" type="reset">${t.reset}</button>
     </form>
     <ul class="timeline" data-timeline>${dated.map((event) => timelineRow(event, data, lang, path)).join('')}
@@ -153,7 +172,7 @@ function homePage(data, lang) {
     </div>
   </section>
   <script type="module" src="${link(path, 'client.mjs')}"></script>`;
-  return layout({ lang, path, otherPath: home(other), title: t.name, description: t.introduction, body, release: data.version });
+  return layout({ lang, path, otherPath: home(other), title: t.name, description: t.introduction, body, data });
 }
 
 function detailPage(event, data, lang) {
@@ -198,11 +217,11 @@ function detailPage(event, data, lang) {
           const source = data.sources[ref.source];
           return `<li><a href="${escape(source.url[lang])}">${escape(source.label[lang])}</a><span>${escape(ref.article[lang])}</span></li>`;
         }).join('')}</ul>
-        <dl class="detail-meta"><div><dt>${t.status}</dt><dd>${t[event.status]}</dd></div><div><dt>${t.revision}</dt><dd>${dateHtml(event.reviewedOn, lang)}</dd></div></dl>
+        <dl class="detail-meta"><div><dt>${t.topicFilter}</dt><dd>${event.topics.map((topic) => t.topic[topic]).join(' · ')}</dd></div><div><dt>${t.status}</dt><dd>${t[event.status]}</dd></div><div><dt>${t.revision}</dt><dd>${dateHtml(event.reviewedOn, lang)}</dd></div></dl>
       </aside>
     </div>
   </article>`;
-  return layout({ lang, path, otherPath: detail(other, event.id), title: heading + ' | ' + t.name, description, body, release: data.version });
+  return layout({ lang, path, otherPath: detail(other, event.id), title: heading + ' | ' + t.name, description, body, data });
 }
 
 export function renderPages(data) {
@@ -214,4 +233,11 @@ export function renderPages(data) {
     }
   }
   return pages;
+}
+
+export function renderSitemap(data, pages) {
+  const addresses = [...pages.keys()].map((file) => data.site + file.replace(/index\.html$/, ''));
+  return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + addresses.map((address) => '  <url><loc>' + escape(address) + '</loc><lastmod>' + data.reviewedOn + '</lastmod></url>\n').join('')
+    + '</urlset>\n';
 }

@@ -1,5 +1,5 @@
 import { jurisdictionDate } from './dates.mjs';
-import { selectDates } from './filters.mjs';
+import { distance, selectDates } from './filters.mjs';
 
 const form = document.querySelector('.filters');
 const list = document.querySelector('[data-timeline]');
@@ -23,7 +23,13 @@ function refresh() {
     for (const row of past ? [...rows].reverse() : rows) list.append(row);
     showingPast = past;
   }
-  for (const row of rows) row.hidden = !matches.has(row.dataset);
+  for (const row of rows) {
+    row.hidden = !matches.has(row.dataset);
+    const today = displayedDay[row.dataset.jurisdiction];
+    const label = row.querySelector('.distance');
+    label.hidden = row.dataset.status === 'cancelled' || row.dataset.date < today;
+    if (!label.hidden) label.textContent = distance(row.dataset.date, today, document.documentElement.lang);
+  }
   const label = matches.size === 1 ? count.dataset.one : count.dataset.many;
   count.textContent = matches.size + ' ' + label;
   empty.hidden = matches.size > 0;
@@ -43,15 +49,27 @@ setInterval(() => {
   if (today.EU !== displayedDay.EU || today.ES !== displayedDay.ES) refresh();
 }, 60_000);
 
+const choice = document.querySelector('[data-feed]');
+const download = document.querySelector('[data-feed-download]');
 const subscription = document.querySelector('[data-subscription]');
-const feed = document.querySelector('link[type="text/calendar"]');
-if (new URL(feed.href).protocol === 'https:') {
+const address = subscription.querySelector('input');
+const open = subscription.querySelector('[data-open-feed]');
+const status = subscription.querySelector('[role="status"]');
+
+function chooseFeed() {
+  download.href = choice.value;
+  address.value = download.href;
+  open.href = download.href.replace(/^https?:/, 'webcal:');
+  status.textContent = '';
+}
+choice.addEventListener('change', chooseFeed);
+choice.closest('label').hidden = false;
+chooseFeed();
+
+if (new URL(download.href).protocol === 'https:') {
   subscription.querySelector('[data-subscription-note]').hidden = true;
   subscription.querySelector('.subscription-tools').hidden = false;
-  const address = subscription.querySelector('input');
   const copy = subscription.querySelector('[data-copy]');
-  const status = subscription.querySelector('[role="status"]');
-  address.value = feed.href;
   copy.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(address.value);

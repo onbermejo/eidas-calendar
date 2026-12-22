@@ -9,9 +9,10 @@ import { promisify } from 'node:util';
 import { validateCalendar, validateUpdate } from '../src/calendar.mjs';
 import { addCivilDate, formatDate, isCivilDate, jurisdictionDate } from '../src/dates.mjs';
 import { validateFeedUpdate } from '../src/feed-update.mjs';
+import { feeds } from '../src/feeds.mjs';
 import { escapeText, foldLine, makeCalendar } from '../src/ics.mjs';
-import { renderPages } from '../src/pages.mjs';
-import { selectDates } from '../src/public/filters.mjs';
+import { renderPages, renderSitemap } from '../src/pages.mjs';
+import { distance, selectDates } from '../src/public/filters.mjs';
 
 const release = JSON.parse(await readFile(new URL('../data/calendar.v1.json', import.meta.url), 'utf8'));
 const event = (id, data = release) => data.events.find((item) => item.id === id);
@@ -209,12 +210,12 @@ test('a changed date keeps the UID and must advance sequence and timestamp', () 
   const original = find(release);
   const change = find(next);
   assert.equal(change.UID, original.UID);
-  assert.equal(change.SEQUENCE, '1');
+  assert.equal(change.SEQUENCE, String(event(id).sequence + 1));
   assert.equal(change['DTSTART;VALUE=DATE'], '20270201');
   assert.ok(change.DTSTAMP > original.DTSTAMP);
-  event(id, next).sequence = 0;
+  event(id, next).sequence = event(id).sequence;
   assert.throws(() => validateUpdate(release, next), /Advance SEQUENCE/);
-  event(id, next).sequence = 1;
+  event(id, next).sequence += 1;
   event(id, next).revisedAt = event(id).revisedAt;
   assert.throws(() => validateUpdate(release, next), /Advance SEQUENCE/);
 });
@@ -228,7 +229,7 @@ test('cancellation is a tombstone with the same UID and date, and cannot be drop
   assert.equal(cancelled.STATUS, 'CANCELLED');
   assert.equal(cancelled['DTSTART;VALUE=DATE'], '20270201');
   assert.equal(cancelled.SEQUENCE, String(event(id).sequence + 1));
-  assert.match(cancelled.DESCRIPTION, /Replacement act/);
+  assert.match(cancelled['DESCRIPTION;LANGUAGE=es'], /Norma sustitutiva/);
   event(id, next).date = '2027-02-02';
   assert.throws(() => validateUpdate(release, next), /Keep the last calendar date/);
   next.events = next.events.filter((item) => item.id !== id);
@@ -251,7 +252,7 @@ test('review-only changes preserve calendar bytes and embedded source edits requ
 
 test('both site languages have stable detail pages and working relative internal links under a prefix', () => {
   const pages = renderPages(release);
-  const staticFiles = ['calendar.ics', 'calendar.json', 'styles.css', 'client.mjs', 'filters.mjs', 'dates.mjs'];
+  const staticFiles = ['calendar.json', 'styles.css', 'client.mjs', 'filters.mjs', 'dates.mjs', ...Object.values(feeds).flat().map((feed) => feed.path)];
   assert.equal(pages.size, (1 + release.events.length + release.uncertainties.length) * 2);
   for (const [path, html] of pages) {
     assert.match(html, /^<!doctype html>\n<html lang="(?:es|en)">/);
@@ -286,7 +287,7 @@ test('a frozen release detects incompatible changes from the encoder itself', as
   assert.equal(after.STATUS, 'TENTATIVE');
   assert.equal(after['X-EIDAS-DATE-ROLE'], 'REFERENCE');
   assert.match(after['SUMMARY;LANGUAGE=es'], /^Fecha de referencia/);
-  assert.equal(Number(after.SEQUENCE), Number(before.SEQUENCE) + 1);
+  assert.ok(Number(after.SEQUENCE) > Number(before.SEQUENCE));
 });
 
 test('confirmed application dates include both 2027 acts and the corrected 2025 act', () => {
@@ -321,7 +322,7 @@ test('historic cancellation dates and review URLs survive later versions', () =>
   const day = addCivilDate(nextDay, 'days', 1);
   later.version = [major, minor, patch + 2].join('.');
   later.reviewedOn = day;
-  Object.assign(event(id, later), { date: '2027-01-07', sequence: 2, reviewedOn: day, revisedAt: day + 'T09:00:00Z' });
+  Object.assign(event(id, later), { date: '2027-01-07', sequence: event(id, cancelled).sequence + 1, reviewedOn: day, revisedAt: day + 'T09:00:00Z' });
   assert.throws(() => validateUpdate(cancelled, later), /Keep the last calendar date/);
   assert.throws(() => validateFeedUpdate(makeCalendar(cancelled), makeCalendar(later)), /Keep the last calendar date/);
 
@@ -355,4 +356,95 @@ test('a failed asset copy preserves the complete previous build', async (context
   await assert.rejects(build(), /ENOENT.*styles.css/s);
   assert.equal(await readFile(feed, 'utf8'), old);
   assert.ok((await readFile(css, 'utf8')).length > 0);
+});
+
+test('each language has a complete feed and one per topic, with the same revisions', () => {
+  const complete = readEvents(makeCalendar(release));
+  for (const [lang, list] of Object.entries(feeds)) {
+    for (const feed of list) {
+      const text = makeCalendar(release, { lang, ...feed });
+      const items = readEvents(text);
+      const expected = release.events.filter((entry) => !feed.topic || entry.topics.includes(feed.topic));
+      assert.ok(items.length > 20 && items.length === expected.length, feed.path);
+      for (const item of items) {
+        const same = complete.find((other) => other.UID === item.UID);
+        assert.deepEqual([item.SEQUENCE, item.DTSTAMP, item['DTSTART;VALUE=DATE']], [same.SEQUENCE, same.DTSTAMP, same['DTSTART;VALUE=DATE']]);
+        assert.ok(item['SUMMARY;LANGUAGE=' + lang] && item['DESCRIPTION;LANGUAGE=' + lang], feed.path);
+      }
+      const header = text.replace(/\r\n[ \t]/g, '').split('BEGIN:VEVENT')[0];
+      assert.ok(header.includes('SOURCE;VALUE=URI:' + release.site + feed.path + '\r\n'));
+      assert.match(header, /REFRESH-INTERVAL;VALUE=DURATION:P1D\r\nX-PUBLISHED-TTL:P1D\r\n/);
+      assert.match(header, lang === 'es' ? /no es asesoramiento jurídico/ : /not legal advice/);
+    }
+  }
+  const provision = readEvents(makeCalendar(release, { lang: 'en' })).find((item) => item.UID.startsWith('eu-wallet-provision@'));
+  assert.match(provision['SUMMARY;LANGUAGE=en'], /^Reference date · Make at least one EU Digital Identity Wallet available$/);
+  assert.match(provision['DESCRIPTION;LANGUAGE=en'], /Record: https:\/\/onbermejo\.github\.io\/eidas-calendar\/en\/deadlines\/eu-wallet-provision\//);
+});
+
+test('a change in the text of either language needs a new revision', () => {
+  const id = 'eu-qwac-standards-application';
+  for (const lang of ['es', 'en']) {
+    const next = structuredClone(release);
+    next.version = nextVersion;
+    next.reviewedOn = nextDay;
+    event(id, next).obligation[lang] += ' (x)';
+    assert.throws(() => validateUpdate(release, next), /Advance SEQUENCE/, lang);
+  }
+});
+
+test('topics are required, known and unique, and older releases are still accepted for comparison', () => {
+  for (const topics of [undefined, [], ['other'], ['wallet', 'wallet'], 'wallet']) {
+    const copy = structuredClone(release);
+    copy.events[0].topics = topics;
+    assert.throws(() => validateCalendar(copy), /Invalid topics/);
+  }
+  const old = structuredClone(release);
+  delete old.site;
+  for (const item of [...old.events, ...old.uncertainties]) delete item.topics;
+  assert.throws(() => validateCalendar(old), /Invalid site address/);
+  assert.doesNotThrow(() => validateCalendar(old, { archived: true }));
+});
+
+test('a proposal cannot be the primary source of a dated record', () => {
+  const copy = structuredClone(release);
+  event('eu-qwac-standards-application', copy).references.unshift({ source: 'eu-2025-838-proposal', article: { en: 'Art. 1', es: 'Art. 1' } });
+  assert.throws(() => validateCalendar(copy), /Invalid primary source/);
+});
+
+test('dates set by the acts missing from release 1.0.2', () => {
+  const dates = {
+    'eu-2025-1572-application': '2026-08-19',
+    'eu-conformity-body-accreditation-transition-end': '2027-05-17',
+    'eu-attestation-legacy-crypto-certification-end': '2027-08-31',
+    'eu-legacy-signature-format-recognition-end': '2028-02-23',
+    'eu-fips-140-3-acceptance-end': '2030-12-31',
+  };
+  for (const [id, date] of Object.entries(dates)) assert.equal(event(id).date, date);
+  assert.equal(event('eu-commission-notification-system').date, '2025-12-04');
+  assert.equal(event('es-trust-services-law-publication').references[0].article.es, 'BOE núm. 298');
+  for (const item of Object.values(release.sources)) assert.doesNotMatch(item.label.es, /\(EU\)/);
+});
+
+test('filters by topic and says how far a date is', () => {
+  const dates = [{ date: '2027-01-01', jurisdiction: 'EU', topics: 'wallet eid', index: '' }, { date: '2027-01-01', jurisdiction: 'EU', topics: 'trust-services', index: '' }];
+  assert.deepEqual(selectDates(dates, { period: 'all', topic: 'eid', search: '' }, {}), [dates[0]]);
+  assert.deepEqual(selectDates(dates, { period: 'all', topic: '', search: '' }, {}), dates);
+  const cases = [['2026-12-22', 'es', 'Hoy'], ['2026-12-23', 'en', 'Tomorrow'], ['2026-12-24', 'es', 'Pasado mañana'], ['2027-01-04', 'es', 'Dentro de 13 días'],
+    ['2027-02-01', 'en', 'In 6 weeks'], ['2027-05-17', 'es', 'Dentro de 5 meses'], ['2030-12-31', 'en', 'In 4 years']];
+  for (const [date, language, text] of cases) assert.equal(distance(date, '2026-12-22', language), text);
+});
+
+test('pages carry their public address, the legal notice and a complete sitemap', () => {
+  const pages = renderPages(release);
+  for (const [path, html] of pages) {
+    const address = release.site + path.replace('index.html', '');
+    assert.ok(html.includes('<link rel="canonical" href="' + address + '">'), path);
+    assert.ok(html.includes('<meta property="og:url" content="' + address + '">'), path);
+    assert.match(html, path.startsWith('en/') ? /not legal advice/ : /no es asesoramiento jurídico/);
+    assert.equal(html.match(/<link rel="alternate" hreflang=/g).length, 3);
+  }
+  const sitemap = renderSitemap(release, pages);
+  assert.equal(sitemap.match(/<loc>/g).length, pages.size);
+  assert.ok(sitemap.includes('<loc>' + release.site + '</loc>'));
 });

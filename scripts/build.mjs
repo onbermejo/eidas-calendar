@@ -3,16 +3,20 @@ import { dirname, join, relative } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 import { validateCalendar, sortedEvents } from '../src/calendar.mjs';
+import { feeds } from '../src/feeds.mjs';
 import { makeCalendar } from '../src/ics.mjs';
-import { renderPages } from '../src/pages.mjs';
+import { renderPages, renderSitemap } from '../src/pages.mjs';
 
 const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
 const output = join(root, 'dist');
 const source = JSON.parse(await readFile(join(root, 'data', 'calendar.v1.json'), 'utf8'));
 const data = validateCalendar(source);
 const artifacts = renderPages(data);
+const pages = artifacts.size;
+artifacts.set('sitemap.xml', renderSitemap(data, artifacts));
 artifacts.set('calendar.json', JSON.stringify({ ...data, events: sortedEvents(data.events) }, null, 2) + '\n');
-artifacts.set('calendar.ics', makeCalendar(data));
+const calendars = Object.entries(feeds).flatMap(([lang, list]) => list.map((feed) => ({ lang, ...feed })));
+for (const feed of calendars) artifacts.set(feed.path, makeCalendar(data, feed));
 
 async function move(from, to) {
   for (let attempt = 0; ; attempt += 1) {
@@ -45,7 +49,7 @@ try {
     await mkdir(dirname(destination), { recursive: true });
     await writeFile(destination, contents);
   }
-  for (const asset of ['client.mjs', 'filters.mjs', 'styles.css']) {
+  for (const asset of ['client.mjs', 'filters.mjs', 'styles.css', 'og-es.png', 'og-en.png']) {
     await copyFile(join(root, 'src', 'public', asset), join(next, asset));
   }
   await copyFile(join(root, 'src', 'dates.mjs'), join(next, 'dates.mjs'));
@@ -73,4 +77,4 @@ try {
     await rmdir(lock);
   }
 }
-console.log('Built ' + (artifacts.size - 2) + ' pages, calendar.json and calendar.ics from dataset ' + data.version);
+console.log('Built ' + pages + ' pages, calendar.json and ' + calendars.length + ' calendars from dataset ' + data.version);

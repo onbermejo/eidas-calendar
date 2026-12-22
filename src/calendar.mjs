@@ -1,13 +1,15 @@
 import { isDeepStrictEqual } from 'node:util';
 import { addCivilDate, isCivilDate } from './dates.mjs';
+import { topics } from './feeds.mjs';
 import { eventLines } from './ics.mjs';
 
 export const kinds = ['deadline', 'application', 'transition-end', 'entry-into-force', 'publication', 'consultation'];
 const jurisdictions = ['EU', 'ES'];
 const officialHosts = new Set([
-  'eur-lex.europa.eu', 'www.boe.es', 'boe.es', 'digital.gob.es', 'digital-strategy.ec.europa.eu',
+  'eur-lex.europa.eu', 'www.boe.es', 'boe.es', 'digital.gob.es', 'digital-strategy.ec.europa.eu', 'ec.europa.eu',
 ]);
-const sourceTypes = ['law', 'notice', 'guidance'];
+const sourceTypes = ['law', 'notice', 'guidance', 'proposal'];
+const primaryTypes = { consultation: ['notice'], publication: ['law', 'notice'] };
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const version = /^\d+\.\d+\.\d+$/;
 const utcStamp = /^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\dZ$/;
@@ -26,8 +28,10 @@ export function sortedEvents(events) {
   return [...events].sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
 }
 
-export function validateCalendar(data) {
+// Releases before 1.1.0 had no topics and no site address. They are only read to compare them with a newer one.
+export function validateCalendar(data, { archived = false } = {}) {
   assert(data.schemaVersion === 1 && version.test(data.version) && isCivilDate(data.reviewedOn), 'Invalid release metadata');
+  assert(archived || (typeof data.site === 'string' && /^https:\/\/[^?#]+\/$/.test(data.site)), 'Invalid site address');
   assert(data.sources && Object.keys(data.sources).length, 'Missing official source registry');
   assert(Array.isArray(data.events) && Array.isArray(data.uncertainties), 'Expected events and uncertainties');
   for (const [id, source] of Object.entries(data.sources)) {
@@ -46,6 +50,8 @@ export function validateCalendar(data) {
     ids.add(item.id);
     assert(jurisdictions.includes(item.jurisdiction) && isCivilDate(item.reviewedOn)
       && item.reviewedOn <= data.reviewedOn, 'Invalid scope or review date for ' + item.id);
+    assert((archived && !item.topics) || (Array.isArray(item.topics) && item.topics.length && new Set(item.topics).size === item.topics.length
+      && item.topics.every((topic) => topics.includes(topic))), 'Invalid topics for ' + item.id);
     assert(['title', 'audience', 'obligation'].every((key) => localized(item[key])), 'Missing bilingual text for ' + item.id);
     assert(Array.isArray(item.references) && item.references.length && item.references.every((reference) =>
       Object.hasOwn(data.sources, reference.source) && localized(reference.article)), 'Missing official references for ' + item.id);
@@ -69,7 +75,7 @@ export function validateCalendar(data) {
     const key = JSON.stringify([jurisdiction, kind, date, references[0].source, articleKey(references[0].article.en)]);
     assert(!keys.has(key), 'Duplicate milestone ' + id);
     keys.add(key);
-    assert(data.sources[references[0].source].type === (kind === 'consultation' ? 'notice' : 'law'), 'Invalid primary source for ' + id);
+    assert((primaryTypes[kind] ?? ['law']).includes(data.sources[references[0].source].type), 'Invalid primary source for ' + id);
     if (basis && status === 'confirmed') {
       assert(basis.type === 'calculated' && ['days', 'months'].includes(basis.unit)
         && Number.isInteger(basis.amount) && basis.amount > 0 && basis.amount <= 400
@@ -91,7 +97,7 @@ export function validateCalendar(data) {
 }
 
 export function validateUpdate(previous, next) {
-  validateCalendar(previous);
+  validateCalendar(previous, { archived: true });
   validateCalendar(next);
   if (isDeepStrictEqual(previous, next)) return;
   const previousParts = previous.version.split('.').map(Number);
@@ -106,7 +112,7 @@ export function validateUpdate(previous, next) {
   for (const old of previous.events) {
     const current = nextEvents.get(old.id);
     assert(current, 'Keep the existing UID and publish a cancellation for ' + old.id);
-    const payload = (event, data) => eventLines(event, data).filter((line) => !/^(?:SEQUENCE|DTSTAMP|LAST-MODIFIED):/.test(line));
+    const payload = (event, data) => ['es', 'en'].flatMap((lang) => eventLines(event, data, lang)).filter((line) => !/^(?:SEQUENCE|DTSTAMP|LAST-MODIFIED):/.test(line));
     const changed = !isDeepStrictEqual(payload(old, previous), payload(current, next));
     assert(current.sequence >= old.sequence && current.revisedAt >= old.revisedAt
       && current.reviewedOn >= old.reviewedOn, 'Calendar revision went backwards for ' + old.id);
