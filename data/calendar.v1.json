@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "site": "https://onbermejo.github.io/eidas-calendar/",
   "reviewedOn": "2026-12-22",
   "sources": {
@@ -3990,14 +3990,14 @@
         {
           "source": "es-wallet-hearing",
           "article": {
-            "en": "Deadline section; Law 50/1997, Art. 27(6)",
-            "es": "Apartado «Plazo»; Ley 50/1997, art. 27.6"
+            "en": "Deadline section; Law 50/1997, Arts. 26(6) and 27(2)(b)",
+            "es": "Apartado «Plazo»; Ley 50/1997, arts. 26.6 y 27.2.b"
           }
         }
       ],
       "reviewedOn": "2026-12-22",
-      "sequence": 1,
-      "revisedAt": "2026-12-22T10:32:16Z"
+      "sequence": 2,
+      "revisedAt": "2026-12-22T21:57:00Z"
     },
     {
       "id": "eu-wallet-lists-notice-publication",
@@ -5292,8 +5292,8 @@
         "es": "Estados miembros de la UE"
       },
       "obligation": {
-        "en": "Article 5f(1) requires acceptance of compliant wallets where Member States require electronic identification and authentication for access to a public online service. It supplies no separate fixed calendar date.",
-        "es": "El artículo 5 septies.1 exige aceptar las carteras conformes cuando un Estado miembro requiera identificación y autenticación electrónicas para acceder a un servicio público en línea. El apartado no fija una fecha propia."
+        "en": "Article 5f(1) requires acceptance of compliant wallets where Member States require electronic identification and authentication for access to a public online service. It supplies no separate fixed calendar date. The duty covers wallets provided under the Regulation, which Member States must have by 24 December 2026.",
+        "es": "El artículo 5 septies.1 exige aceptar las carteras conformes cuando un Estado miembro requiera identificación y autenticación electrónicas para acceder a un servicio público en línea. El apartado no fija una fecha propia. La obligación alcanza a las carteras ofrecidas conforme al Reglamento, que los Estados miembros deben tener para el 24 de diciembre de 2026."
       },
       "references": [
         {

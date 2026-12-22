@@ -1,0 +1,2700 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//onbermejo//eIDAS Calendar//ES
+CALSCALE:GREGORIAN
+NAME:Calendario eIDAS2
+X-WR-CALNAME:Calendario eIDAS2
+DESCRIPTION:Proyecto independiente\, sin vínculo con la Comisión Europea 
+ ni con ninguna administración. Prevalecen los textos oficiales. Esta info
+ rmación no es asesoramiento jurídico.
+X-WR-CALDESC:Proyecto independiente\, sin vínculo con la Comisión Europea
+  ni con ninguna administración. Prevalecen los textos oficiales. Esta inf
+ ormación no es asesoramiento jurídico.
+URL:https://onbermejo.github.io/eidas-calendar/
+SOURCE;VALUE=URI:https://onbermejo.github.io/eidas-calendar/calendar.ics
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:es-trust-services-law-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20201112
+DTEND;VALUE=DATE:20201113
+SUMMARY;LANGUAGE=es:Publicación de la Ley española 6/2020 de servicios de
+  confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios de confia
+ nza sujetos a la ley en España\nEl BOE publica la ley nacional que comple
+ menta el marco europeo de servicios de confianza.\n\nFuentes oficiales:\nB
+ OE · Ley 6/2020 de servicios electrónicos de confianza · BOE núm. 298 
+ · https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046\n\nFicha: https:/
+ /onbermejo.github.io/eidas-calendar/plazos/es-trust-services-law-publicati
+ on/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046
+CATEGORIES:ES,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trust-services-law-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20201113
+DTEND;VALUE=DATE:20201114
+SUMMARY;LANGUAGE=es:Entrada en vigor de la Ley española 6/2020 de servicio
+ s de confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios de confia
+ nza sujetos a la ley en España\nLa ley entra en vigor el día siguiente a
+ l de su publicación en el BOE.\n\nFuentes oficiales:\nBOE · Ley 6/2020 d
+ e servicios electrónicos de confianza · Disposición final séptima · h
+ ttps://www.boe.es/buscar/act.php?id=BOE-A-2020-14046\n\nFicha: https://onb
+ ermejo.github.io/eidas-calendar/plazos/es-trust-services-law-entry/\nInfor
+ mación orientativa. Prevalece el texto oficial.
+URL:https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046
+CATEGORIES:ES,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-1183-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20240430
+DTEND;VALUE=DATE:20240501
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2024/1183 · Marco europeo de iden
+ tidad digital
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y entidades sujet
+ as al Reglamento\nMarco europeo de identidad digital. El acto definitivo s
+ e publicó en el Diario Oficial de la Unión Europea.\n\nFuentes oficiales
+ :\n(UE) 2024/1183 · Marco europeo de identidad digital · Diario Oficial 
+ de la Unión Europea\, serie L · https://eur-lex.europa.eu/legal-content/
+ ES/TXT/?uri=CELEX%3A32024R1183\n\nFicha: https://onbermejo.github.io/eidas
+ -calendar/plazos/eu-2024-1183-publication/\nInformación orientativa. Prev
+ alece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,publication,wallet,trust-services,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-1183-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20240520
+DTEND;VALUE=DATE:20240521
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2024/1183 · Marco europeo de 
+ identidad digital
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y entidades sujet
+ as al Reglamento\nEl instrumento entra en vigor veinte días después de s
+ u publicación.\n\nFuentes oficiales:\n(UE) 2024/1183 · Marco europeo de 
+ identidad digital · Art. 2 · https://eur-lex.europa.eu/legal-content/ES/
+ TXT/?uri=CELEX%3A32024R1183\n\nFicha: https://onbermejo.github.io/eidas-ca
+ lendar/plazos/eu-2024-1183-entry/\nInformación orientativa. Prevalece el 
+ texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,entry-into-force,wallet,trust-services,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-nis2-provider-security-transfer@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241018
+DTEND;VALUE=DATE:20241019
+SUMMARY;LANGUAGE=es:La seguridad de los prestadores pasa de eIDAS a NIS2
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios de confia
+ nza\nEl artículo 42 de la Directiva NIS2 suprime el artículo 19 de eIDAS
+ \, sobre la seguridad de los prestadores y la notificación de incidentes.
+  Esas obligaciones pasan a la Directiva y a las leyes nacionales que la tr
+ ansponen.\n\nFuentes oficiales:\n(UE) 2022/2555 · Directiva SRI 2 (NIS2) 
+ · Art. 42 y considerando 92 · https://eur-lex.europa.eu/legal-content/ES
+ /TXT/?uri=CELEX%3A32022L2555\n(UE) n.º 910/2014 · eIDAS\, texto consolid
+ ado · Art. 19\, suprimido · https://eur-lex.europa.eu/legal-content/ES/T
+ XT/?uri=CELEX%3A02014R0910-20241018\n\nFicha: https://onbermejo.github.io/
+ eidas-calendar/plazos/eu-nis2-provider-security-transfer/\nInformación or
+ ientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022L2555
+CATEGORIES:EU,application,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-commission-wallet-acts-mandate@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241121
+DTEND;VALUE=DATE:20241122
+SUMMARY;LANGUAGE=es:Vence el plazo para que la Comisión fije las normas in
+ iciales de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Comisión Europea\nFijar las norma
+ s\, especificaciones y procedimientos iniciales de los artículos 5 bis.23
+  y 5 quater.6. Este es el vencimiento del Reglamento de base. La adopción
+  y la publicación de los actos resultantes son hitos distintos.\n\nFuente
+ s oficiales:\n(UE) 2024/1183 · Marco europeo de identidad digital · Art.
+  1.5 · Art. 5 bis.23 y 5 quater.6 · https://eur-lex.europa.eu/legal-cont
+ ent/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) n.º 910/2014 · eIDAS\, texto co
+ nsolidado · Art. 5 bis.23 y 5 quater.6 · https://eur-lex.europa.eu/legal
+ -content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nFicha: https://onberme
+ jo.github.io/eidas-calendar/plazos/eu-commission-wallet-acts-mandate/\nInf
+ ormación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2977-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2024/2977 · Datos de identificaci
+ ón y declaraciones de atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de datos de identifica
+ ción y de carteras\nDatos de identificación y declaraciones de atributos
+ . El acto definitivo se publicó en el Diario Oficial de la Unión Europea
+ .\n\nFuentes oficiales:\n(UE) 2024/2977 · Datos de identificación y decl
+ araciones de atributos · Diario Oficial de la Unión Europea\, serie L ·
+  https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2977\n\
+ nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2024-2977-pub
+ lication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2977
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2979-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2024/2979 · Integridad y funcione
+ s esenciales de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de carteras y Estados 
+ miembros\nIntegridad y funciones esenciales de la cartera. El acto definit
+ ivo se publicó en el Diario Oficial de la Unión Europea.\n\nFuentes ofic
+ iales:\n(UE) 2024/2979 · Integridad y funciones esenciales de la cartera 
+ · Diario Oficial de la Unión Europea\, serie L · https://eur-lex.europa
+ .eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2979\n\nFicha: https://onberme
+ jo.github.io/eidas-calendar/plazos/eu-2024-2979-publication/\nInformación
+  orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2979
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2980-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2024/2980 · Notificaciones del ec
+ osistema de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nNotific
+ aciones del ecosistema de la cartera. El acto definitivo se publicó en el
+  Diario Oficial de la Unión Europea.\n\nFuentes oficiales:\n(UE) 2024/298
+ 0 · Notificaciones del ecosistema de la cartera · Diario Oficial de la U
+ nión Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/
+ ?uri=CELEX%3A32024R2980\n\nFicha: https://onbermejo.github.io/eidas-calend
+ ar/plazos/eu-2024-2980-publication/\nInformación orientativa. Prevalece e
+ l texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2981-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2024/2981 · Certificación de car
+ teras
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, organismos de c
+ ertificación y proveedores de carteras\nCertificación de carteras. El ac
+ to definitivo se publicó en el Diario Oficial de la Unión Europea.\n\nFu
+ entes oficiales:\n(UE) 2024/2981 · Certificación de carteras · Diario O
+ ficial de la Unión Europea\, serie L · https://eur-lex.europa.eu/legal-c
+ ontent/ES/TXT/?uri=CELEX%3A32024R2981\n\nFicha: https://onbermejo.github.i
+ o/eidas-calendar/plazos/eu-2024-2981-publication/\nInformación orientativ
+ a. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2981
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2982-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2024/2982 · Protocolos e interfac
+ es de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de carteras y Estados 
+ miembros\nProtocolos e interfaces de la cartera. El acto definitivo se pub
+ licó en el Diario Oficial de la Unión Europea.\n\nFuentes oficiales:\n(U
+ E) 2024/2982 · Protocolos e interfaces de la cartera · Diario Oficial de
+  la Unión Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES
+ /TXT/?uri=CELEX%3A32024R2982\n\nFicha: https://onbermejo.github.io/eidas-c
+ alendar/plazos/eu-2024-2982-publication/\nInformación orientativa. Preval
+ ece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2982
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2977-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2024/2977 · Datos de identifi
+ cación y declaraciones de atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de datos de identifica
+ ción y de carteras\nEl instrumento entra en vigor veinte días después d
+ e su publicación.\n\nFuentes oficiales:\n(UE) 2024/2977 · Datos de ident
+ ificación y declaraciones de atributos · Art. 6 · https://eur-lex.europ
+ a.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2977\n\nFicha: https://onberm
+ ejo.github.io/eidas-calendar/plazos/eu-2024-2977-entry/\nInformación orie
+ ntativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2977
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2979-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2024/2979 · Integridad y func
+ iones esenciales de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de carteras y Estados 
+ miembros\nEl instrumento entra en vigor veinte días después de su public
+ ación.\n\nFuentes oficiales:\n(UE) 2024/2979 · Integridad y funciones es
+ enciales de la cartera · Art. 15 · https://eur-lex.europa.eu/legal-conte
+ nt/ES/TXT/?uri=CELEX%3A32024R2979\n\nFicha: https://onbermejo.github.io/ei
+ das-calendar/plazos/eu-2024-2979-entry/\nInformación orientativa. Prevale
+ ce el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2979
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2980-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2024/2980 · Notificaciones de
+ l ecosistema de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nEl inst
+ rumento entra en vigor veinte días después de su publicación.\n\nFuente
+ s oficiales:\n(UE) 2024/2980 · Notificaciones del ecosistema de la carter
+ a · Art. 6 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3
+ A32024R2980\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu
+ -2024-2980-entry/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2981-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2024/2981 · Certificación de
+  carteras
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, organismos de c
+ ertificación y proveedores de carteras\nEl instrumento entra en vigor vei
+ nte días después de su publicación.\n\nFuentes oficiales:\n(UE) 2024/29
+ 81 · Certificación de carteras · Art. 22 · https://eur-lex.europa.eu/l
+ egal-content/ES/TXT/?uri=CELEX%3A32024R2981\n\nFicha: https://onbermejo.gi
+ thub.io/eidas-calendar/plazos/eu-2024-2981-entry/\nInformación orientativ
+ a. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2981
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2024-2982-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2024/2982 · Protocolos e inte
+ rfaces de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de carteras y Estados 
+ miembros\nEl instrumento entra en vigor veinte días después de su public
+ ación.\n\nFuentes oficiales:\n(UE) 2024/2982 · Protocolos e interfaces d
+ e la cartera · Art. 8 · https://eur-lex.europa.eu/legal-content/ES/TXT/?
+ uri=CELEX%3A32024R2982\n\nFicha: https://onbermejo.github.io/eidas-calenda
+ r/plazos/eu-2024-2982-entry/\nInformación orientativa. Prevalece el texto
+  oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2982
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-eidas-corrigendum-2025-publication@eidas-calendar.onbermejo.github.i
+ o
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY;LANGUAGE=es:Publicación de la corrección de errores de eIDAS de a
+ bril de 2025
+DESCRIPTION;LANGUAGE=es:A quién afecta: Lectores del Reglamento (UE) 2024/
+ 1183\nEl Diario Oficial publicó una corrección del Reglamento modificati
+ vo. Los plazos de la cartera recogidos aquí conservan sus períodos de re
+ ferencia originales.\n\nFuentes oficiales:\n2025/90317 · Corrección de e
+ rrores del Reglamento (UE) 2024/1183 · DO L\, 2025/90317 · https://eur-l
+ ex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183R(02)\n\nFicha: h
+ ttps://onbermejo.github.io/eidas-calendar/plazos/eu-eidas-corrigendum-2025
+ -publication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183R
+ (02)
+CATEGORIES:EU,publication,wallet,trust-services,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-846-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/846 · Correspondencia transf
+ ronteriza de identidad
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y partes usuarias
+ \nCorrespondencia transfronteriza de identidad. El acto definitivo se publ
+ icó en el Diario Oficial de la Unión Europea.\n\nFuentes oficiales:\n(UE
+ ) 2025/846 · Correspondencia transfronteriza de identidad · Diario Ofici
+ al de la Unión Europea\, serie L · https://eur-lex.europa.eu/legal-conte
+ nt/ES/TXT/?uri=CELEX%3A32025R0846\n\nFicha: https://onbermejo.github.io/ei
+ das-calendar/plazos/eu-2025-846-publication/\nInformación orientativa. Pr
+ evalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846
+CATEGORIES:EU,publication,wallet,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-847-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/847 · Respuesta a violacione
+ s de seguridad de las carteras
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nRespues
+ ta a violaciones de seguridad de las carteras. El acto definitivo se publi
+ có en el Diario Oficial de la Unión Europea.\n\nFuentes oficiales:\n(UE)
+  2025/847 · Respuesta a violaciones de seguridad de las carteras · Diari
+ o Oficial de la Unión Europea\, serie L · https://eur-lex.europa.eu/lega
+ l-content/ES/TXT/?uri=CELEX%3A32025R0847\n\nFicha: https://onbermejo.githu
+ b.io/eidas-calendar/plazos/eu-2025-847-publication/\nInformación orientat
+ iva. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-848-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/848 · Registro de partes usu
+ arias de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, responsables de
+ l registro y partes usuarias de la cartera\nRegistro de partes usuarias de
+  la cartera. El acto definitivo se publicó en el Diario Oficial de la Uni
+ ón Europea.\n\nFuentes oficiales:\n(UE) 2025/848 · Registro de partes us
+ uarias de la cartera · Diario Oficial de la Unión Europea\, serie L · h
+ ttps://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0848\n\nF
+ icha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-848-public
+ ation/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0848
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-849-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/849 · Lista de carteras cert
+ ificadas
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nLista d
+ e carteras certificadas. El acto definitivo se publicó en el Diario Ofici
+ al de la Unión Europea.\n\nFuentes oficiales:\n(UE) 2025/849 · Lista de 
+ carteras certificadas · Diario Oficial de la Unión Europea\, serie L · 
+ https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0849\n\n
+ Ficha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-849-publi
+ cation/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0849
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-commission-trust-service-acts-mandate@eidas-calendar.onbermejo.githu
+ b.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY;LANGUAGE=es:Vence el plazo para que la Comisión fije las normas de
+  los servicios de confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Comisión Europea\nFijar las norma
+ s de referencia\, las especificaciones y los procedimientos de los servici
+ os de confianza y de su supervisión. Este es el vencimiento del Reglament
+ o de base. Los actos resultantes se publicaron entre julio de 2025 y febre
+ ro de 2026 y tienen ficha propia.\n\nFuentes oficiales:\n(UE) n.º 910/201
+ 4 · eIDAS\, texto consolidado · Arts. 19 bis\, 20\, 21\, 24\, 28\, 29 bi
+ s\, 31\, 32\, 32 bis\, 33\, 34\, 38\, 42\, 44\, 45\, 45 undecies\, 45 terd
+ ecies\, 46 bis y 46 ter · https://eur-lex.europa.eu/legal-content/ES/TXT/
+ ?uri=CELEX%3A02014R0910-20241018\n(UE) 2024/1183 · Marco europeo de ident
+ idad digital · Art. 1 · https://eur-lex.europa.eu/legal-content/ES/TXT/?
+ uri=CELEX%3A32024R1183\n\nFicha: https://onbermejo.github.io/eidas-calenda
+ r/plazos/eu-commission-trust-service-acts-mandate/\nInformación orientati
+ va. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-
+ 20241018
+CATEGORIES:EU,deadline,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-846-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250527
+DTEND;VALUE=DATE:20250528
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/846 · Correspondencia tr
+ ansfronteriza de identidad
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y partes usuarias
+ \nEl instrumento entra en vigor. Algunas disposiciones o el instrumento mo
+ dificado tienen una fecha de aplicación distinta.\n\nFuentes oficiales:\n
+ (UE) 2025/846 · Correspondencia transfronteriza de identidad · Art. 6 ·
+  https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846\n\
+ nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-846-entr
+ y/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846
+CATEGORIES:EU,entry-into-force,wallet,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-847-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250527
+DTEND;VALUE=DATE:20250528
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/847 · Respuesta a violac
+ iones de seguridad de las carteras
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nEl inst
+ rumento entra en vigor. Algunas disposiciones o el instrumento modificado 
+ tienen una fecha de aplicación distinta.\n\nFuentes oficiales:\n(UE) 2025
+ /847 · Respuesta a violaciones de seguridad de las carteras · Art. 11 ·
+  https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847\n\
+ nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-847-entr
+ y/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-848-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250527
+DTEND;VALUE=DATE:20250528
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/848 · Registro de partes
+  usuarias de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, responsables de
+ l registro y partes usuarias de la cartera\nEl instrumento entra en vigor.
+  Algunas disposiciones o el instrumento modificado tienen una fecha de apl
+ icación distinta.\n\nFuentes oficiales:\n(UE) 2025/848 · Registro de par
+ tes usuarias de la cartera · Art. 11 · https://eur-lex.europa.eu/legal-c
+ ontent/ES/TXT/?uri=CELEX%3A32025R0848\n\nFicha: https://onbermejo.github.i
+ o/eidas-calendar/plazos/eu-2025-848-entry/\nInformación orientativa. Prev
+ alece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0848
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-849-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250527
+DTEND;VALUE=DATE:20250528
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/849 · Lista de carteras 
+ certificadas
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nEl inst
+ rumento entra en vigor veinte días después de su publicación.\n\nFuente
+ s oficiales:\n(UE) 2025/849 · Lista de carteras certificadas · Art. 4 ·
+  https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0849\n\
+ nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-849-entr
+ y/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0849
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1566-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1566 · Verificación de iden
+ tidad y atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores que expiden certificad
+ os cualificados o declaraciones electrónicas cualificadas de atributos\nV
+ erificación de identidad y atributos. El acto definitivo se publicó en e
+ l Diario Oficial de la Unión Europea.\n\nFuentes oficiales:\n(UE) 2025/15
+ 66 · Verificación de identidad y atributos · Diario Oficial de la Unió
+ n Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri
+ =CELEX%3A32025R1566\n\nFicha: https://onbermejo.github.io/eidas-calendar/p
+ lazos/eu-2025-1566-publication/\nInformación orientativa. Prevalece el te
+ xto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1566
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1567-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1567 · Gestión de dispositi
+ vos cualificados remotos de firma y sello
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de gestión de dispositivos remotos de creación de firma o sello\nGes
+ tión de dispositivos cualificados remotos de firma y sello. El acto defin
+ itivo se publicó en el Diario Oficial de la Unión Europea.\n\nFuentes of
+ iciales:\n(UE) 2025/1567 · Gestión de dispositivos cualificados remotos 
+ de firma y sello · Diario Oficial de la Unión Europea\, serie L · https
+ ://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1567\n\nFicha
+ : https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1567-publicati
+ on/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1567
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1568-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1568 · Revisiones inter pare
+ s de sistemas de identificación electrónica
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y Grupo de Cooper
+ ación\nRevisiones inter pares de sistemas de identificación electrónica
+ . El acto definitivo se publicó en el Diario Oficial de la Unión Europea
+ .\n\nFuentes oficiales:\n(UE) 2025/1568 · Revisiones inter pares de siste
+ mas de identificación electrónica · Diario Oficial de la Unión Europea
+ \, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A
+ 32025R1568\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-
+ 2025-1568-publication/\nInformación orientativa. Prevalece el texto ofici
+ al.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1568
+CATEGORIES:EU,publication,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1569-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1569 · Declaraciones de atri
+ butos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, Comisión y pro
+ veedores de declaraciones\nDeclaraciones de atributos. El acto definitivo 
+ se publicó en el Diario Oficial de la Unión Europea.\n\nFuentes oficiale
+ s:\n(UE) 2025/1569 · Declaraciones de atributos · Diario Oficial de la U
+ nión Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/
+ ?uri=CELEX%3A32025R1569\n\nFicha: https://onbermejo.github.io/eidas-calend
+ ar/plazos/eu-2025-1569-publication/\nInformación orientativa. Prevalece e
+ l texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569
+CATEGORIES:EU,publication,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1570-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1570 · Notificación de disp
+ ositivos certificados de creación de firma y sello
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nNotific
+ ación de dispositivos certificados de creación de firma y sello. El acto
+  definitivo se publicó en el Diario Oficial de la Unión Europea.\n\nFuen
+ tes oficiales:\n(UE) 2025/1570 · Notificación de dispositivos certificad
+ os de creación de firma y sello · Diario Oficial de la Unión Europea\, 
+ serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A320
+ 25R1570\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-202
+ 5-1570-publication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1570
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1571-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1571 · Informes anuales de l
+ os organismos de supervisión
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos de supervisión de cart
+ eras y de servicios de confianza\nInformes anuales de los organismos de su
+ pervisión. El acto definitivo se publicó en el Diario Oficial de la Uni
+ ón Europea.\n\nFuentes oficiales:\n(UE) 2025/1571 · Informes anuales de 
+ los organismos de supervisión · Diario Oficial de la Unión Europea\, se
+ rie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025
+ R1571\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-
+ 1571-publication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1571
+CATEGORIES:EU,publication,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1572-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1572 · Notificación y verif
+ icación para iniciar servicios cualificados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos de supervisión y prest
+ adores que inician un servicio de confianza cualificado\nNotificación y v
+ erificación para iniciar servicios cualificados. El acto definitivo se pu
+ blicó en el Diario Oficial de la Unión Europea.\n\nFuentes oficiales:\n(
+ UE) 2025/1572 · Notificación y verificación para iniciar servicios cual
+ ificados · Diario Oficial de la Unión Europea\, serie L · https://eur-l
+ ex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1572\n\nFicha: https:
+ //onbermejo.github.io/eidas-calendar/plazos/eu-2025-1572-publication/\nInf
+ ormación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1572
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1566-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1566 · Verificación de 
+ identidad y atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores que expiden certificad
+ os cualificados o declaraciones electrónicas cualificadas de atributos\nE
+ l instrumento entra en vigor veinte días después de su publicación. El 
+ artículo 2 fija otra fecha para su aplicación.\n\nFuentes oficiales:\n(U
+ E) 2025/1566 · Verificación de identidad y atributos · Art. 2 · https:
+ //eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1566\n\nFicha:
+  https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1566-entry/\nIn
+ formación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1566
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1567-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1567 · Gestión de dispo
+ sitivos cualificados remotos de firma y sello
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de gestión de dispositivos remotos de creación de firma o sello\nEl 
+ instrumento entra en vigor veinte días después de su publicación. El ar
+ tículo 2 fija otra fecha para su aplicación.\n\nFuentes oficiales:\n(UE)
+  2025/1567 · Gestión de dispositivos cualificados remotos de firma y sel
+ lo · Art. 2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%
+ 3A32025R1567\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/e
+ u-2025-1567-entry/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1567
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1568-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1568 · Revisiones inter 
+ pares de sistemas de identificación electrónica
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y Grupo de Cooper
+ ación\nEl instrumento entra en vigor veinte días después de su publicac
+ ión.\n\nFuentes oficiales:\n(UE) 2025/1568 · Revisiones inter pares de s
+ istemas de identificación electrónica · Art. 8 · https://eur-lex.europ
+ a.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1568\n\nFicha: https://onberm
+ ejo.github.io/eidas-calendar/plazos/eu-2025-1568-entry/\nInformación orie
+ ntativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1568
+CATEGORIES:EU,entry-into-force,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1569-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1569 · Declaraciones de 
+ atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, Comisión y pro
+ veedores de declaraciones\nEl instrumento entra en vigor. Algunas disposic
+ iones o el instrumento modificado tienen una fecha de aplicación distinta
+ .\n\nFuentes oficiales:\n(UE) 2025/1569 · Declaraciones de atributos · A
+ rt. 11 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A3202
+ 5R1569\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025
+ -1569-entry/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569
+CATEGORIES:EU,entry-into-force,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1570-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1570 · Notificación de 
+ dispositivos certificados de creación de firma y sello
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nEl inst
+ rumento entra en vigor veinte días después de su publicación. El artíc
+ ulo 2 fija otra fecha para su aplicación.\n\nFuentes oficiales:\n(UE) 202
+ 5/1570 · Notificación de dispositivos certificados de creación de firma
+  y sello · Art. 2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=
+ CELEX%3A32025R1570\n\nFicha: https://onbermejo.github.io/eidas-calendar/pl
+ azos/eu-2025-1570-entry/\nInformación orientativa. Prevalece el texto ofi
+ cial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1570
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1571-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1571 · Informes anuales 
+ de los organismos de supervisión
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos de supervisión de cart
+ eras y de servicios de confianza\nEl instrumento entra en vigor veinte dí
+ as después de su publicación.\n\nFuentes oficiales:\n(UE) 2025/1571 · I
+ nformes anuales de los organismos de supervisión · Art. 2 · https://eur
+ -lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1571\n\nFicha: http
+ s://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1571-entry/\nInforma
+ ción orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1571
+CATEGORIES:EU,entry-into-force,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1572-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1572 · Notificación y v
+ erificación para iniciar servicios cualificados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos de supervisión y prest
+ adores que inician un servicio de confianza cualificado\nEl instrumento en
+ tra en vigor. Algunas disposiciones o el instrumento modificado tienen una
+  fecha de aplicación distinta.\n\nFuentes oficiales:\n(UE) 2025/1572 · N
+ otificación y verificación para iniciar servicios cualificados · Art. 5
+  · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1572
+ \n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1572-
+ entry/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1572
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1570-corrigendum-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY;LANGUAGE=es:Publicación de la corrección del Reglamento (UE) 2025
+ /1570
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nEl Diar
+ io Oficial corrigió la fecha de aplicación del artículo 2.\n\nFuentes o
+ ficiales:\n2025/90654 · Corrección de errores del Reglamento (UE) 2025/1
+ 570 · DO L\, 2025/90654 · https://eur-lex.europa.eu/legal-content/ES/TXT
+ /?uri=CELEX%3A32025R1570R%2801%29\n\nFicha: https://onbermejo.github.io/ei
+ das-calendar/plazos/eu-2025-1570-corrigendum-publication/\nInformación or
+ ientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1570R
+ %2801%29
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1929-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1929 · Sellos cualificados d
+ e tiempo electrónicos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores que expiden sellos cua
+ lificados de tiempo electrónicos\nSellos cualificados de tiempo electrón
+ icos. El acto definitivo se publicó en el Diario Oficial de la Unión Eur
+ opea.\n\nFuentes oficiales:\n(UE) 2025/1929 · Sellos cualificados de tiem
+ po electrónicos · Diario Oficial de la Unión Europea\, serie L · https
+ ://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1929\n\nFicha
+ : https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1929-publicati
+ on/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1929
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1942-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1942 · Servicios cualificado
+ s de validación de firmas y sellos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de validación\nServicios cualificados de validación de firmas y sell
+ os. El acto definitivo se publicó en el Diario Oficial de la Unión Europ
+ ea.\n\nFuentes oficiales:\n(UE) 2025/1942 · Servicios cualificados de val
+ idación de firmas y sellos · Diario Oficial de la Unión Europea\, serie
+  L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R19
+ 42\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-194
+ 2-publication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1942
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1943-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1943 · Certificados cualific
+ ados de firma y de sello
+DESCRIPTION;LANGUAGE=es:A quién afecta: Emisores de certificados cualifica
+ dos de firma y de sello electrónicos\nCertificados cualificados de firma 
+ y de sello. El acto definitivo se publicó en el Diario Oficial de la Uni
+ ón Europea.\n\nFuentes oficiales:\n(UE) 2025/1943 · Certificados cualifi
+ cados de firma y de sello · Diario Oficial de la Unión Europea\, serie L
+  · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1943
+ \n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1943-
+ publication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1943
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1944-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1944 · Servicios cualificado
+ s de entrega electrónica certificada
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de entrega electrónica certificada\nServicios cualificados de entrega
+  electrónica certificada. El acto definitivo se publicó en el Diario Ofi
+ cial de la Unión Europea.\n\nFuentes oficiales:\n(UE) 2025/1944 · Servic
+ ios cualificados de entrega electrónica certificada · Diario Oficial de 
+ la Unión Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/
+ TXT/?uri=CELEX%3A32025R1944\n\nFicha: https://onbermejo.github.io/eidas-ca
+ lendar/plazos/eu-2025-1944-publication/\nInformación orientativa. Prevale
+ ce el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1944
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1945-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1945 · Validación de firmas
+  y sellos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Entidades que validan firmas y sel
+ los electrónicos\nValidación de firmas y sellos. El acto definitivo se p
+ ublicó en el Diario Oficial de la Unión Europea.\n\nFuentes oficiales:\n
+ (UE) 2025/1945 · Validación de firmas y sellos · Diario Oficial de la U
+ nión Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/
+ ?uri=CELEX%3A32025R1945\n\nFicha: https://onbermejo.github.io/eidas-calend
+ ar/plazos/eu-2025-1945-publication/\nInformación orientativa. Prevalece e
+ l texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1945
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1946-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/1946 · Servicios cualificado
+ s de conservación de firmas y sellos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de conservación\nServicios cualificados de conservación de firmas y 
+ sellos. El acto definitivo se publicó en el Diario Oficial de la Unión E
+ uropea.\n\nFuentes oficiales:\n(UE) 2025/1946 · Servicios cualificados de
+  conservación de firmas y sellos · Diario Oficial de la Unión Europea\,
+  serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32
+ 025R1946\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-20
+ 25-1946-publication/\nInformación orientativa. Prevalece el texto oficial
+ .
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1946
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1929-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1929 · Sellos cualificad
+ os de tiempo electrónicos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores que expiden sellos cua
+ lificados de tiempo electrónicos\nEl instrumento entra en vigor veinte d
+ ías después de su publicación.\n\nFuentes oficiales:\n(UE) 2025/1929 ·
+  Sellos cualificados de tiempo electrónicos · Art. 2 · https://eur-lex.
+ europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1929\n\nFicha: https://o
+ nbermejo.github.io/eidas-calendar/plazos/eu-2025-1929-entry/\nInformación
+  orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1929
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1942-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1942 · Servicios cualifi
+ cados de validación de firmas y sellos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de validación\nEl instrumento entra en vigor veinte días después de
+  su publicación.\n\nFuentes oficiales:\n(UE) 2025/1942 · Servicios cuali
+ ficados de validación de firmas y sellos · Art. 2 · https://eur-lex.eur
+ opa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1942\n\nFicha: https://onbe
+ rmejo.github.io/eidas-calendar/plazos/eu-2025-1942-entry/\nInformación or
+ ientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1942
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1943-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1943 · Certificados cual
+ ificados de firma y de sello
+DESCRIPTION;LANGUAGE=es:A quién afecta: Emisores de certificados cualifica
+ dos de firma y de sello electrónicos\nEl instrumento entra en vigor veint
+ e días después de su publicación.\n\nFuentes oficiales:\n(UE) 2025/1943
+  · Certificados cualificados de firma y de sello · Art. 2 · https://eur
+ -lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1943\n\nFicha: http
+ s://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1943-entry/\nInforma
+ ción orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1943
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1944-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1944 · Servicios cualifi
+ cados de entrega electrónica certificada
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de entrega electrónica certificada\nEl instrumento entra en vigor vei
+ nte días después de su publicación.\n\nFuentes oficiales:\n(UE) 2025/19
+ 44 · Servicios cualificados de entrega electrónica certificada · Art. 3
+  · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1944
+ \n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1944-
+ entry/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1944
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1945-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1945 · Validación de fi
+ rmas y sellos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Entidades que validan firmas y sel
+ los electrónicos\nEl instrumento entra en vigor veinte días después de 
+ su publicación.\n\nFuentes oficiales:\n(UE) 2025/1945 · Validación de f
+ irmas y sellos · Art. 2 · https://eur-lex.europa.eu/legal-content/ES/TXT
+ /?uri=CELEX%3A32025R1945\n\nFicha: https://onbermejo.github.io/eidas-calen
+ dar/plazos/eu-2025-1945-entry/\nInformación orientativa. Prevalece el tex
+ to oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1945
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1946-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/1946 · Servicios cualifi
+ cados de conservación de firmas y sellos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de conservación\nEl instrumento entra en vigor veinte días después 
+ de su publicación.\n\nFuentes oficiales:\n(UE) 2025/1946 · Servicios cua
+ lificados de conservación de firmas y sellos · Art. 2 · https://eur-lex
+ .europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1946\n\nFicha: https://
+ onbermejo.github.io/eidas-calendar/plazos/eu-2025-1946-entry/\nInformació
+ n orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1946
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2160-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/2160 · Gestión de riesgos d
+ e los servicios de confianza no cualificados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores no cualificados de ser
+ vicios de confianza\nGestión de riesgos de los servicios de confianza no 
+ cualificados. El acto definitivo se publicó en el Diario Oficial de la Un
+ ión Europea.\n\nFuentes oficiales:\n(UE) 2025/2160 · Gestión de riesgos
+  de los servicios de confianza no cualificados · Diario Oficial de la Uni
+ ón Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?u
+ ri=CELEX%3A32025R2160\n\nFicha: https://onbermejo.github.io/eidas-calendar
+ /plazos/eu-2025-2160-publication/\nInformación orientativa. Prevalece el 
+ texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2160
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2162-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/2162 · Acreditación de los 
+ organismos de evaluación de la conformidad
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos de evaluación de la co
+ nformidad\, entidades nacionales de acreditación y prestadores cualificad
+ os\nAcreditación de los organismos de evaluación de la conformidad. El a
+ cto definitivo se publicó en el Diario Oficial de la Unión Europea.\n\nF
+ uentes oficiales:\n(UE) 2025/2162 · Acreditación de los organismos de ev
+ aluación de la conformidad · Diario Oficial de la Unión Europea\, serie
+  L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R21
+ 62\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-216
+ 2-publication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2162
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2164-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/2164 · Formato común de las
+  listas de confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nFormato
+  común de las listas de confianza. El acto definitivo se publicó en el D
+ iario Oficial de la Unión Europea.\n\nFuentes oficiales:\n(UE) 2025/2164 
+ · Formato común de las listas de confianza · Diario Oficial de la Unió
+ n Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri
+ =CELEX%3A32025D2164\n\nFicha: https://onbermejo.github.io/eidas-calendar/p
+ lazos/eu-2025-2164-publication/\nInformación orientativa. Prevalece el te
+ xto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025D2164
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2160-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251117
+DTEND;VALUE=DATE:20251118
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/2160 · Gestión de riesg
+ os de los servicios de confianza no cualificados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores no cualificados de ser
+ vicios de confianza\nEl instrumento entra en vigor veinte días después d
+ e su publicación.\n\nFuentes oficiales:\n(UE) 2025/2160 · Gestión de ri
+ esgos de los servicios de confianza no cualificados · Art. 5 · https://e
+ ur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2160\n\nFicha: ht
+ tps://onbermejo.github.io/eidas-calendar/plazos/eu-2025-2160-entry/\nInfor
+ mación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2160
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2162-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251117
+DTEND;VALUE=DATE:20251118
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/2162 · Acreditación de 
+ los organismos de evaluación de la conformidad
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos de evaluación de la co
+ nformidad\, entidades nacionales de acreditación y prestadores cualificad
+ os\nEl instrumento entra en vigor. Algunas disposiciones o el instrumento 
+ modificado tienen una fecha de aplicación distinta.\n\nFuentes oficiales:
+ \n(UE) 2025/2162 · Acreditación de los organismos de evaluación de la c
+ onformidad · Art. 10 · https://eur-lex.europa.eu/legal-content/ES/TXT/?u
+ ri=CELEX%3A32025R2162\n\nFicha: https://onbermejo.github.io/eidas-calendar
+ /plazos/eu-2025-2162-entry/\nInformación orientativa. Prevalece el texto 
+ oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2162
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2164-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20251117
+DTEND;VALUE=DATE:20251118
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/2164 · Formato común de
+  las listas de confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nEl inst
+ rumento entra en vigor. Algunas disposiciones o el instrumento modificado 
+ tienen una fecha de aplicación distinta.\n\nFuentes oficiales:\n(UE) 2025
+ /2164 · Formato común de las listas de confianza · Art. 2 · https://eu
+ r-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025D2164\n\nFicha: htt
+ ps://onbermejo.github.io/eidas-calendar/plazos/eu-2025-2164-entry/\nInform
+ ación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025D2164
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1570-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20251119
+DTEND;VALUE=DATE:20251120
+SUMMARY;LANGUAGE=es:Aplicar las reglas de notificación de dispositivos cer
+ tificados de firma y sello
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nNotific
+ ar a la Comisión los dispositivos certificados de creación de firma y se
+ llo cualificados mediante el canal electrónico previsto. La corrección d
+ el Diario Oficial cambió la fecha de aplicación del 19 de diciembre al 1
+ 9 de noviembre de 2025.\n\nFuentes oficiales:\n2025/90654 · Corrección d
+ e errores del Reglamento (UE) 2025/1570 · Corrección del art. 2 del Regl
+ amento (UE) 2025/1570 · https://eur-lex.europa.eu/legal-content/ES/TXT/?u
+ ri=CELEX%3A32025R1570R%2801%29\n(UE) 2025/1570 · Notificación de disposi
+ tivos certificados de creación de firma y sello · Arts. 1–2 · https:/
+ /eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1570\n\nFicha: 
+ https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1570-application
+ /\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1570R
+ %2801%29
+CATEGORIES:EU,application,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-commission-notification-system@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY;LANGUAGE=es:Abrir el sistema de notificación del ecosistema de la 
+ cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Comisión Europea\nPoner a disposi
+ ción de los Estados miembros un sistema electrónico seguro para notifica
+ r los organismos y mecanismos de sus carteras\, a más tardar doce meses d
+ espués de publicarse el Reglamento.\n\nFuentes oficiales:\n(UE) 2024/2980
+  · Notificaciones del ecosistema de la cartera · Art. 3.1 · https://eur
+ -lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980\n\nFicha: http
+ s://onbermejo.github.io/eidas-calendar/plazos/eu-commission-notification-s
+ ystem/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980
+CATEGORIES:EU,deadline,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2527-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/2527 · Certificados de auten
+ ticación de sitios web
+DESCRIPTION;LANGUAGE=es:A quién afecta: Emisores de certificados cualifica
+ dos de autenticación de sitios web\nCertificados de autenticación de sit
+ ios web. El acto definitivo se publicó en el Diario Oficial de la Unión 
+ Europea.\n\nFuentes oficiales:\n(UE) 2025/2527 · Certificados de autentic
+ ación de sitios web · Diario Oficial de la Unión Europea\, serie L · h
+ ttps://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527\n\nF
+ icha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-2527-publi
+ cation/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2530-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/2530 · Requisitos de los pre
+ stadores cualificados de servicios de confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores cualificados de servic
+ ios de confianza\nRequisitos de los prestadores cualificados de servicios 
+ de confianza. El acto definitivo se publicó en el Diario Oficial de la Un
+ ión Europea.\n\nFuentes oficiales:\n(UE) 2025/2530 · Requisitos de los p
+ restadores cualificados de servicios de confianza · Diario Oficial de la 
+ Unión Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT
+ /?uri=CELEX%3A32025R2530\n\nFicha: https://onbermejo.github.io/eidas-calen
+ dar/plazos/eu-2025-2530-publication/\nInformación orientativa. Prevalece 
+ el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2530
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2531-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/2531 · Libros mayores electr
+ ónicos cualificados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de libros mayores elec
+ trónicos cualificados\nLibros mayores electrónicos cualificados. El acto
+  definitivo se publicó en el Diario Oficial de la Unión Europea.\n\nFuen
+ tes oficiales:\n(UE) 2025/2531 · Libros mayores electrónicos cualificado
+ s · Diario Oficial de la Unión Europea\, serie L · https://eur-lex.euro
+ pa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2531\n\nFicha: https://onber
+ mejo.github.io/eidas-calendar/plazos/eu-2025-2531-publication/\nInformaci
+ ón orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2531
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2532-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2025/2532 · Servicios cualificado
+ s de archivo electrónico
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de archivo electrónico\nServicios cualificados de archivo electrónic
+ o. El acto definitivo se publicó en el Diario Oficial de la Unión Europe
+ a.\n\nFuentes oficiales:\n(UE) 2025/2532 · Servicios cualificados de arch
+ ivo electrónico · Diario Oficial de la Unión Europea\, serie L · https
+ ://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2532\n\nFicha
+ : https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-2532-publicati
+ on/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2532
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2527-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/2527 · Certificados de a
+ utenticación de sitios web
+DESCRIPTION;LANGUAGE=es:A quién afecta: Emisores de certificados cualifica
+ dos de autenticación de sitios web\nEl instrumento entra en vigor. Alguna
+ s disposiciones o el instrumento modificado tienen una fecha de aplicació
+ n distinta.\n\nFuentes oficiales:\n(UE) 2025/2527 · Certificados de auten
+ ticación de sitios web · Art. 2 · https://eur-lex.europa.eu/legal-conte
+ nt/ES/TXT/?uri=CELEX%3A32025R2527\n\nFicha: https://onbermejo.github.io/ei
+ das-calendar/plazos/eu-2025-2527-entry/\nInformación orientativa. Prevale
+ ce el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2530-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/2530 · Requisitos de los
+  prestadores cualificados de servicios de confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores cualificados de servic
+ ios de confianza\nEl instrumento entra en vigor veinte días después de s
+ u publicación.\n\nFuentes oficiales:\n(UE) 2025/2530 · Requisitos de los
+  prestadores cualificados de servicios de confianza · Art. 5 · https://e
+ ur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2530\n\nFicha: ht
+ tps://onbermejo.github.io/eidas-calendar/plazos/eu-2025-2530-entry/\nInfor
+ mación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2530
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2531-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/2531 · Libros mayores el
+ ectrónicos cualificados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de libros mayores elec
+ trónicos cualificados\nEl instrumento entra en vigor veinte días despué
+ s de su publicación.\n\nFuentes oficiales:\n(UE) 2025/2531 · Libros mayo
+ res electrónicos cualificados · Art. 2 · https://eur-lex.europa.eu/lega
+ l-content/ES/TXT/?uri=CELEX%3A32025R2531\n\nFicha: https://onbermejo.githu
+ b.io/eidas-calendar/plazos/eu-2025-2531-entry/\nInformación orientativa. 
+ Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2531
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2532-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2025/2532 · Servicios cualifi
+ cados de archivo electrónico
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de archivo electrónico\nEl instrumento entra en vigor veinte días de
+ spués de su publicación.\n\nFuentes oficiales:\n(UE) 2025/2532 · Servic
+ ios cualificados de archivo electrónico · Art. 3 · https://eur-lex.euro
+ pa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2532\n\nFicha: https://onber
+ mejo.github.io/eidas-calendar/plazos/eu-2025-2532-entry/\nInformación ori
+ entativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2532
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-2162-corrigendum-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY;LANGUAGE=es:Publicación de la corrección del Reglamento (UE) 2025
+ /2162
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos de evaluación de la co
+ nformidad y prestadores cualificados\nEl Diario Oficial corrigió varias n
+ ormas citadas en el anexo II. Las fechas del Reglamento no cambian.\n\nFue
+ ntes oficiales:\n2026/90069 · Corrección de errores del Reglamento (UE) 
+ 2025/2162 · Diario Oficial de la Unión Europea\, serie L · https://eur-
+ lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2162R%2801%29\n\nFic
+ ha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-2162-corrige
+ ndum-publication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2162R
+ %2801%29
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-248-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2026/248 · Formatos de firmas y s
+ ellos avanzados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y organismos del 
+ sector público\nFormatos de firmas y sellos avanzados. El acto definitivo
+  se publicó en el Diario Oficial de la Unión Europea.\n\nFuentes oficial
+ es:\n(UE) 2026/248 · Formatos de firmas y sellos avanzados · Diario Ofic
+ ial de la Unión Europea\, serie L · https://eur-lex.europa.eu/legal-cont
+ ent/ES/TXT/?uri=CELEX%3A32026R0248\n\nFicha: https://onbermejo.github.io/e
+ idas-calendar/plazos/eu-2026-248-publication/\nInformación orientativa. P
+ revalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248
+CATEGORIES:EU,publication,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-248-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2026/248 · Formatos de firmas
+  y sellos avanzados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y organismos del 
+ sector público\nEl instrumento entra en vigor. Algunas disposiciones o el
+  instrumento modificado tienen una fecha de aplicación distinta.\n\nFuent
+ es oficiales:\n(UE) 2026/248 · Formatos de firmas y sellos avanzados · A
+ rt. 6 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026
+ R0248\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2026-
+ 248-entry/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248
+CATEGORIES:EU,entry-into-force,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-798-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2026/798 · Incorporación remota 
+ a la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de carteras y Estados 
+ miembros\nIncorporación remota a la cartera. El acto definitivo se public
+ ó en el Diario Oficial de la Unión Europea.\n\nFuentes oficiales:\n(UE) 
+ 2026/798 · Incorporación remota a la cartera · Diario Oficial de la Uni
+ ón Europea\, serie L · https://eur-lex.europa.eu/legal-content/ES/TXT/?u
+ ri=CELEX%3A32026R0798\n\nFicha: https://onbermejo.github.io/eidas-calendar
+ /plazos/eu-2026-798-publication/\nInformación orientativa. Prevalece el t
+ exto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0798
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-798-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2026/798 · Incorporación rem
+ ota a la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de carteras y Estados 
+ miembros\nEl instrumento entra en vigor veinte días después de su public
+ ación.\n\nFuentes oficiales:\n(UE) 2026/798 · Incorporación remota a la
+  cartera · Art. 2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=
+ CELEX%3A32026R0798\n\nFicha: https://onbermejo.github.io/eidas-calendar/pl
+ azos/eu-2026-798-entry/\nInformación orientativa. Prevalece el texto ofic
+ ial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0798
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-trusted-list-format-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY;LANGUAGE=es:Aplicar el formato actualizado de listas de confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nAplicar
+  el anexo I modificado de la Decisión de Ejecución (UE) 2015/1505 para l
+ as listas nacionales de confianza\, incluida la norma de referencia actual
+ izada.\n\nFuentes oficiales:\n(UE) 2025/2164 · Formato común de las list
+ as de confianza · Arts. 1–2 y anexo · https://eur-lex.europa.eu/legal-
+ content/ES/TXT/?uri=CELEX%3A32025D2164\n\nFicha: https://onbermejo.github.
+ io/eidas-calendar/plazos/eu-trusted-list-format-application/\nInformación
+  orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025D2164
+CATEGORIES:EU,application,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-security-reporting-application@eidas-calendar.onbermejo.githu
+ b.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY;LANGUAGE=es:Aplicar el canal de notificación de incidentes de la c
+ artera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nUtiliza
+ r CIRAS o un sistema equivalente acordado para remitir la información sob
+ re incidentes indicada en el artículo 10 a la Comisión y los puntos de c
+ ontacto únicos nacionales.\n\nFuentes oficiales:\n(UE) 2025/847 · Respue
+ sta a violaciones de seguridad de las carteras · Arts. 10–11 · https:/
+ /eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847\n\nFicha: 
+ https://onbermejo.github.io/eidas-calendar/plazos/eu-wallet-security-repor
+ ting-application/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0847
+CATEGORIES:EU,application,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-commission-eidas-review-report@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY;LANGUAGE=es:Presentar el informe de la Comisión sobre la aplicaci
+ ón de eIDAS
+DESCRIPTION;LANGUAGE=es:A quién afecta: Comisión Europea\nInformar al Par
+ lamento Europeo y al Consejo sobre la aplicación del Reglamento.\n\nFuent
+ es oficiales:\n(UE) 2024/1183 · Marco europeo de identidad digital · Art
+ . 1.50 · Art. 49.1 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri
+ =CELEX%3A32024R1183\n(UE) n.º 910/2014 · eIDAS\, texto consolidado · Ar
+ t. 49.1 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A020
+ 14R0910-20241018\n\nFicha: https://onbermejo.github.io/eidas-calendar/plaz
+ os/eu-commission-eidas-review-report/\nInformación orientativa. Prevalece
+  el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,wallet,trust-services,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-legacy-signature-certificates-transition-end@eidas-calendar.onbermej
+ o.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY;LANGUAGE=es:Fin de la transición de los certificados cualificados 
+ de firma anteriores
+DESCRIPTION;LANGUAGE=es:A quién afecta: Emisores y titulares de certificad
+ os cualificados anteriores\nFinaliza el reconocimiento transitorio de los 
+ certificados cualificados de firma expedidos a personas físicas conforme 
+ a la Directiva 1999/93/CE.\n\nFuentes oficiales:\n(UE) 2024/1183 · Marco 
+ europeo de identidad digital · Art. 1.51 · Art. 51.2 · https://eur-lex.
+ europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) n.º 910/2014
+  · eIDAS\, texto consolidado · Art. 51.2 · https://eur-lex.europa.eu/le
+ gal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nFicha: https://onbe
+ rmejo.github.io/eidas-calendar/plazos/eu-legacy-signature-certificates-tra
+ nsition-end/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,transition-end,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-qualified-provider-conformity-report@eidas-calendar.onbermejo.github
+ .io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY;LANGUAGE=es:Fecha de referencia · Presentar el informe transitorio
+  de conformidad de prestadores cualificados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios de confia
+ nza cualificados antes del 20 de mayo de 2024\nPresentar cuanto antes al o
+ rganismo de supervisión el informe de evaluación de conformidad con el a
+ rtículo 24.1\, 1 bis y 1 ter. La versión española dice antes del 21 de 
+ mayo de 2026. La inglesa utiliza una fórmula equivalente a a más tardar 
+ el 21 de mayo de 2026. Se muestra la fecha de referencia citada en ambos t
+ extos.\nLas versiones inglesa y española emplean fórmulas distintas sobr
+ e la inclusión del día indicado.\n\nFuentes oficiales:\n(UE) 2024/1183 
+ · Marco europeo de identidad digital · Art. 1.51 · Art. 51.4 · https:/
+ /eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) n.º
+  910/2014 · eIDAS\, texto consolidado · Art. 51.4 · https://eur-lex.eur
+ opa.eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\nDOUE · Vers
+ ión española del Reglamento (UE) 2024/1183 · Artículo 51(4)\, p. 49 ·
+  https://www.boe.es/doue/2024/1183/L00001-00056.pdf#page=49\n\nFicha: http
+ s://onbermejo.github.io/eidas-calendar/plazos/eu-qualified-provider-confor
+ mity-report/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,trust-services
+X-EIDAS-DATE-ROLE:REFERENCE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-remote-device-management-transition-end@eidas-calendar.onbermejo.git
+ hub.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY;LANGUAGE=es:Fin de la transición de los servicios de gestión del 
+ artículo 51.3
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores cualificados de servic
+ ios de confianza\nLa versión inglesa describe la excepción transitoria e
+ n términos de gestión de dispositivos cualificados remotos de creación 
+ de firma y sello. La versión española se refiere a la gestión de certif
+ icados cualificados de firma electrónica en la cláusula que permite cont
+ inuar la actividad. Ambas indican el 21 de mayo de 2026 como fecha de tran
+ sición.\n\nFuentes oficiales:\n(UE) 2024/1183 · Marco europeo de identid
+ ad digital · Art. 1.51 · Art. 51.3 · https://eur-lex.europa.eu/legal-co
+ ntent/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) n.º 910/2014 · eIDAS\, texto 
+ consolidado · Art. 51.3 · https://eur-lex.europa.eu/legal-content/ES/TXT
+ /?uri=CELEX%3A02014R0910-20241018\nDOUE · Versión española del Reglamen
+ to (UE) 2024/1183 · Artículo 51(3)\, p. 49 · https://www.boe.es/doue/20
+ 24/1183/L00001-00056.pdf#page=49\n\nFicha: https://onbermejo.github.io/eid
+ as-calendar/plazos/eu-remote-device-management-transition-end/\nInformaci
+ ón orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,transition-end,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1730-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2026/1730 · Modificación del reg
+ istro de partes usuarias
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, responsables de
+ l registro y proveedores de certificados\nModificación del registro de pa
+ rtes usuarias. El acto definitivo se publicó en el Diario Oficial de la U
+ nión Europea.\n\nFuentes oficiales:\n(UE) 2026/1730 · Modificación del 
+ registro de partes usuarias · Diario Oficial de la Unión Europea\, serie
+  L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R17
+ 30\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2026-173
+ 0-publication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1730
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1731-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2026/1731 · Modificación de las 
+ normas técnicas de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de carteras y Estados 
+ miembros\nModificación de las normas técnicas de la cartera. El acto def
+ initivo se publicó en el Diario Oficial de la Unión Europea.\n\nFuentes 
+ oficiales:\n(UE) 2026/1731 · Modificación de las normas técnicas de la 
+ cartera · Diario Oficial de la Unión Europea\, serie L · https://eur-le
+ x.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731\n\nFicha: https:/
+ /onbermejo.github.io/eidas-calendar/plazos/eu-2026-1731-publication/\nInfo
+ rmación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1735-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY;LANGUAGE=es:Publicación · (UE) 2026/1735 · Modificación de las 
+ declaraciones de atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, fuentes autént
+ icas y proveedores de declaraciones\nModificación de las declaraciones de
+  atributos. El acto definitivo se publicó en el Diario Oficial de la Uni
+ ón Europea.\n\nFuentes oficiales:\n(UE) 2026/1735 · Modificación de las
+  declaraciones de atributos · Diario Oficial de la Unión Europea\, serie
+  L · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R17
+ 35\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-2026-173
+ 5-publication/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735
+CATEGORIES:EU,publication,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1730-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2026/1730 · Modificación del
+  registro de partes usuarias
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, responsables de
+ l registro y proveedores de certificados\nEl instrumento entra en vigor. A
+ lgunas disposiciones o el instrumento modificado tienen una fecha de aplic
+ ación distinta.\n\nFuentes oficiales:\n(UE) 2026/1730 · Modificación de
+ l registro de partes usuarias · Art. 2 · https://eur-lex.europa.eu/legal
+ -content/ES/TXT/?uri=CELEX%3A32026R1730\n\nFicha: https://onbermejo.github
+ .io/eidas-calendar/plazos/eu-2026-1730-entry/\nInformación orientativa. P
+ revalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1730
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1731-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2026/1731 · Modificación de 
+ las normas técnicas de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores de carteras y Estados 
+ miembros\nEl instrumento entra en vigor. Algunas disposiciones o el instru
+ mento modificado tienen una fecha de aplicación distinta.\n\nFuentes ofic
+ iales:\n(UE) 2026/1731 · Modificación de las normas técnicas de la cart
+ era · Art. 5 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX
+ %3A32026R1731\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/
+ eu-2026-1731-entry/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731
+CATEGORIES:EU,entry-into-force,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2026-1735-entry@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY;LANGUAGE=es:Entrada en vigor · (UE) 2026/1735 · Modificación de 
+ las declaraciones de atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, fuentes autént
+ icas y proveedores de declaraciones\nEl instrumento entra en vigor. Alguna
+ s disposiciones o el instrumento modificado tienen una fecha de aplicació
+ n distinta.\n\nFuentes oficiales:\n(UE) 2026/1735 · Modificación de las 
+ declaraciones de atributos · Art. 2 · https://eur-lex.europa.eu/legal-co
+ ntent/ES/TXT/?uri=CELEX%3A32026R1735\n\nFicha: https://onbermejo.github.io
+ /eidas-calendar/plazos/eu-2026-1735-entry/\nInformación orientativa. Prev
+ alece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735
+CATEGORIES:EU,entry-into-force,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1572-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY;LANGUAGE=es:Aplicar el nuevo procedimiento para iniciar servicios d
+ e confianza cualificados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos de supervisión y prest
+ adores que inician un servicio de confianza cualificado\nLos prestadores q
+ ue quieran iniciar un servicio cualificado incluyen en su notificación la
+  información del artículo 3. Los organismos de supervisión aplican una 
+ metodología de verificación y publican la información del artículo 2.\
+ n\nFuentes oficiales:\n(UE) 2025/1572 · Notificación y verificación par
+ a iniciar servicios cualificados · Arts. 1–5 · https://eur-lex.europa.
+ eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1572\n\nFicha: https://onbermej
+ o.github.io/eidas-calendar/plazos/eu-2025-1572-application/\nInformación 
+ orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1572
+CATEGORIES:EU,application,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-attribute-attestation-partial-application@eidas-calendar.onbermejo.g
+ ithub.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY;LANGUAGE=es:Aplicar las reglas sobre fuentes auténticas y catálog
+ os de atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, Comisión y pro
+ veedores de declaraciones\nSe aplican los artículos 6 a 9\, sobre los org
+ anismos públicos notificados\, los catálogos y la verificación de atrib
+ utos. La modificación de 2026 fija otra fecha para los requisitos nuevos 
+ del mecanismo de verificación y de la firma de resultados.\n\nFuentes ofi
+ ciales:\n(UE) 2025/1569 · Declaraciones de atributos · Arts. 6–9\, 11 
+ · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569\
+ n(UE) 2026/1735 · Modificación de las declaraciones de atributos · Arts
+ . 1.3 y 2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A3
+ 2026R1735\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-a
+ ttribute-attestation-partial-application/\nInformación orientativa. Preva
+ lece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569
+CATEGORIES:EU,application,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-wallet-hearing-close@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T215700Z
+LAST-MODIFIED:20261222T215700Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY;LANGUAGE=es:Cierre de la audiencia del proyecto español sobre la c
+ artera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Personas y entidades interesadas e
+ n presentar observaciones\nEl Ministerio admitió observaciones hasta el 1
+ 3 de octubre de 2026. Es el plazo de participación pública en la tramita
+ ción del proyecto de real decreto. El Ministerio publicó el anuncio el 1
+  de octubre de 2026 y abrió la audiencia el 2 de octubre.\n\nFuentes ofic
+ iales:\nMinisterio para la Transformación Digital · Audiencia sobre el e
+ cosistema español de la cartera · Apartado «Plazo»\; Ley 50/1997\, art
+ s. 26.6 y 27.2.b · https://digital.gob.es/ministerio/participacion-proyec
+ tos-normativos/informacion-publica/2026-09-30.html\n\nFicha: https://onber
+ mejo.github.io/eidas-calendar/plazos/es-wallet-hearing-close/\nInformació
+ n orientativa. Prevalece el texto oficial.
+URL:https://digital.gob.es/ministerio/participacion-proyectos-normativos/in
+ formacion-publica/2026-09-30.html
+CATEGORIES:ES,consultation,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-lists-notice-publication@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY;LANGUAGE=es:Publicación de la ubicación oficial de las listas de 
+ la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Partes usuarias\, proveedores de c
+ arteras y proveedores de declaraciones\nLa Comisión indica la dirección 
+ de la lista que da acceso a las listas del ecosistema de la cartera (AWL) 
+ y de la lista de catálogos de atributos (LoC)\, y los certificados que ac
+ reditan su origen. Las partes usuarias deben comprobar la autenticidad de 
+ estas listas antes de usarlas.\n\nFuentes oficiales:\nC/2026/6667 · Ubica
+ ción de las listas de la cartera · Puntos 1–3 y anexo · https://eur-l
+ ex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52026XC06667\n(UE) 2024/298
+ 0 · Notificaciones del ecosistema de la cartera · Art. 5 · https://eur-
+ lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2980\n(UE) 2025/1569
+  · Declaraciones de atributos · Arts. 6–8 · https://eur-lex.europa.eu
+ /legal-content/ES/TXT/?uri=CELEX%3A32025R1569\n(UE) n.º 910/2014 · eIDAS
+ \, texto consolidado · Art. 5 quinquies.3 · https://eur-lex.europa.eu/le
+ gal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nFicha: https://onbe
+ rmejo.github.io/eidas-calendar/plazos/eu-wallet-lists-notice-publication/\
+ nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52026XC0666
+ 7
+CATEGORIES:EU,publication,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-authentic-source-verification@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=es:Fecha de referencia · Habilitar la verificación en fu
+ entes auténticas públicas
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nPermiti
+ r que los prestadores cualificados de declaraciones verifiquen electrónic
+ amente\, a petición del usuario\, al menos los atributos del anexo VI que
+  dependan de fuentes auténticas del sector público. Los 24 meses se cuen
+ tan desde la misma entrada en vigor que para la provisión de carteras.\nE
+ s el aniversario civil. Las reglas aplicables sobre días inhábiles puede
+ n afectar al vencimiento de una actuación concreta.\n\nFuentes oficiales:
+ \n(UE) 2024/1183 · Marco europeo de identidad digital · Art. 1.46 · Art
+ . 45 sexies.1 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX
+ %3A32024R1183\n(UE) n.º 910/2014 · eIDAS\, texto consolidado · Art. 45 
+ sexies.1 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02
+ 014R0910-20241018\n(UE) 2025/1569 · Declaraciones de atributos · Art. 9 
+ · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569\
+ n(UE) 2024/2977 · Datos de identificación y declaraciones de atributos 
+ · Entrada en vigor · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri
+ =CELEX%3A32024R2977\n(UE) 2024/2979 · Integridad y funciones esenciales d
+ e la cartera · Entrada en vigor · https://eur-lex.europa.eu/legal-conten
+ t/ES/TXT/?uri=CELEX%3A32024R2979\n(UE) 2024/2980 · Notificaciones del eco
+ sistema de la cartera · Entrada en vigor · https://eur-lex.europa.eu/leg
+ al-content/ES/TXT/?uri=CELEX%3A32024R2980\n(UE) 2024/2981 · Certificació
+ n de carteras · Entrada en vigor · https://eur-lex.europa.eu/legal-conte
+ nt/ES/TXT/?uri=CELEX%3A32024R2981\n(UE) 2024/2982 · Protocolos e interfac
+ es de la cartera · Entrada en vigor · https://eur-lex.europa.eu/legal-co
+ ntent/ES/TXT/?uri=CELEX%3A32024R2982\n1182/71 · Cómputo de plazos\, fech
+ as y términos · Arts. 2–3 · https://eur-lex.europa.eu/legal-content/E
+ S/TXT/?uri=CELEX%3A31971R1182\nComisión Europea · Reglamento europeo de 
+ identidad digital · Resumen de finales de 2026 · https://digital-strateg
+ y.ec.europa.eu/es/policies/eudi-regulation\n\nFicha: https://onbermejo.git
+ hub.io/eidas-calendar/plazos/eu-authentic-source-verification/\nInformaci
+ ón orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,wallet,trust-services
+X-EIDAS-DATE-ROLE:REFERENCE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-cross-border-matching-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=es:Aplicar las reglas de correspondencia transfronteriza d
+ e identidad
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y partes usuarias
+ \nAplicar las reglas de correspondencia de identidad de personas físicas 
+ en el acceso transfronterizo a servicios en línea\, incluidos los procedi
+ mientos de correspondencia inequívoca y la gestión de intentos sin resol
+ ver.\n\nFuentes oficiales:\n(UE) 2025/846 · Correspondencia transfronteri
+ za de identidad · Arts. 1\, 3–6 · https://eur-lex.europa.eu/legal-cont
+ ent/ES/TXT/?uri=CELEX%3A32025R0846\n\nFicha: https://onbermejo.github.io/e
+ idas-calendar/plazos/eu-cross-border-matching-application/\nInformación o
+ rientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0846
+CATEGORIES:EU,application,wallet,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-relying-party-registration-application@eidas-calendar.onbermejo.gith
+ ub.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=es:Aplicar las reglas de registro de partes usuarias de la
+  cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, responsables de
+ l registro y partes usuarias de la cartera\nAplicar los requisitos de regi
+ stro de las partes usuarias de la cartera y de emisión de certificados de
+  acceso y\, cuando proceda\, de registro. El artículo 11 conserva la fech
+ a de aplicación tras la modificación técnica.\n\nFuentes oficiales:\n(U
+ E) 2025/848 · Registro de partes usuarias de la cartera · Arts. 1\, 3–
+ 8\, 11 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A3202
+ 5R0848\n(UE) 2026/1730 · Modificación del registro de partes usuarias ·
+  Arts. 1–2 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%
+ 3A32026R1730\n(UE) 2025/848 · Texto consolidado · Art. 11 · https://eur
+ -lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02025R0848-20260811\n\nFi
+ cha: https://onbermejo.github.io/eidas-calendar/plazos/eu-relying-party-re
+ gistration-application/\nInformación orientativa. Prevalece el texto ofic
+ ial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0848
+CATEGORIES:EU,application,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-provision@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=es:Fecha de referencia · Ofrecer al menos una cartera eur
+ opea de identidad digital
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nCada Es
+ tado miembro debe proporcionar al menos una cartera en los 24 meses siguie
+ ntes a la entrada en vigor de los actos iniciales de los artículos 5 bis.
+ 23 y 5 quater.6. Se muestra el aniversario en el calendario.\nEs el aniver
+ sario civil. Las reglas aplicables sobre días inhábiles pueden afectar a
+ l vencimiento de una actuación concreta.\n\nFuentes oficiales:\n(UE) 2024
+ /1183 · Marco europeo de identidad digital · Art. 1.5 · Art. 5 bis.1 ·
+  https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(
+ UE) n.º 910/2014 · eIDAS\, texto consolidado · Art. 5 bis.1 · https://
+ eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n(
+ UE) 2024/2977 · Datos de identificación y declaraciones de atributos · 
+ Entrada en vigor · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CE
+ LEX%3A32024R2977\n(UE) 2024/2979 · Integridad y funciones esenciales de l
+ a cartera · Entrada en vigor · https://eur-lex.europa.eu/legal-content/E
+ S/TXT/?uri=CELEX%3A32024R2979\n(UE) 2024/2980 · Notificaciones del ecosis
+ tema de la cartera · Entrada en vigor · https://eur-lex.europa.eu/legal-
+ content/ES/TXT/?uri=CELEX%3A32024R2980\n(UE) 2024/2981 · Certificación d
+ e carteras · Entrada en vigor · https://eur-lex.europa.eu/legal-content/
+ ES/TXT/?uri=CELEX%3A32024R2981\n(UE) 2024/2982 · Protocolos e interfaces 
+ de la cartera · Entrada en vigor · https://eur-lex.europa.eu/legal-conte
+ nt/ES/TXT/?uri=CELEX%3A32024R2982\n1182/71 · Cómputo de plazos\, fechas 
+ y términos · Arts. 2–3 · https://eur-lex.europa.eu/legal-content/ES/T
+ XT/?uri=CELEX%3A31971R1182\nComisión Europea · Reglamento europeo de ide
+ ntidad digital · Resumen de finales de 2026 · https://digital-strategy.e
+ c.europa.eu/es/policies/eudi-regulation\nComisión Europea · Estado de la
+  Década Digital 2026 · SWD(2026) 156\, apartado 16\, p. 58 (en inglés) 
+ · https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC
+ 0156#page=58\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/e
+ u-wallet-provision/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,wallet
+X-EIDAS-DATE-ROLE:REFERENCE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-attribute-verification-amendment-application@eidas-calendar.onbermej
+ o.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY;LANGUAGE=es:Aplicar las nuevas reglas de verificación de atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos públicos responsables 
+ de fuentes auténticas e intermediarios designados\nAplicar las especifica
+ ciones modificadas de los mecanismos de verificación y de firma o sellado
+  de resultados del artículo 9 del Reglamento de Ejecución (UE) 2025/1569
+ .\n\nFuentes oficiales:\n(UE) 2026/1735 · Modificación de las declaracio
+ nes de atributos · Arts. 1.3 y 2 y anexo III · https://eur-lex.europa.eu
+ /legal-content/ES/TXT/?uri=CELEX%3A32026R1735\n(UE) 2025/1569 · Declaraci
+ ones de atributos · Art. 9 · https://eur-lex.europa.eu/legal-content/ES/
+ TXT/?uri=CELEX%3A32025R1569\n\nFicha: https://onbermejo.github.io/eidas-ca
+ lendar/plazos/eu-attribute-verification-amendment-application/\nInformaci
+ ón orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735
+CATEGORIES:EU,application,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-qwac-standards-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=es:Aplicar las normas de referencia para certificados cual
+ ificados de sitios web
+DESCRIPTION;LANGUAGE=es:A quién afecta: Emisores de certificados cualifica
+ dos de autenticación de sitios web\nAplicar las normas de referencia y ad
+ aptaciones para certificados cualificados de autenticación de sitios web 
+ del artículo 45.1 de eIDAS.\n\nFuentes oficiales:\n(UE) 2025/2527 · Cert
+ ificados de autenticación de sitios web · Arts. 1–2 y anexo · https:/
+ /eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527\n(UE) 2024
+ /1183 · Marco europeo de identidad digital · Art. 1.44 · https://eur-le
+ x.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) n.º 910/20
+ 14 · eIDAS\, texto consolidado · Art. 45.1 · https://eur-lex.europa.eu/
+ legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nFicha: https://on
+ bermejo.github.io/eidas-calendar/plazos/eu-qwac-standards-application/\nIn
+ formación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2527
+CATEGORIES:EU,application,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:es-trust-provider-activity-report-2027@eidas-calendar.onbermejo.github.
+ io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY;LANGUAGE=es:Fecha de referencia · Fecha anual del informe de activ
+ idad de prestadores cualificados en España
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores cualificados de servic
+ ios de confianza supervisados en España\nEl artículo 17.3 fija el 1 de f
+ ebrero como fecha anual de remisión de la actividad del año civil anteri
+ or. Esta ficha corresponde a la actividad de 2026. El artículo 18.4.d) de
+ scribe la infracción asociada en términos de remisión antes del 1 de fe
+ brero. Se muestra la referencia del artículo 17.3.\nEs la fecha indicada 
+ en el artículo 17.3. El artículo 18.4.d) habla de presentar el informe a
+ ntes de esa fecha. La inclusión del propio día en el plazo a efectos de 
+ la infracción queda abierta.\n\nFuentes oficiales:\nBOE · Ley 6/2020 de 
+ servicios electrónicos de confianza · Arts. 17.3 y 18.4.d) · https://ww
+ w.boe.es/buscar/act.php?id=BOE-A-2020-14046\nMinisterio para la Transforma
+ ción Digital · Prestadores de servicios electrónicos de confianza · Ó
+ rgano de supervisión · https://digital.gob.es/digitalizacion/servicios/s
+ ervicios-electronicos-confianza/prestadores-servicios-electronicos-confian
+ za\n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/es-trust-pr
+ ovider-activity-report-2027/\nInformación orientativa. Prevalece el texto
+  oficial.
+URL:https://www.boe.es/buscar/act.php?id=BOE-A-2020-14046
+CATEGORIES:ES,deadline,trust-services
+X-EIDAS-DATE-ROLE:REFERENCE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-public-signature-format-application@eidas-calendar.onbermejo.github.
+ io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY;LANGUAGE=es:Aplicar las reglas de reconocimiento de formatos de fir
+ ma y sello avanzados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y organismos del 
+ sector público\nLos Estados miembros que exigen una firma o un sello avan
+ zado deben reconocer los formatos del anexo I. Los formatos anteriores\, l
+ os del anexo II\, se siguen reconociendo en firmas y sellos creados antes 
+ del 23 de febrero de 2028.\n\nFuentes oficiales:\n(UE) 2026/248 · Formato
+ s de firmas y sellos avanzados · Arts. 1.1\, 3.1 y 6 · https://eur-lex.e
+ uropa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248\n\nFicha: https://on
+ bermejo.github.io/eidas-calendar/plazos/eu-public-signature-format-applica
+ tion/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248
+CATEGORIES:EU,application,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-eidas-statistics-report-2027@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY;LANGUAGE=es:Presentar las estadísticas anuales de carteras y servi
+ cios de confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros de la UE\nRemitir
+  a la Comisión a más tardar el 31 de marzo de cada año un informe sobre
+  las estadísticas de carteras y servicios de confianza cualificados recog
+ idas conforme al artículo 48 bis.2. Esta ficha corresponde al envío de 2
+ 027.\n\nFuentes oficiales:\n(UE) 2024/1183 · Marco europeo de identidad d
+ igital · Art. 1.49 · Art. 48 bis.4 · https://eur-lex.europa.eu/legal-co
+ ntent/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) n.º 910/2014 · eIDAS\, texto 
+ consolidado · Art. 48 bis.4 · https://eur-lex.europa.eu/legal-content/ES
+ /TXT/?uri=CELEX%3A02014R0910-20241018\n\nFicha: https://onbermejo.github.i
+ o/eidas-calendar/plazos/eu-eidas-statistics-report-2027/\nInformación ori
+ entativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-trust-supervision-report-2027@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY;LANGUAGE=es:Presentar los informes anuales de supervisión de servi
+ cios de confianza
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos designados para supervi
+ sar los servicios de confianza\nInformar a la Comisión antes de que termi
+ ne el 31 de marzo de cada año sobre las principales actividades de superv
+ isión del año natural anterior. Esta ficha corresponde a la actividad de
+  2026.\n\nFuentes oficiales:\n(UE) 2024/1183 · Marco europeo de identidad
+  digital · Art. 1.47 · Art. 46 ter.6 · https://eur-lex.europa.eu/legal-
+ content/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) n.º 910/2014 · eIDAS\, text
+ o consolidado · Art. 46 ter.6 · https://eur-lex.europa.eu/legal-content/
+ ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nFicha: https://onbermejo.github
+ .io/eidas-calendar/plazos/eu-trust-supervision-report-2027/\nInformación 
+ orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-supervision-report-2027@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY;LANGUAGE=es:Presentar los informes anuales de supervisión de carte
+ ras
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos designados para supervi
+ sar la cartera europea de identidad digital\nInformar a la Comisión antes
+  de que termine el 31 de marzo de cada año sobre las principales activida
+ des de supervisión del año natural anterior. Esta ficha corresponde a la
+  actividad de 2026.\n\nFuentes oficiales:\n(UE) 2024/1183 · Marco europeo
+  de identidad digital · Art. 1.47 · Art. 46 bis.6 · https://eur-lex.eur
+ opa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) n.º 910/2014 ·
+  eIDAS\, texto consolidado · Art. 46 bis.6 · https://eur-lex.europa.eu/l
+ egal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n\nFicha: https://onb
+ ermejo.github.io/eidas-calendar/plazos/eu-wallet-supervision-report-2027/\
+ nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-conformity-body-accreditation-transition-end@eidas-calendar.onbermej
+ o.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY;LANGUAGE=es:Fin de la transición de las acreditaciones anteriores 
+ de los organismos de evaluación
+DESCRIPTION;LANGUAGE=es:A quién afecta: Organismos de evaluación acredita
+ dos antes del 17 de noviembre de 2025 y prestadores cualificados a los que
+  evalúan\nLas acreditaciones concedidas antes del 17 de noviembre de 2025
+  con la norma ETSI EN 319 403\, versión 2.2.2 o anterior\, valen hasta es
+ ta fecha. Después\, el organismo necesita una acreditación conforme a EN
+  ISO/IEC 17065 y ETSI EN 319 403-1\, como exige el artículo 2.1.\n\nFuent
+ es oficiales:\n(UE) 2025/2162 · Acreditación de los organismos de evalua
+ ción de la conformidad · Arts. 9 y 2.1 · https://eur-lex.europa.eu/lega
+ l-content/ES/TXT/?uri=CELEX%3A32025R2162\n\nFicha: https://onbermejo.githu
+ b.io/eidas-calendar/plazos/eu-conformity-body-accreditation-transition-end
+ /\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R2162
+CATEGORIES:EU,transition-end,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-legacy-signature-devices-transition-end@eidas-calendar.onbermejo.git
+ hub.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY;LANGUAGE=es:Fin de la transición de los dispositivos seguros de cr
+ eación de firma anteriores
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores y usuarios de disposit
+ ivos seguros de creación de firma anteriores\nFinaliza el reconocimiento 
+ transitorio como cualificados de los dispositivos seguros de creación de 
+ firma evaluados conforme al artículo 3.4 de la Directiva 1999/93/CE.\n\nF
+ uentes oficiales:\n(UE) 2024/1183 · Marco europeo de identidad digital ·
+  Art. 1.51 · Art. 51.1 · https://eur-lex.europa.eu/legal-content/ES/TXT/
+ ?uri=CELEX%3A32024R1183\n(UE) n.º 910/2014 · eIDAS\, texto consolidado 
+ · Art. 51.1 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%
+ 3A02014R0910-20241018\n\nFicha: https://onbermejo.github.io/eidas-calendar
+ /plazos/eu-legacy-signature-devices-transition-end/\nInformación orientat
+ iva. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,transition-end,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-mutual-assistance-guidance-2027@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY;LANGUAGE=es:Emitir orientaciones sobre la asistencia mutua entre or
+ ganismos de supervisión
+DESCRIPTION;LANGUAGE=es:A quién afecta: Grupo de Cooperación sobre la Ide
+ ntidad Digital Europea\nEl artículo 46 quinquies.4 fija el 21 de mayo de 
+ 2025 como primera fecha y la repite cada dos años. Esta ficha corresponde
+  a las orientaciones de 2027.\n\nFuentes oficiales:\n(UE) 2024/1183 · Mar
+ co europeo de identidad digital · Art. 1.47 · Art. 46 quinquies.4 · htt
+ ps://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) 
+ n.º 910/2014 · eIDAS\, texto consolidado · Art. 46 quinquies.4 · https
+ ://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018
+ \n\nFicha: https://onbermejo.github.io/eidas-calendar/plazos/eu-mutual-ass
+ istance-guidance-2027/\nInformación orientativa. Prevalece el texto ofici
+ al.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1566-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY;LANGUAGE=es:Aplicar las normas de verificación de identidad y atri
+ butos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores que expiden certificad
+ os cualificados o declaraciones electrónicas cualificadas de atributos\nA
+ plicar las normas de referencia y especificaciones para verificar la ident
+ idad y los atributos en la expedición\, conforme al artículo 24.1 quater
+  de eIDAS.\n\nFuentes oficiales:\n(UE) 2025/1566 · Verificación de ident
+ idad y atributos · Arts. 1–2 y anexo · https://eur-lex.europa.eu/legal
+ -content/ES/TXT/?uri=CELEX%3A32025R1566\n\nFicha: https://onbermejo.github
+ .io/eidas-calendar/plazos/eu-2025-1566-application/\nInformación orientat
+ iva. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1566
+CATEGORIES:EU,application,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-2025-1567-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY;LANGUAGE=es:Aplicar las normas de gestión cualificada de dispositi
+ vos remotos de firma y sello
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de servicios cualifica
+ dos de gestión de dispositivos remotos de creación de firma o sello\nApl
+ icar las normas de referencia y especificaciones para los servicios cualif
+ icados de gestión de dispositivos cualificados remotos de creación de fi
+ rma y sello.\n\nFuentes oficiales:\n(UE) 2025/1567 · Gestión de disposit
+ ivos cualificados remotos de firma y sello · Arts. 1–2 y anexo · https
+ ://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1567\n\nFicha
+ : https://onbermejo.github.io/eidas-calendar/plazos/eu-2025-1567-applicati
+ on/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1567
+CATEGORIES:EU,application,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-attestation-legacy-crypto-certification-end@eidas-calendar.onbermejo
+ .github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY;LANGUAGE=es:Fin de los dispositivos FIPS 140-2 y Common Criteria 3.
+ 1 en las declaraciones de atributos
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de declaraciones cuali
+ ficadas de atributos y organismos públicos que las expiden desde fuentes 
+ auténticas\nHasta esta fecha\, la norma de referencia admite dispositivos
+  criptográficos seguros certificados con Common Criteria 3.1 y\, en siste
+ mas ya certificados\, con FIPS 140-2 de nivel 3. Después quedan CC:2022 o
+  ISO/IEC 15408\, EUCC y\, hasta el 31 de diciembre de 2030\, FIPS 140-3 de
+  nivel 3.\n\nFuentes oficiales:\n(UE) 2026/1735 · Modificación de las de
+ claraciones de atributos · Anexo I\, REQ-EAASP-7.5.3-02 · https://eur-le
+ x.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735\n(UE) 2025/1569 
+ · Declaraciones de atributos · Art. 3 y anexo I · https://eur-lex.europ
+ a.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1569\n\nFicha: https://onberm
+ ejo.github.io/eidas-calendar/plazos/eu-attestation-legacy-crypto-certifica
+ tion-end/\nInformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1735
+CATEGORIES:EU,transition-end,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-private-wallet-acceptance@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY;LANGUAGE=es:Fecha de referencia · Aceptar la cartera en los servic
+ ios privados sujetos a la obligación
+DESCRIPTION;LANGUAGE=es:A quién afecta: Partes usuarias privadas sujetas a
+  autenticación reforzada de usuarios\nSi la ley o un contrato exige auten
+ ticación reforzada para la identificación en línea\, las partes usuaria
+ s privadas incluidas deben aceptar también la cartera a petición volunta
+ ria del usuario. Se exceptúan las microempresas y pequeñas empresas. Se 
+ muestra el aniversario de 36 meses.\nEs el aniversario civil. Las reglas a
+ plicables sobre días inhábiles pueden afectar al vencimiento de una actu
+ ación concreta.\n\nFuentes oficiales:\n(UE) 2024/1183 · Marco europeo de
+  identidad digital · Art. 1.5 · Art. 5 septies.2 · https://eur-lex.euro
+ pa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183\n(UE) n.º 910/2014 · 
+ eIDAS\, texto consolidado · Art. 5 septies.2 · https://eur-lex.europa.eu
+ /legal-content/ES/TXT/?uri=CELEX%3A02014R0910-20241018\n(UE) 2024/2977 · 
+ Datos de identificación y declaraciones de atributos · Entrada en vigor 
+ · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2977\
+ n(UE) 2024/2979 · Integridad y funciones esenciales de la cartera · Entr
+ ada en vigor · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%
+ 3A32024R2979\n(UE) 2024/2980 · Notificaciones del ecosistema de la carter
+ a · Entrada en vigor · https://eur-lex.europa.eu/legal-content/ES/TXT/?u
+ ri=CELEX%3A32024R2980\n(UE) 2024/2981 · Certificación de carteras · Ent
+ rada en vigor · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX
+ %3A32024R2981\n(UE) 2024/2982 · Protocolos e interfaces de la cartera · 
+ Entrada en vigor · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CE
+ LEX%3A32024R2982\n1182/71 · Cómputo de plazos\, fechas y términos · Ar
+ ts. 2–3 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A3
+ 1971R1182\nComisión Europea · Reglamento europeo de identidad digital ·
+  Resumen de finales de 2026 · https://digital-strategy.ec.europa.eu/es/po
+ licies/eudi-regulation\n\nFicha: https://onbermejo.github.io/eidas-calenda
+ r/plazos/eu-private-wallet-acceptance/\nInformación orientativa. Prevalec
+ e el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,wallet
+X-EIDAS-DATE-ROLE:REFERENCE
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-legacy-signature-format-recognition-end@eidas-calendar.onbermejo.git
+ hub.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY;LANGUAGE=es:Las firmas nuevas en los formatos anteriores pierden el
+  reconocimiento garantizado
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros\, organismos del 
+ sector público y quienes firman documentos dirigidos a ellos\nLos Estados
+  miembros deben reconocer las firmas y los sellos avanzados en los formato
+ s del anexo II solo si se crearon antes del 23 de febrero de 2028. Desde e
+ se día\, los nuevos necesitan un formato del anexo I o un método de vali
+ dación de los artículos 2 y 4.\n\nFuentes oficiales:\n(UE) 2026/248 · F
+ ormatos de firmas y sellos avanzados · Arts. 1.2 y 3.2 y anexo II · http
+ s://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248\n\nFich
+ a: https://onbermejo.github.io/eidas-calendar/plazos/eu-legacy-signature-f
+ ormat-recognition-end/\nInformación orientativa. Prevalece el texto ofici
+ al.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R0248
+CATEGORIES:EU,transition-end,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-portrait-application@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280811
+DTEND;VALUE=DATE:20280812
+SUMMARY;LANGUAGE=es:Aplicar los requisitos sobre el retrato en los datos de
+  identificación de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Estados miembros y proveedores de 
+ datos de identificación\nSe aplica la nueva entrada del anexo I relativa 
+ al retrato del usuario. Los Estados miembros pueden permitir al usuario re
+ chazar su inclusión.\n\nFuentes oficiales:\n(UE) 2026/1731 · Modificaci
+ ón de las normas técnicas de la cartera · Anexo I\, sustitución del an
+ exo I del Reglamento (UE) 2024/2977 · https://eur-lex.europa.eu/legal-con
+ tent/ES/TXT/?uri=CELEX%3A32026R1731\n(UE) 2024/2977 · Datos de identifica
+ ción y declaraciones de atributos · Anexo I · https://eur-lex.europa.eu
+ /legal-content/ES/TXT/?uri=CELEX%3A32024R2977\n\nFicha: https://onbermejo.
+ github.io/eidas-calendar/plazos/eu-wallet-portrait-application/\nInformaci
+ ón orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731
+CATEGORIES:EU,application,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-wallet-registration-cert-validation-application@eidas-calendar.onber
+ mejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280811
+DTEND;VALUE=DATE:20280812
+SUMMARY;LANGUAGE=es:Validar los certificados de registro de partes usuarias
+  de la cartera
+DESCRIPTION;LANGUAGE=es:A quién afecta: Proveedores y unidades de cartera\
+ nComienza a aplicarse el requisito de autenticar y validar en las unidades
+  de cartera los certificados de registro de partes usuarias conforme al ar
+ tículo 3.4 del Reglamento de Ejecución (UE) 2024/2982 modificado.\n\nFue
+ ntes oficiales:\n(UE) 2026/1731 · Modificación de las normas técnicas d
+ e la cartera · Art. 4.2.d) y 4.5 · https://eur-lex.europa.eu/legal-conte
+ nt/ES/TXT/?uri=CELEX%3A32026R1731\n(UE) 2024/2982 · Protocolos e interfac
+ es de la cartera · Arts. 3.4 y 8 · https://eur-lex.europa.eu/legal-conte
+ nt/ES/TXT/?uri=CELEX%3A32024R2982\n\nFicha: https://onbermejo.github.io/ei
+ das-calendar/plazos/eu-wallet-registration-cert-validation-application/\nI
+ nformación orientativa. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32026R1731
+CATEGORIES:EU,application,wallet
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-commission-progress-report-2030@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20300521
+DTEND;VALUE=DATE:20300522
+SUMMARY;LANGUAGE=es:Presentar el informe de la Comisión sobre los avances 
+ en los objetivos de eIDAS
+DESCRIPTION;LANGUAGE=es:A quién afecta: Comisión Europea\nInformar al Par
+ lamento Europeo y al Consejo sobre los avances en los objetivos del Reglam
+ ento a más tardar el 21 de mayo de 2030. El texto inglés añade una peri
+ odicidad posterior de cuatro años. Esta ficha corresponde a 2030.\n\nFuen
+ tes oficiales:\n(UE) 2024/1183 · Marco europeo de identidad digital · Ar
+ t. 1.50 · Art. 49.3 · https://eur-lex.europa.eu/legal-content/ES/TXT/?ur
+ i=CELEX%3A32024R1183\n(UE) n.º 910/2014 · eIDAS\, texto consolidado · A
+ rt. 49.3 · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02
+ 014R0910-20241018\nDOUE · Versión española del Reglamento (UE) 2024/118
+ 3 · Artículo 49(3)\, p. 49 · https://www.boe.es/doue/2024/1183/L00001-0
+ 0056.pdf#page=49\n\nFicha: https://onbermejo.github.io/eidas-calendar/plaz
+ os/eu-commission-progress-report-2030/\nInformación orientativa. Prevalec
+ e el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1183
+CATEGORIES:EU,deadline,wallet,trust-services,eid
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-fips-140-3-acceptance-end@eidas-calendar.onbermejo.github.io
+DTSTAMP:20261222T103216Z
+LAST-MODIFIED:20261222T103216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20301231
+DTEND;VALUE=DATE:20310101
+SUMMARY;LANGUAGE=es:Fin de los dispositivos FIPS 140-3 en las normas de los
+  servicios cualificados
+DESCRIPTION;LANGUAGE=es:A quién afecta: Prestadores de certificados\, sell
+ os de tiempo\, validación\, entrega\, conservación\, archivo\, libros ma
+ yores y declaraciones de atributos cualificados\nLas normas de referencia 
+ admiten hasta esta fecha dispositivos criptográficos seguros certificados
+  con FIPS 140-3 de nivel 3. Después mantienen la certificación Common Cr
+ iteria y EUCC con nivel EAL 4 o superior.\n\nFuentes oficiales:\n(UE) 2025
+ /1929 · Sellos cualificados de tiempo electrónicos · Anexo · https://e
+ ur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1929\n(UE) 2025/1
+ 942 · Servicios cualificados de validación de firmas y sellos · Anexo 
+ · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1942\
+ n(UE) 2025/1943 · Certificados cualificados de firma y de sello · Anexos
+  I y II · https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A320
+ 25R1943\n(UE) 2025/1944 · Servicios cualificados de entrega electrónica 
+ certificada · Anexo I · https://eur-lex.europa.eu/legal-content/ES/TXT/?
+ uri=CELEX%3A32025R1944\n(UE) 2025/1946 · Servicios cualificados de conser
+ vación de firmas y sellos · Anexo · https://eur-lex.europa.eu/legal-con
+ tent/ES/TXT/?uri=CELEX%3A32025R1946\n(UE) 2025/2531 · Libros mayores elec
+ trónicos cualificados · Anexo · https://eur-lex.europa.eu/legal-content
+ /ES/TXT/?uri=CELEX%3A32025R2531\n(UE) 2025/2532 · Servicios cualificados 
+ de archivo electrónico · Anexo · https://eur-lex.europa.eu/legal-conten
+ t/ES/TXT/?uri=CELEX%3A32025R2532\n(UE) 2026/1735 · Modificación de las d
+ eclaraciones de atributos · Anexo I · https://eur-lex.europa.eu/legal-co
+ ntent/ES/TXT/?uri=CELEX%3A32026R1735\n\nFicha: https://onbermejo.github.io
+ /eidas-calendar/plazos/eu-fips-140-3-acceptance-end/\nInformación orienta
+ tiva. Prevalece el texto oficial.
+URL:https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1929
+CATEGORIES:EU,transition-end,wallet,trust-services
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
