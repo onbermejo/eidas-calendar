@@ -54,7 +54,25 @@ document.addEventListener('visibilitychange', () => {
 refresh();
 form.hidden = false;
 const redrawExplorer = startExplorer(rows, localToday);
-if (location.hash === '#calendar') document.querySelector('#calendar').scrollIntoView();
+
+// Two views of the same dates. The address keeps the chosen one.
+const views = document.querySelectorAll('[data-view]');
+const buttons = document.querySelectorAll('[data-show]');
+function showView(name) {
+  for (const view of views) view.hidden = view.dataset.view !== name;
+  for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.show === name));
+}
+const followAddress = () => showView(location.hash === '#milestones' ? 'list' : 'calendar');
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    history.replaceState(history.state, '', button.dataset.show === 'list' ? '#milestones' : '#calendar');
+    followAddress();
+  });
+}
+window.addEventListener('hashchange', followAddress);
+followAddress();
+document.querySelector('.view-switch').hidden = false;
+if (['#calendar', '#milestones'].includes(location.hash)) document.querySelector('#calendar').scrollIntoView();
 setInterval(followDay, 60_000);
 
 const choice = document.querySelector('[data-feed]');

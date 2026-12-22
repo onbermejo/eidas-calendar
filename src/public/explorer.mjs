@@ -1,7 +1,7 @@
-// The month grid, the agenda beside it, the table of years and the next date. Everything is read from the rows of
-// the list, so the page works without this script and holds each text only once.
+// The calendar view: one month, its days, the agenda beside it and the table of years. Everything is read from the
+// rows of the list, so the page works without this script and holds each text only once.
 import { distance } from './filters.mjs';
-import { countByMonth, monthWeeks, nearestMonth, nextDate, shiftMonth } from './month.mjs';
+import { clamp, countByMonth, monthWeeks, moveDate, nearestMonth, nextDate, shiftMonth } from './month.mjs';
 
 const lang = document.documentElement.lang;
 const locale = lang === 'es' ? 'es-ES' : 'en-GB';
@@ -25,18 +25,29 @@ export function startExplorer(rows, today) {
     const anchor = row.querySelector('h3 a');
     return { ...row.dataset, highlight: 'highlight' in row.dataset, name: anchor.textContent, href: anchor.href,
       what: row.querySelector('.plain').textContent, label: row.querySelector('.tag').textContent };
-  });
+  }).filter((event) => !acts.includes(event.kind));
   const root = document.querySelector('[data-explorer]');
   const find = (selector) => root.querySelector(selector);
-  const showActs = find('[data-acts]');
+  const words = root.dataset;
   const now = () => today().EU;
-  const asked = new URLSearchParams(location.search).get('month');
-  let month = /^\d{4}-(?:0[1-9]|1[0-2])$/.test(asked) ? asked : now().slice(0, 7);
+
+  // The calendar runs from the wallet deadline to the last date.
+  const first = words.from;
+  const dates = events.filter((event) => event.date >= first);
+  const last = dates.map((event) => event.date).sort().at(-1);
+  const months = { first: first.slice(0, 7), last: last.slice(0, 7) };
+  const inRange = (date) => date >= first && date <= last;
+
+  const monthField = find('[data-month-field]');
+  const yearField = find('[data-year-field]');
+  const asked = new URLSearchParams(location.search).get('date') ?? '';
+  let month;
   let day;
+  let focused;
 
   const visible = () => {
     const topic = find('[name="explorer-topic"]:checked').value;
-    return events.filter((event) => (showActs.checked || !acts.includes(event.kind)) && (!topic || event.topics.split(' ').includes(topic)));
+    return dates.filter((event) => !topic || event.topics.split(' ').includes(topic));
   };
 
   function dayCell(date, list) {
@@ -44,20 +55,21 @@ export function startExplorer(rows, today) {
     const number = node('span', { className: 'day-number', textContent: Number(date.slice(-2)) });
     const cell = node('td');
     if (date === now()) cell.classList.add('today');
-    if (!list.length) {
+    if (!inRange(date)) {
+      cell.classList.add('closed');
       cell.append(number);
       return cell;
     }
-    const button = node('button', { type: 'button', className: 'day' }, number);
+    const button = node('button', { type: 'button', className: list.length ? 'day busy' : 'day', tabIndex: date === focused ? 0 : -1 }, number);
     button.dataset.date = date;
     button.setAttribute('aria-pressed', String(date === day));
-    button.setAttribute('aria-label', say(date, { dateStyle: 'full' }) + ': ' + list.map((event) => event.name).join('; '));
+    button.setAttribute('aria-label', say(date, { dateStyle: 'full' }) + ': ' + (list.map((event) => event.name).join('; ') || words.free));
     for (const event of list.slice(0, maxChips)) {
       const chip = node('span', { className: 'chip', textContent: event.name });
       chip.dataset.kind = event.kind;
       button.append(chip);
     }
-    if (list.length > maxChips) button.append(node('span', { className: 'chip-more', textContent: '+' + (list.length - maxChips) + ' ' + root.dataset.more }));
+    if (list.length > maxChips) button.append(node('span', { className: 'chip-more', textContent: '+' + (list.length - maxChips) + ' ' + words.more }));
     const dots = node('span', { className: 'dots' });
     for (const event of list.slice(0, 4)) {
       const dot = node('i');
@@ -69,91 +81,124 @@ export function startExplorer(rows, today) {
     return cell;
   }
 
+  function agendaItem(event) {
+    const tag = node('span', { className: 'tag', textContent: event.label });
+    tag.dataset.kind = event.kind;
+    const when = node('p', { className: 'agenda-when' }, node('strong', { textContent: say(event.date, { day: 'numeric', month: 'short' }) }), ' ', tag);
+    const current = today()[event.jurisdiction];
+    if (event.status !== 'cancelled' && event.date >= current) when.append(' ', node('span', { className: 'agenda-distance', textContent: distance(event.date, current, lang) }));
+    return node('li', {}, when, node('h4', {}, node('a', { href: event.href, textContent: event.name })), node('p', { textContent: event.what }));
+  }
+
   function drawAgenda(list) {
-    find('[data-agenda-title]').textContent = day ? say(day, { weekday: 'long', day: 'numeric', month: 'long' }) : monthName(month);
+    find('[data-agenda-title]').textContent = day ? say(day, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) : monthName(month);
     find('[data-whole-month]').hidden = !day;
     const shown = list.filter((event) => (day ? event.date === day : event.date.startsWith(month)));
-    find('[data-agenda]').replaceChildren(...shown.map((event) => {
-      const tag = node('span', { className: 'tag', textContent: event.label });
-      tag.dataset.kind = event.kind;
-      const when = node('p', { className: 'agenda-when' }, node('strong', { textContent: say(event.date, { day: 'numeric', month: 'short' }) }), ' ', tag);
-      const current = today()[event.jurisdiction];
-      if (event.status !== 'cancelled' && event.date >= current) when.append(' ', node('span', { className: 'agenda-distance', textContent: distance(event.date, current, lang) }));
-      return node('li', {}, when, node('h4', {}, node('a', { href: event.href, textContent: event.name })), node('p', { textContent: event.what }));
-    }));
-    if (!shown.length) find('[data-agenda]').append(node('li', { className: 'agenda-empty', textContent: root.dataset.empty }));
+    find('[data-agenda]').replaceChildren(...shown.map(agendaItem));
+    if (shown.length) return;
+    const from = day ?? month;
+    const near = list.find((event) => event.date > from) ?? list.findLast((event) => event.date < from);
+    const empty = node('li', { className: 'agenda-empty' }, node('p', { textContent: day ? words.free : words.empty }));
+    if (near) {
+      const button = node('button', { type: 'button', className: 'button secondary', textContent: (near.date > from ? words.next : words.last) + ': ' + say(near.date, { dateStyle: 'long' }) });
+      button.dataset.go = near.date;
+      empty.append(button);
+    }
+    find('[data-agenda]').append(empty);
   }
 
   function drawYears(counts) {
-    const known = [...counts.keys(), month].map((key) => Number(key.slice(0, 4)));
-    const first = Math.min(...known);
-    find('[data-years]').replaceChildren(...Array.from({ length: Math.max(...known) - first + 1 }, (_, index) => {
-      const year = first + index;
+    const start = Number(first.slice(0, 4));
+    find('[data-years]').replaceChildren(...Array.from({ length: Number(last.slice(0, 4)) - start + 1 }, (_, offset) => {
       const cells = Array.from({ length: 12 }, (_, index) => {
-        const key = year + '-' + String(index + 1).padStart(2, '0');
+        const key = start + offset + '-' + String(index + 1).padStart(2, '0');
         const count = counts.get(key) ?? 0;
         const cell = node('td');
+        if (key < months.first || key > months.last) cell.classList.add('closed');
         if (key === now().slice(0, 7)) cell.classList.add('today');
         if (count || key === month) {
           const button = node('button', { type: 'button', textContent: count || '·' });
           button.dataset.month = key;
           button.dataset.level = Math.min(count, 4);
-          button.setAttribute('aria-label', monthName(key) + ': ' + count + ' ' + (count === 1 ? root.dataset.one : root.dataset.many));
+          button.setAttribute('aria-label', monthName(key) + ': ' + count + ' ' + (count === 1 ? words.one : words.many));
           if (key === month) button.setAttribute('aria-current', 'true');
           cell.append(button);
         }
         return cell;
       });
-      return node('tr', {}, node('th', { scope: 'row', textContent: year }), ...cells);
+      return node('tr', {}, node('th', { scope: 'row', textContent: start + offset }), ...cells);
     }));
   }
 
   function draw() {
     const list = visible();
     const counts = countByMonth(list);
-    find('[data-month-title]').textContent = monthName(month);
+    const [year, number] = month.split('-');
+    yearField.value = year;
+    for (const option of monthField.options) option.disabled = year + '-' + option.value < months.first || year + '-' + option.value > months.last;
+    monthField.value = number;
+    find('[data-today]').hidden = !inRange(now());
+    find('[data-previous]').disabled = month <= months.first;
+    find('[data-following]').disabled = month >= months.last;
+    for (const button of root.querySelectorAll('[data-jump]')) button.disabled = !nearestMonth(counts, month, Number(button.dataset.jump));
+    if (!focused?.startsWith(month)) focused = day ?? clamp(list.find((event) => event.date.startsWith(month))?.date ?? month + '-01', first, last);
     find('[data-month-body]').replaceChildren(...monthWeeks(month).map((week) =>
       node('tr', {}, ...week.map((date) => dayCell(date, list.filter((event) => event.date === date))))));
-    for (const button of root.querySelectorAll('[data-jump]')) button.disabled = !nearestMonth(counts, month, Number(button.dataset.jump));
-    for (const item of root.querySelectorAll('.legend li')) item.hidden = !showActs.checked && acts.includes(item.dataset.kind);
     drawAgenda(list);
     drawYears(counts);
   }
 
-  function go(target, { selected, focus } = {}) {
-    month = target;
+  function show(target, { selected, focus } = {}) {
+    month = clamp(target, months.first, months.last);
     day = selected;
+    if (selected) focused = selected;
     draw();
     const url = new URL(location.href);
-    url.searchParams.set('month', month);
+    url.searchParams.set('date', day ?? month);
     history.replaceState(history.state, '', url);
     if (focus) root.querySelector(focus)?.focus();
   }
+  const showDay = (date) => show(date.slice(0, 7), { selected: date, focus: `[data-date="${date}"]` });
 
   root.addEventListener('click', (event) => {
     const button = event.target.closest('button');
     if (!button) return;
-    const { date, jump, month: target } = button.dataset;
+    const { date, go, jump, month: target } = button.dataset;
     if (date) {
-      go(month, { selected: date === day ? undefined : date, focus: `[data-date="${date}"]` });
+      showDay(date);
       // On a phone the agenda is below the grid: bring its heading into view.
       const heading = find('[data-agenda-title]');
       if (heading.getBoundingClientRect().bottom > innerHeight - 120) heading.scrollIntoView({ block: 'center' });
-    } else if (target) go(target, { focus: `[data-month="${target}"]` });
-    else if (jump) go(nearestMonth(countByMonth(visible()), month, Number(jump)));
-    else if ('previous' in button.dataset) go(shiftMonth(month, -1));
-    else if ('following' in button.dataset) go(shiftMonth(month, 1));
-    else if ('today' in button.dataset) go(now().slice(0, 7));
-    else if ('wholeMonth' in button.dataset) go(month, { focus: '[data-agenda] a' });
+    } else if (go) showDay(go);
+    else if (target) show(target, { focus: `[data-month="${target}"]` });
+    else if (jump) show(nearestMonth(countByMonth(visible()), month, Number(jump)));
+    else if ('previous' in button.dataset) show(shiftMonth(month, -1));
+    else if ('following' in button.dataset) show(shiftMonth(month, 1));
+    else if ('today' in button.dataset) showDay(now());
+    else if ('wholeMonth' in button.dataset) show(month, { focus: '[data-agenda] a' });
   });
-  root.addEventListener('change', () => {
-    day = undefined;
-    draw();
+  root.addEventListener('change', (event) => {
+    if (event.target === monthField || event.target === yearField) show(yearField.value + '-' + monthField.value);
+    else draw();
+  });
+  find('[data-month-body]').addEventListener('keydown', (event) => {
+    const { date } = event.target.dataset;
+    const moved = date && !event.altKey && !event.ctrlKey && !event.metaKey && moveDate(date, event.key);
+    if (!moved) return;
+    event.preventDefault();
+    focused = clamp(moved, first, last);
+    if (!focused.startsWith(month)) show(focused.slice(0, 7), { focus: `[data-date="${focused}"]` });
+    else {
+      event.target.tabIndex = -1;
+      const button = find(`[data-date="${focused}"]`);
+      button.tabIndex = 0;
+      button.focus();
+    }
   });
 
   function drawNext() {
     const card = document.querySelector('[data-next]');
-    const next = nextDate(events.filter((event) => !acts.includes(event.kind)), today());
+    const next = nextDate(events, today());
     card.hidden = !next;
     if (!next) return;
     const { event, others } = next;
@@ -169,7 +214,14 @@ export function startExplorer(rows, today) {
     Object.assign(card.querySelector('[data-next-link]'), { textContent: event.name, href: event.href });
   }
 
-  root.hidden = false;
+  // Open the day or the month in the address, or else the day of the next date.
+  if (/^\d{4}-(?:0[1-9]|1[0-2])(?:-\d\d)?$/.test(asked)) {
+    month = clamp(asked.slice(0, 7), months.first, months.last);
+    if (inRange(asked) && monthWeeks(month).flat().includes(asked)) day = asked;
+  } else {
+    day = nextDate(dates, today())?.event.date ?? last;
+    month = day.slice(0, 7);
+  }
   draw();
   drawNext();
   return () => {

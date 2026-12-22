@@ -5,8 +5,10 @@ Each milestone links to its official text and identifies the provision, affected
 Every date also has a short explanation for readers who are not lawyers: what it is, where it stands, whether it affects
 them, where it applies and what happens if it is not met.
 
-The home page has a month calendar, a table of all the years and the next date. The same dates are below as a list, which
-also works without JavaScript.
+The home page has two views of the same dates. The calendar runs from 24 December 2026 to the last date, with a month
+grid, the text of the chosen day and a table of all the years; `?date=2027-05` or `?date=2027-05-21` opens a month or a
+day. The list also has the past dates, the publications and the entries into force, with filters, and works without
+JavaScript.
 
 It is an independent project, not linked to the European Commission or any public administration. The official texts
 prevail over anything shown here, and nothing here is legal advice.

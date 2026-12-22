@@ -8,6 +8,16 @@ import { detail, home } from './paths.mjs';
 
 const escape = (value) => String(value).replace(/[&<>"']/g, (char) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
+// The calendar view starts on the day every country must offer its wallet. Earlier dates stay in the list.
+const calendarStart = '2026-12-24';
+const inCalendar = (event) => Boolean(event.date) && !isAct(event) && event.date >= calendarStart;
+const icons = {
+  what: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/>',
+  now: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  you: '<circle cx="12" cy="8" r="4"/><path d="M5 20c.6-3.6 3.4-5.5 7-5.5s6.4 1.9 7 5.5"/>',
+  where: '<path d="M12 21c4.5-4.7 6.8-8.3 6.8-11a6.8 6.8 0 0 0-13.6 0c0 2.7 2.3 6.3 6.8 11z"/><circle cx="12" cy="10" r="2.4"/>',
+  otherwise: '<path d="M12 4 2.8 19.5h18.4zM12 10v4.5M12 17v.01"/>',
+};
 const statusClass = (status) => status === 'confirmed' ? '' : ' neutral';
 
 function link(from, to) {
@@ -27,7 +37,7 @@ function dateHtml(value, lang) {
   return `<time datetime="${value}">${escape(formatDate(value, lang))}</time>`;
 }
 
-function layout({ lang, path, otherPath, title, description, body, data }) {
+function layout({ lang, path, otherPath, title, description, body, data, assets }) {
   const t = labels[lang];
   const other = lang === 'es' ? 'en' : 'es';
   const languageLink = escape(link(path, otherPath));
@@ -58,7 +68,7 @@ function layout({ lang, path, otherPath, title, description, body, data }) {
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="${link(path, 'styles.css')}">
+  <link rel="stylesheet" href="${link(path, 'styles.css')}${assets}">
 </head>
 <body>
   <a class="skip" href="#content">${t.skip}</a>
@@ -113,7 +123,7 @@ function timelineRow(event, data, guide, lang, path) {
       </li>`;
 }
 
-function homePage(data, guide, lang) {
+function homePage(data, guide, lang, assets) {
   const t = labels[lang];
   const path = home(lang);
   const other = lang === 'es' ? 'en' : 'es';
@@ -121,6 +131,9 @@ function homePage(data, guide, lang) {
   // On a day with several dates, the one most people look for goes first.
   const rank = (event) => (guide.records[event.id]?.highlight ? 0 : 1);
   const dated = sortedEvents(data.events).sort((a, b) => a.date.localeCompare(b.date) || rank(a) - rank(b));
+  const open = dated.filter(inCalendar);
+  const firstYear = Number(calendarStart.slice(0, 4));
+  const years = Array.from({ length: Math.max(firstYear, ...open.map((event) => Number(event.date.slice(0, 4)))) - firstYear + 1 }, (_, index) => firstYear + index);
   const body = `
   <section class="intro">
     <div class="shell intro-inner">
@@ -140,61 +153,65 @@ function homePage(data, guide, lang) {
       </section>
     </div>
   </section>
-  <section class="shell explorer" id="calendar" aria-labelledby="calendar-title" hidden data-explorer data-more="${t.more}" data-empty="${t.emptyMonth}" data-read="${t.readMore}" data-one="${t.count[0]}" data-many="${t.count[1]}">
-    <div class="section-heading"><h2 id="calendar-title">${t.calendarTitle}</h2></div>
-    <p class="section-intro">${t.calendarText}</p>
-    <div class="explorer-controls">
+  <section class="shell dates" id="calendar" aria-labelledby="dates-title">
+    <div class="section-heading">
+      <h2 id="dates-title">${t.milestones}</h2>
+      <div class="view-switch" role="group" aria-label="${t.viewChoice}" hidden>
+        ${Object.entries(t.views).map(([view, name]) => `<button type="button" data-show="${view}" aria-pressed="false">${name}</button>`).join('')}
+      </div>
+    </div>
+    <div class="explorer" data-view="calendar" hidden data-explorer data-from="${calendarStart}" data-more="${t.more}" data-empty="${t.emptyMonth}" data-free="${t.freeDay}" data-next="${t.nextDay}" data-last="${t.lastDay}" data-one="${t.count[0]}" data-many="${t.count[1]}">
+      <p class="section-intro">${t.calendarText}</p>
       <fieldset class="topic-choice"><legend>${t.topicChoice}</legend>
         ${['', ...topics].map((topic) => `<label><input type="radio" name="explorer-topic" value="${topic}"${topic ? '' : ' checked'}><span>${escape(topic ? t.topic[topic] : t.all)}</span></label>`).join('')}
       </fieldset>
-      <label class="acts-choice"><input type="checkbox" data-acts> ${t.includeActs}</label>
-    </div>
-    <div class="explorer-grid">
-      <div class="month">
-        <div class="month-bar">
-          <h3 data-month-title aria-live="polite"></h3>
-          <div class="month-buttons">
-            <button type="button" class="button secondary" data-today>${t.today}</button>
-            <button type="button" class="button secondary icon" data-previous aria-label="${t.previousMonth}"><span aria-hidden="true">‹</span></button>
-            <button type="button" class="button secondary icon" data-following aria-label="${t.nextMonth}"><span aria-hidden="true">›</span></button>
+      <div class="explorer-grid">
+        <div class="month">
+          <div class="month-bar">
+            <div class="month-fields">
+              <select data-month-field aria-label="${t.monthField}" autocomplete="off">${months(lang).map(({ long }, index) => option(String(index + 1).padStart(2, '0'), long[0].toUpperCase() + long.slice(1))).join('')}</select>
+              <select data-year-field aria-label="${t.yearField}" autocomplete="off">${years.map((year) => option(String(year), String(year))).join('')}</select>
+            </div>
+            <div class="month-buttons">
+              <button type="button" class="button secondary" data-today>${t.today}</button>
+              <button type="button" class="button secondary icon" data-previous aria-label="${t.previousMonth}"><span aria-hidden="true">‹</span></button>
+              <button type="button" class="button secondary icon" data-following aria-label="${t.nextMonth}"><span aria-hidden="true">›</span></button>
+            </div>
           </div>
+          <table class="month-table" aria-label="${t.calendarTitle}">
+            <thead><tr>${weekdays(lang).map(({ long, short }) => `<th scope="col"><abbr title="${long}">${short}</abbr></th>`).join('')}</tr></thead>
+            <tbody data-month-body></tbody>
+          </table>
+          <div class="month-jump">
+            <button type="button" class="text-button" data-jump="-1"><span aria-hidden="true">←</span> ${t.previousDates}</button>
+            <button type="button" class="text-button" data-jump="1">${t.nextDates} <span aria-hidden="true">→</span></button>
+          </div>
+          <ul class="legend">${kinds.filter((kind) => open.some((event) => event.kind === kind)).map((kind) => `<li data-kind="${kind}">${t.kind[kind]}</li>`).join('')}</ul>
         </div>
-        <table class="month-table" aria-labelledby="calendar-title">
-          <thead><tr>${weekdays(lang).map(({ long, short }) => `<th scope="col"><abbr title="${long}">${short}</abbr></th>`).join('')}</tr></thead>
-          <tbody data-month-body></tbody>
-        </table>
-        <div class="month-jump">
-          <button type="button" class="text-button" data-jump="-1"><span aria-hidden="true">←</span> ${t.previousDates}</button>
-          <button type="button" class="text-button" data-jump="1">${t.nextDates} <span aria-hidden="true">→</span></button>
+        <div class="agenda" aria-live="polite">
+          <div class="agenda-heading"><h3 data-agenda-title></h3><button type="button" class="text-button" data-whole-month hidden>${t.wholeMonth}</button></div>
+          <ol data-agenda></ol>
         </div>
-        <ul class="legend">${kinds.map((kind) => `<li data-kind="${kind}">${t.kind[kind]}</li>`).join('')}</ul>
       </div>
-      <div class="agenda" aria-live="polite">
-        <div class="agenda-heading"><h3 data-agenda-title></h3><button type="button" class="text-button" data-whole-month hidden>${t.wholeMonth}</button></div>
-        <ol data-agenda></ol>
+      <div class="years">
+        <h3>${t.yearsTitle}</h3>
+        <table class="years-table"><thead><tr><td></td>${months(lang).map(({ long, short }) => `<th scope="col"><abbr title="${long}">${short}</abbr></th>`).join('')}</tr></thead><tbody data-years></tbody></table>
       </div>
     </div>
-    <div class="years">
-      <h3>${t.yearsTitle}</h3>
-      <div class="years-scroll"><table class="years-table"><thead><tr><td></td>${months(lang).map(({ long, short }) => `<th scope="col"><abbr title="${long}">${short}</abbr></th>`).join('')}</tr></thead><tbody data-years></tbody></table></div>
-    </div>
-  </section>
-  <section class="shell milestones" id="milestones" aria-labelledby="milestones-title">
-    <div class="section-heading">
-      <h2 id="milestones-title">${t.milestones}</h2>
+    <div class="milestones" id="milestones" data-view="list">
       <p class="result-count" role="status" data-one="${t.count[0]}" data-many="${t.count[1]}">${dated.length} ${t.count[1]}</p>
+      <form class="filters" hidden aria-label="${t.milestones}">
+        <label>${t.period}<select name="period">${option('upcoming', t.upcoming)}${option('past', t.past)}${option('all', t.all)}</select></label>
+        <label>${t.topicFilter}<select name="topic">${option('', t.anyTopic)}${topics.map((topic) => option(topic, t.topic[topic])).join('')}</select></label>
+        <label>${t.geographyFilter}<select name="jurisdiction">${option('', t.anyGeography)}${option('EU', t.jurisdiction.EU)}${option('ES', t.nationalOnly)}</select></label>
+        <label>${t.kindFilter}<select name="kind">${option('', t.anyKind)}${kinds.map((kind) => option(kind, t.kind[kind])).join('')}</select></label>
+        <label class="wide">${t.search}<input name="search" type="search" placeholder="${t.searchHint}"></label>
+        <button class="button secondary" type="reset">${t.reset}</button>
+      </form>
+      <ul class="timeline" data-timeline>${dated.map((event) => timelineRow(event, data, guide, lang, path)).join('')}
+      </ul>
+      <p class="empty" hidden>${t.noResults}</p>
     </div>
-    <form class="filters" hidden aria-label="${t.milestones}">
-      <label>${t.period}<select name="period">${option('upcoming', t.upcoming)}${option('past', t.past)}${option('all', t.all)}</select></label>
-      <label>${t.topicFilter}<select name="topic">${option('', t.anyTopic)}${topics.map((topic) => option(topic, t.topic[topic])).join('')}</select></label>
-      <label>${t.geographyFilter}<select name="jurisdiction">${option('', t.anyGeography)}${option('EU', t.jurisdiction.EU)}${option('ES', t.nationalOnly)}</select></label>
-      <label>${t.kindFilter}<select name="kind">${option('', t.anyKind)}${kinds.map((kind) => option(kind, t.kind[kind])).join('')}</select></label>
-      <label class="wide">${t.search}<input name="search" type="search" placeholder="${t.searchHint}"></label>
-      <button class="button secondary" type="reset">${t.reset}</button>
-    </form>
-    <ul class="timeline" data-timeline>${dated.map((event) => timelineRow(event, data, guide, lang, path)).join('')}
-    </ul>
-    <p class="empty" hidden>${t.noResults}</p>
   </section>
   <section class="exports-section" id="subscribe" aria-labelledby="exports">
     <div class="shell exports-inner">
@@ -239,8 +256,8 @@ function homePage(data, guide, lang) {
       </details>
     </div>
   </section>
-  <script type="module" src="${link(path, 'client.mjs')}"></script>`;
-  return layout({ lang, path, otherPath: home(other), title: t.name, description: t.introduction, body, data });
+  <script type="module" src="${link(path, 'client.mjs')}${assets}"></script>`;
+  return layout({ lang, path, otherPath: home(other), title: t.name, description: t.introduction, body, data, assets });
 }
 
 function countriesHtml(wallets, lang) {
@@ -261,14 +278,16 @@ function countriesHtml(wallets, lang) {
     </section>`;
 }
 
-function detailPage(event, data, guide, wallets, lang) {
+function detailPage(event, data, guide, wallets, lang, assets) {
   const t = labels[lang];
   const path = detail(lang, event.id);
   const other = lang === 'es' ? 'en' : 'es';
   const plain = explain(event, data, guide, lang);
   const heading = plain.name;
   const target = event.date ? '#calendar' : '#under-review';
-  const back = escape(link(path, home(lang) + target));
+  const back = event.date
+    ? link(path, home(lang)) + (inCalendar(event) ? '?date=' + event.date : '') + '#calendar'
+    : link(path, home(lang) + '#under-review');
   const basis = event.basis;
   const dateLabel = event.status === 'cancelled' ? t.formerDate
     : event.dateRole === 'reference' ? t.referenceDate : basis ? t.calculated : t.official;
@@ -299,7 +318,7 @@ function detailPage(event, data, guide, wallets, lang) {
     <section class="plain-block" aria-labelledby="plain-title">
       <h2 id="plain-title">${t.plain}</h2>
       <dl>${Object.keys(t.question).filter((field) => plain[field]).map((field) => `
-        <div data-question="${field}"><dt>${t.question[field]}</dt><dd>${escape(plain[field])}${field === 'where' && showCountries ? ` <a href="#countries">${t.countriesLink}</a>` : ''}</dd></div>`).join('')}
+        <div data-question="${field}"><dt><svg viewBox="0 0 24 24" aria-hidden="true">${icons[field]}</svg>${t.question[field]}</dt><dd>${escape(plain[field])}${field === 'where' && showCountries ? ` <a href="#countries">${t.countriesLink}</a>` : ''}</dd></div>`).join('')}
       </dl>
       <p class="plain-checked">${t.checked} ${dateHtml(event.reviewedOn, lang)}. ${t.shortNotice}</p>
     </section>${showCountries ? countriesHtml(wallets, lang) : ''}
@@ -324,15 +343,16 @@ function detailPage(event, data, guide, wallets, lang) {
       </div>
     </section>
   </article>`;
-  return layout({ lang, path, otherPath: detail(other, event.id), title: heading + ' | ' + t.name, description: plain.what, body, data });
+  return layout({ lang, path, otherPath: detail(other, event.id), title: heading + ' | ' + t.name, description: plain.what, body, data, assets });
 }
 
-export function renderPages(data, guide, wallets) {
+// `assets` goes after the address of the styles and the script, so a new version never meets a cached old one.
+export function renderPages(data, guide, wallets, assets = '') {
   const pages = new Map();
   for (const lang of ['es', 'en']) {
-    pages.set(home(lang) + 'index.html', homePage(data, guide, lang));
+    pages.set(home(lang) + 'index.html', homePage(data, guide, lang, assets));
     for (const event of [...data.events, ...data.uncertainties]) {
-      pages.set(detail(lang, event.id) + 'index.html', detailPage(event, data, guide, wallets, lang));
+      pages.set(detail(lang, event.id) + 'index.html', detailPage(event, data, guide, wallets, lang, assets));
     }
   }
   return pages;

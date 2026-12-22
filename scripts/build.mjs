@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { copyFile, mkdir, mkdtemp, readFile, realpath, rename, rm, rmdir, writeFile } from 'node:fs/promises';
 import { dirname, join, relative } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
@@ -14,12 +15,20 @@ const read = async (file) => JSON.parse(await readFile(join(root, 'data', file),
 const data = validateCalendar(await read('calendar.v1.json'));
 const guide = validateExplanations(data, await read('explanations.json'));
 const wallets = validateCountries(await read('countries.json'));
-const artifacts = renderPages(data, guide, wallets);
+
+// The styles and scripts carry a version in their address, also when one script imports another.
+const files = { 'dates.mjs': 'src/dates.mjs' };
+for (const file of ['client.mjs', 'explorer.mjs', 'filters.mjs', 'month.mjs', 'styles.css']) files[file] = 'src/public/' + file;
+const assets = await Promise.all(Object.entries(files).map(async ([file, source]) => [file, await readFile(join(root, source), 'utf8')]));
+const version = '?v=' + createHash('sha256').update(JSON.stringify(assets)).digest('hex').slice(0, 10);
+
+const artifacts = renderPages(data, guide, wallets, version);
 const pages = artifacts.size;
 artifacts.set('sitemap.xml', renderSitemap(data, artifacts));
 artifacts.set('calendar.json', JSON.stringify({ ...data, events: sortedEvents(data.events) }, null, 2) + '\n');
 const calendars = Object.entries(feeds).flatMap(([lang, list]) => list.map((feed) => ({ lang, ...feed })));
 for (const feed of calendars) artifacts.set(feed.path, makeCalendar(data, feed));
+for (const [file, contents] of assets) artifacts.set(file, contents.replace(/(from '\.\/[\w-]+\.mjs)'/g, `$1${version}'`));
 
 async function move(from, to) {
   for (let attempt = 0; ; attempt += 1) {
@@ -52,10 +61,9 @@ try {
     await mkdir(dirname(destination), { recursive: true });
     await writeFile(destination, contents);
   }
-  for (const asset of ['client.mjs', 'explorer.mjs', 'filters.mjs', 'month.mjs', 'styles.css', 'og-es.png', 'og-en.png']) {
+  for (const asset of ['og-es.png', 'og-en.png']) {
     await copyFile(join(root, 'src', 'public', asset), join(next, asset));
   }
-  await copyFile(join(root, 'src', 'dates.mjs'), join(next, 'dates.mjs'));
 
   if (existing) await move(output, previous);
   try {

@@ -14,7 +14,7 @@ import { feeds } from '../src/feeds.mjs';
 import { escapeText, foldLine, makeCalendar } from '../src/ics.mjs';
 import { renderPages, renderSitemap } from '../src/pages.mjs';
 import { distance, selectDates } from '../src/public/filters.mjs';
-import { countByMonth, monthWeeks, nearestMonth, nextDate, shiftMonth } from '../src/public/month.mjs';
+import { clamp, countByMonth, monthWeeks, moveDate, nearestMonth, nextDate, shiftMonth } from '../src/public/month.mjs';
 
 const load = async (file) => JSON.parse(await readFile(new URL('../data/' + file, import.meta.url), 'utf8'));
 const release = await load('calendar.v1.json');
@@ -276,6 +276,10 @@ test('both site languages have stable detail pages and working relative internal
   assert.match(wallet, /eu-2024-2981-entry/);
   assert.match(wallet, /hreflang="en".*en\/deadlines\/eu-wallet-provision\//);
   assert.match(pages.get('en/deadlines/es-wallet-decree/index.html'), /No confirmed date/);
+  const back = (path) => pages.get(path + '/index.html').match(/class="back" href="([^"]+)"/)[1];
+  assert.equal(back('plazos/eu-wallet-provision'), '../../?date=2026-12-24#calendar');
+  assert.equal(back('plazos/eu-2024-1183-entry'), '../../#calendar');
+  assert.equal(back('en/deadlines/es-wallet-decree'), '../../#under-review');
 });
 
 test('a frozen release detects incompatible changes from the encoder itself', async () => {
@@ -355,6 +359,12 @@ test('a failed asset copy preserves the complete previous build', async (context
   await build();
   const css = join(fixture, 'dist', 'styles.css');
   const feed = join(fixture, 'dist', 'calendar.ics');
+  const page = await readFile(join(fixture, 'dist', 'index.html'), 'utf8');
+  const [version] = page.match(/\?v=[0-9a-f]{10}/);
+  assert.ok(page.includes(`styles.css${version}"`) && page.includes(`client.mjs${version}"`));
+  for (const file of ['client.mjs', 'explorer.mjs', 'filters.mjs', 'month.mjs']) {
+    for (const [line] of (await readFile(join(fixture, 'dist', file), 'utf8')).matchAll(/^import .*$/gm)) assert.ok(line.endsWith(version + "';"), line);
+  }
   const old = await readFile(feed, 'utf8');
   await rm(join(fixture, 'src', 'public', 'styles.css'));
   sample.events[0] = { ...sample.events[0], title: { en: 'Changed date', es: 'Fecha corregida' } };
@@ -515,6 +525,28 @@ test('month grid starts on Monday and keeps leap days', () => {
   assert.equal(nearestMonth(new Map([['2026-05', 1], ['2027-01', 2]]), '2026-08', 1), '2027-01');
   assert.equal(nearestMonth(new Map([['2026-05', 1], ['2027-01', 2]]), '2026-08', -1), '2026-05');
   assert.equal(nearestMonth(new Map([['2026-05', 1]]), '2026-08', 1), undefined);
+});
+
+test('the keyboard moves by day, week and month inside the range of the calendar', () => {
+  const moves = [['ArrowRight', '2027-01-01'], ['ArrowLeft', '2026-12-30'], ['ArrowUp', '2026-12-24'], ['ArrowDown', '2027-01-07'],
+    ['Home', '2026-12-28'], ['End', '2027-01-03'], ['PageUp', '2026-11-30'], ['PageDown', '2027-01-31']];
+  for (const [key, date] of moves) assert.equal(moveDate('2026-12-31', key), date, key);
+  assert.equal(moveDate('2028-01-31', 'PageDown'), '2028-02-29');
+  assert.equal(moveDate('2026-12-31', 'Enter'), undefined);
+  assert.deepEqual(['2026-12-23', '2027-05-01', '2031-01-01'].map((date) => clamp(date, '2026-12-24', '2030-12-31')), ['2026-12-24', '2027-05-01', '2030-12-31']);
+});
+
+test('the calendar view offers every year from the wallet deadline to the last date', () => {
+  const dates = release.events.filter((item) => !['publication', 'entry-into-force'].includes(item.kind)).map((item) => item.date).sort();
+  const pages = renderPages(release, guide, wallets, '?v=1');
+  for (const path of ['index.html', 'en/index.html']) {
+    const html = pages.get(path);
+    assert.match(html, /data-explorer data-from="2026-12-24"/);
+    const years = html.match(/<select data-year-field.*?<\/select>/s)[0].match(/value="\d{4}"/g).map((value) => value.slice(7, 11));
+    assert.deepEqual([years[0], years.at(-1), years.length], ['2026', dates.at(-1).slice(0, 4), Number(dates.at(-1).slice(0, 4)) - 2025]);
+    assert.equal(html.match(/<select data-month-field.*?<\/select>/s)[0].match(/<option/g).length, 12);
+  }
+  for (const html of pages.values()) assert.doesNotMatch(html, /(?:styles\.css|client\.mjs)"/);
 });
 
 test('the next date is the nearest one, with the highlighted record first', () => {

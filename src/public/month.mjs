@@ -17,6 +17,25 @@ export function monthWeeks(month) {
   return Array.from({ length: cells.length / 7 }, (_, index) => cells.slice(index * 7, index * 7 + 7));
 }
 
+export const clamp = (value, first, last) => (value < first ? first : value > last ? last : value);
+
+function addDays(date, amount) {
+  const moved = new Date(date + 'T00:00:00Z');
+  moved.setUTCDate(moved.getUTCDate() + amount);
+  return moved.toISOString().slice(0, 10);
+}
+
+// The day a key leads to in the grid, or undefined for any other key.
+export function moveDate(date, key) {
+  const weekday = (new Date(date + 'T00:00:00Z').getUTCDay() + 6) % 7;
+  const steps = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7, Home: -weekday, End: 6 - weekday };
+  if (key in steps) return addDays(date, steps[key]);
+  if (key !== 'PageUp' && key !== 'PageDown') return undefined;
+  const month = shiftMonth(date.slice(0, 7), key === 'PageUp' ? -1 : 1);
+  const days = monthWeeks(month).flat().filter(Boolean);
+  return days[Math.min(Number(date.slice(-2)), days.length) - 1];
+}
+
 export function countByMonth(events) {
   const counts = new Map();
   for (const { date } of events) counts.set(date.slice(0, 7), (counts.get(date.slice(0, 7)) ?? 0) + 1);
