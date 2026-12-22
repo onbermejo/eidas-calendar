@@ -65,7 +65,7 @@ function layout({ lang, path, otherPath, title, description, body, data }) {
     </div>
   </header>
   <main id="content">${body}</main>
-  <footer class="footer"><div class="shell footer-inner"><p>${t.notice}</p><a href="${link(path, 'calendar.json')}">JSON ${escape(data.version)}</a></div></footer>
+  <footer class="footer"><div class="shell footer-inner"><p>${t.notice} ${t.reuse} <a rel="license" href="${t.reuseUrl}">CC BY 4.0</a>.</p><a href="${link(path, 'calendar.json')}">JSON ${escape(data.version)}</a></div></footer>
 </body>
 </html>`;
 }

@@ -442,6 +442,7 @@ test('pages carry their public address, the legal notice and a complete sitemap'
     assert.ok(html.includes('<link rel="canonical" href="' + address + '">'), path);
     assert.ok(html.includes('<meta property="og:url" content="' + address + '">'), path);
     assert.match(html, path.startsWith('en/') ? /not legal advice/ : /no es asesoramiento jurídico/);
+    assert.match(html, /<a rel="license" href="https:\/\/creativecommons\.org\/licenses\/by\/4\.0\/[^"]*">CC BY 4\.0<\/a>/, path);
     assert.equal(html.match(/<link rel="alternate" hreflang=/g).length, 3);
   }
   const sitemap = renderSitemap(release, pages);

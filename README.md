@@ -109,3 +109,7 @@ gets its own ID if it is legally distinct from the original one.
 
 [The workflow](.github/workflows/calendar.yml) tests and builds every change, and runs the source check on weekdays.
 The site is published only when the repository variable `PUBLISH_PAGES` is `true`.
+
+## License
+
+The code is under [Apache-2.0](LICENSE). The dataset, the feeds and the texts are under [CC BY 4.0](LICENSE-DATA.md).
