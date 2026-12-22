@@ -1,0 +1,54 @@
+{
+  "reviewedOn": "2026-12-22",
+  "acts": [
+    "32024R1183",
+    "32024R2977",
+    "32024R2979",
+    "32024R2980",
+    "32024R2981",
+    "32024R2982",
+    "32025D2164",
+    "32025R0846",
+    "32025R0847",
+    "32025R0848",
+    "32025R0849",
+    "32025R1566",
+    "32025R1567",
+    "32025R1568",
+    "32025R1569",
+    "32025R1570",
+    "32025R1571",
+    "32025R1572",
+    "32025R1929",
+    "32025R1942",
+    "32025R1943",
+    "32025R1944",
+    "32025R1945",
+    "32025R1946",
+    "32025R2160",
+    "32025R2162",
+    "32025R2527",
+    "32025R2530",
+    "32025R2531",
+    "32025R2532",
+    "32026R0248",
+    "32026R0798",
+    "32026R1730",
+    "32026R1731",
+    "32026R1735"
+  ],
+  "dates": {
+    "32024R1183": {
+      "2025-03-18": "Mandate for the Commission in Article 12(6), on peer reviews. Regulation (EU) 2025/1568 fulfils it and has its own records.",
+      "2025-09-18": "Mandate for the Commission in Article 12(8), on the interoperability framework of notified schemes. It sets no date for anyone else."
+    },
+    "32025R1570": {
+      "2025-12-19": "Original application date. The corrigendum of 20 August 2025 replaced it with 19 November 2025."
+    }
+  },
+  "documents": [],
+  "law": {
+    "id": "BOE-A-2020-14046",
+    "updated": "20251220T114232Z"
+  }
+}

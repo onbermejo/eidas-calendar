@@ -1,0 +1,73 @@
+# Tests every change. On weekdays it also asks the EU Publications Office and the BOE whether something needs a review.
+#
+# The source check never edits the calendar. When it finds something the run is red, GitHub tells the owner and the
+# summary of the run lists what to review. It stays red until a person updates data/calendar.v1.json and
+# data/source-watch.json.
+#
+# Publishing to GitHub Pages runs only when the repository variable PUBLISH_PAGES is 'true'.
+name: calendar
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '17 7 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: calendar-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: tests
+        run: npm test
+      - name: compare with the latest release
+        run: npm run check:update -- "$(git describe --tags --match 'data-v*' --abbrev=0)"
+      - name: build
+        run: npm run build
+      - uses: actions/configure-pages@v6
+        if: vars.PUBLISH_PAGES == 'true' && github.ref == 'refs/heads/main'
+      - uses: actions/upload-pages-artifact@v5
+        if: vars.PUBLISH_PAGES == 'true' && github.ref == 'refs/heads/main'
+        with:
+          path: dist
+
+  deploy:
+    needs: test
+    if: vars.PUBLISH_PAGES == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  sources:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: check the official sources
+        run: npm run --silent check:sources
