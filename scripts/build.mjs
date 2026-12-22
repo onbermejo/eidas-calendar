@@ -3,15 +3,18 @@ import { dirname, join, relative } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 import { validateCalendar, sortedEvents } from '../src/calendar.mjs';
+import { validateCountries, validateExplanations } from '../src/explanations.mjs';
 import { feeds } from '../src/feeds.mjs';
 import { makeCalendar } from '../src/ics.mjs';
 import { renderPages, renderSitemap } from '../src/pages.mjs';
 
 const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
 const output = join(root, 'dist');
-const source = JSON.parse(await readFile(join(root, 'data', 'calendar.v1.json'), 'utf8'));
-const data = validateCalendar(source);
-const artifacts = renderPages(data);
+const read = async (file) => JSON.parse(await readFile(join(root, 'data', file), 'utf8'));
+const data = validateCalendar(await read('calendar.v1.json'));
+const guide = validateExplanations(data, await read('explanations.json'));
+const wallets = validateCountries(await read('countries.json'));
+const artifacts = renderPages(data, guide, wallets);
 const pages = artifacts.size;
 artifacts.set('sitemap.xml', renderSitemap(data, artifacts));
 artifacts.set('calendar.json', JSON.stringify({ ...data, events: sortedEvents(data.events) }, null, 2) + '\n');
@@ -49,7 +52,7 @@ try {
     await mkdir(dirname(destination), { recursive: true });
     await writeFile(destination, contents);
   }
-  for (const asset of ['client.mjs', 'filters.mjs', 'styles.css', 'og-es.png', 'og-en.png']) {
+  for (const asset of ['client.mjs', 'explorer.mjs', 'filters.mjs', 'month.mjs', 'styles.css', 'og-es.png', 'og-en.png']) {
     await copyFile(join(root, 'src', 'public', asset), join(next, asset));
   }
   await copyFile(join(root, 'src', 'dates.mjs'), join(next, 'dates.mjs'));

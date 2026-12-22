@@ -1,12 +1,35 @@
 # Source review
 
-Reviewed on 22 December 2026 in Madrid. Dataset 1.1.0 has 113 dated milestones, including 24 on or after
+Reviewed on 22 December 2026 in Madrid. Dataset 1.1.1 has 113 dated milestones, including 24 on or after
 the review date, and eight undated watch items. The source registry contains 52 official references and
 reading aids. The dated records comprise 40 publications, 36 entries into force, 15 applications,
 14 deadlines, seven transition ends and one public hearing closure. Five dated records display a
 reference date with an explicit interpretation note.
 
-## Changes since version 1.0.2
+## Changes in version 1.1.1
+
+- The record of the Spanish public hearing cited Article 27(6) of Law 50/1997, which does not exist. The hearing is in
+  Article 26(6) and its seven days under the urgent procedure in Article 27(2)(b).
+  [Consolidated Law 50/1997](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336)
+- The undated record on acceptance by public online services now says that the duty covers wallets provided under the
+  Regulation, due by 24 December 2026. Article 5f(1) itself still sets no date.
+- The dates were compared with a specialised Spanish blog on eIDAS. No date differed from the official texts.
+
+## Wallets by country
+
+Checked on 22 December 2026. Each entry of [the country file](../data/countries.json) rests on a page of the country or on
+the Commission's [Digital Decade country reports](https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-43/en/pdf)
+of June 2026.
+
+- The Commission's [list of certified wallets](https://eidas.ec.europa.eu/efda/wallet), issued on 7 December, has none. The
+  [list of candidates](https://eidas.ec.europa.eu/efda/wallet-candidate), issued on 21 December, has Spain, Finland and Luxembourg.
+- Croatia and Luxembourg aimed for the end of 2026 in the June reports. The review found no launch in either.
+- The French source gives 2027 for every Member State, so France counts as a national app without a date of its own.
+- The Portuguese page does not mention the European wallet, and the Hungarian report only says that the app will be the
+  basis of the notified electronic identification.
+- Dates found only in the press are left out.
+
+## Changes between versions 1.0.2 and 1.1.0
 
 - The previous review missed 14 implementing acts published between July and December 2025: 2025/1568, 1571, 1572,
   1929, 1942 to 1946, 2160, 2162 and 2530 to 2532. The list now comes from a query to the EU Publications Office for

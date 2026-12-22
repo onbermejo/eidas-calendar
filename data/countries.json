@@ -1,0 +1,323 @@
+{
+  "checkedOn": "2026-12-22",
+  "lists": {
+    "certified": "https://eidas.ec.europa.eu/efda/wallet",
+    "candidates": "https://eidas.ec.europa.eu/efda/wallet-candidate",
+    "rollout": "https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/1003978864/Launchpad+2026+readies+the+EUDI+ecosystem+for+launch"
+  },
+  "countries": [
+    {
+      "code": "AT",
+      "status": "national-app",
+      "name": "ID Austria",
+      "fact": {
+        "en": "The Chancellor told parliament in July 2026 that ID Austria is being turned, step by step, into the country’s European wallet.",
+        "es": "El canciller dijo al Parlamento en julio de 2026 que se trabaja para convertir ID Austria, por pasos, en la cartera europea del país."
+      },
+      "source": "https://www.parlament.gv.at/dokument/XXVIII/AB/5451/imfname_1769922.pdf"
+    },
+    {
+      "code": "BE",
+      "status": "national-app",
+      "name": "MyGov.be",
+      "fact": {
+        "en": "The government app MyGov.be is meant to take on the role of European digital identity wallet in Belgium.",
+        "es": "La aplicación pública MyGov.be está llamada a asumir el papel de cartera europea de identidad digital en Bélgica."
+      },
+      "source": "https://www.mygov.be/privacy"
+    },
+    {
+      "code": "BG",
+      "status": "announced",
+      "name": "BG Wallet",
+      "when": {
+        "en": "January 2027",
+        "es": "Enero de 2027"
+      },
+      "fact": {
+        "en": "The minister said on 3 December 2026 that the app would start in the first weeks of January.",
+        "es": "El ministro dijo el 3 de diciembre de 2026 que la aplicación arrancaría en las primeras semanas de enero."
+      },
+      "source": "https://midt.gov.bg/bg/news/1631"
+    },
+    {
+      "code": "CY",
+      "status": "national-app",
+      "name": "Digital Citizen",
+      "fact": {
+        "en": "The Commission reported in June 2026 that Cyprus is progressing on its wallet, building on its existing national digital identity.",
+        "es": "La Comisión informó en junio de 2026 de que Chipre avanza en su cartera a partir de su identidad digital nacional."
+      },
+      "source": "https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-34/en/pdf"
+    },
+    {
+      "code": "CZ",
+      "status": "announced",
+      "name": "Valetka",
+      "when": {
+        "en": "By the end of 2027",
+        "es": "Antes de acabar 2027"
+      },
+      "fact": {
+        "en": "The state digital agency says the wallet will be available to download by the end of 2027.",
+        "es": "La agencia digital del Estado dice que la cartera se podrá descargar antes de que acabe 2027."
+      },
+      "source": "https://www.dia.gov.cz/cs/aktuality/stat-vybral-dodavatele-evropske-penezenky-digitalni-identity"
+    },
+    {
+      "code": "DE",
+      "status": "announced",
+      "name": "d-you",
+      "when": {
+        "en": "2 January 2027",
+        "es": "2 de enero de 2027"
+      },
+      "fact": {
+        "en": "The federal digital ministry says the d-you wallet will launch on 2 January 2027.",
+        "es": "El ministerio federal de asuntos digitales dice que la cartera d-you se lanzará el 2 de enero de 2027."
+      },
+      "source": "https://bmds.bund.de/aktuelles/pressemitteilungen/detail/d-you-partner-zeigen-konkrete-anwendungen-fuer-die-digitale-brieftasche"
+    },
+    {
+      "code": "DK",
+      "status": "national-app",
+      "name": "AltID",
+      "fact": {
+        "en": "The AltID app can only be used in Denmark for now; the government says it will later work throughout the EU.",
+        "es": "La aplicación AltID solo sirve por ahora en Dinamarca; el Gobierno dice que más adelante funcionará en toda la UE."
+      },
+      "source": "https://lifeindenmark.borger.dk/apps-and-digital-services/altid"
+    },
+    {
+      "code": "EE",
+      "status": "announced",
+      "name": "Digikukkur",
+      "when": {
+        "en": "2028",
+        "es": "2028"
+      },
+      "fact": {
+        "en": "The government approved the bill in October 2026 and plans to open the wallet to the public in 2028.",
+        "es": "El Gobierno aprobó el proyecto de ley en octubre de 2026 y prevé abrir la cartera al público en 2028."
+      },
+      "source": "https://www.justdigi.ee/uudised/valitsus-kiitis-heaks-seaduseelnou-euroopa-liidu-digiidentiteedikukru-kasutuselevotuks"
+    },
+    {
+      "code": "ES",
+      "status": "pilot",
+      "name": "Cartera Digital",
+      "fact": {
+        "en": "The Commission has it on its list of candidates: development is completed and it is being certified. We found no launch date.",
+        "es": "La Comisión la incluye en su lista de candidatas: el desarrollo ha terminado y está en fase de certificación. No hemos encontrado fecha de lanzamiento."
+      },
+      "source": "https://eidas.ec.europa.eu/efda/wallet-candidate/certified-wallet/es"
+    },
+    {
+      "code": "FI",
+      "status": "announced",
+      "name": "Suomi.fi Wallet",
+      "when": {
+        "en": "2027",
+        "es": "2027"
+      },
+      "fact": {
+        "en": "The Finance Ministry said in September 2026 that the wallet is expected in 2027, with the exact launch date still to be announced.",
+        "es": "El Ministerio de Finanzas dijo en septiembre de 2026 que la cartera se espera en 2027 y que la fecha exacta se anunciará después."
+      },
+      "source": "https://vm.fi/en/-/legislation-on-european-digital-identity-wallets-enters-into-force-in-october"
+    },
+    {
+      "code": "FR",
+      "status": "national-app",
+      "name": "France Identité",
+      "fact": {
+        "en": "The government says France Identité is the basis of the French wallet and that countries will offer theirs during 2027.",
+        "es": "El Gobierno dice que France Identité es la base de la cartera francesa y que los países ofrecerán la suya durante 2027."
+      },
+      "source": "https://www.numerique.gouv.fr/actualites/portefeuille-europeen-identite-numerique-eu-digital-identity-wallets/"
+    },
+    {
+      "code": "GR",
+      "status": "national-app",
+      "name": "Gov.gr Wallet",
+      "fact": {
+        "en": "The public body GRNET tested it in October 2026 at the Commission’s European wallet tests.",
+        "es": "El organismo público GRNET la probó en octubre de 2026 en las pruebas de carteras europeas de la Comisión."
+      },
+      "source": "https://grnet.gr/en/2026/11/04/grnet-at-the-eudi-wallets-launchpad-2026-aptitude-presentations-and-gov-gr-wallet-testing/"
+    },
+    {
+      "code": "HR",
+      "status": "announced",
+      "when": {
+        "en": "June target: end of 2026",
+        "es": "Objetivo de junio: finales de 2026"
+      },
+      "fact": {
+        "en": "The Commission reported in June 2026 that Croatia had contracts in place and aimed to have it by the end of the year. We found no launch.",
+        "es": "La Comisión informó en junio de 2026 de que Croacia tenía contratos en marcha y quería implantarla antes de acabar el año. No hemos encontrado que se haya lanzado."
+      },
+      "source": "https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-33/en/pdf"
+    },
+    {
+      "code": "HU",
+      "status": "national-app",
+      "name": "DÁP",
+      "fact": {
+        "en": "The Commission reported in June 2026 that the app, launched in September 2024, will be the basis of the electronic ID that Hungary reports.",
+        "es": "La Comisión informó en junio de 2026 de que la aplicación, lanzada en septiembre de 2024, será la base de la identificación electrónica que comunique Hungría."
+      },
+      "source": "https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-42/en/pdf"
+    },
+    {
+      "code": "IE",
+      "status": "pilot",
+      "name": "Government Digital Wallet",
+      "when": {
+        "en": "Certification expected in 2027",
+        "es": "Certificación prevista en 2027"
+      },
+      "fact": {
+        "en": "The Commission reported in June 2026 that Ireland had piloted its wallet, including with 500 public servants, and expects European certification in 2027.",
+        "es": "La Comisión informó en junio de 2026 de que Irlanda probó su cartera, también con 500 empleados públicos, y prevé la certificación europea en 2027."
+      },
+      "source": "https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-43/en/pdf"
+    },
+    {
+      "code": "IT",
+      "status": "national-app",
+      "name": "IT-Wallet",
+      "fact": {
+        "en": "IT-Wallet has been operating since November 2026; the government describes it as the first step towards the EU Digital Identity Wallet.",
+        "es": "IT-Wallet funciona desde noviembre de 2026; el Gobierno lo describe como el primer paso hacia la cartera europea de identidad digital."
+      },
+      "source": "https://innovazione.gov.it/progetti/sistema-it-wallet/"
+    },
+    {
+      "code": "LT",
+      "status": "no-date",
+      "fact": {
+        "en": "The Commission reported in June 2026 that the wallet is in active preparation, coordinated by a working group set up in April 2025.",
+        "es": "La Comisión informó en junio de 2026 de que la cartera está en preparación, coordinada por un grupo de trabajo creado en abril de 2025."
+      },
+      "source": "https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-46/en/pdf"
+    },
+    {
+      "code": "LU",
+      "status": "announced",
+      "name": "LU Wallet",
+      "when": {
+        "en": "June target: December 2026",
+        "es": "Objetivo de junio: diciembre de 2026"
+      },
+      "fact": {
+        "en": "The Commission reported in June 2026 that Luxembourg had committed to having it in December. It is on the list of candidates and we found no launch.",
+        "es": "La Comisión informó en junio de 2026 de que Luxemburgo se había comprometido a tenerla en diciembre. Está en la lista de candidatas y no hemos encontrado que se haya lanzado."
+      },
+      "source": "https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-47/en/pdf"
+    },
+    {
+      "code": "LV",
+      "status": "announced",
+      "when": {
+        "en": "Mid-2027",
+        "es": "A mediados de 2027"
+      },
+      "fact": {
+        "en": "The state digital agency plans a first version by mid-2027 at the latest and a certified wallet by late 2027 or early 2028.",
+        "es": "La agencia digital estatal prevé una primera versión a mediados de 2027 como tarde y la certificada a finales de 2027 o principios de 2028."
+      },
+      "source": "https://www.vdaa.gov.lv/lv/eiropas-digitalas-identitates-maks"
+    },
+    {
+      "code": "MT",
+      "status": "no-date",
+      "fact": {
+        "en": "The Commission reported in June 2026 that Malta's digital innovation authority was finalising the public tender for the wallet.",
+        "es": "La Comisión informó en junio de 2026 de que la autoridad maltesa de innovación digital ultimaba la licitación pública de la cartera."
+      },
+      "source": "https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-48/en/pdf"
+    },
+    {
+      "code": "NL",
+      "status": "no-date",
+      "name": "NL Wallet",
+      "fact": {
+        "en": "The government says the NL Wallet is still in development and that wallets will become available later than first expected.",
+        "es": "El Gobierno dice que la NL Wallet sigue en desarrollo y que las carteras llegarán más tarde de lo previsto al principio."
+      },
+      "source": "https://www.nldigitalgovernment.nl/overview/identity/id-wallet/"
+    },
+    {
+      "code": "PL",
+      "status": "pilot",
+      "name": "mObywatel Europa",
+      "fact": {
+        "en": "The Sejm passed the wallet law, which now goes to the Senate; a test environment has been open since September 2026.",
+        "es": "El Sejm aprobó la ley de la cartera, que pasa ahora al Senado; hay un entorno de pruebas abierto desde septiembre de 2026."
+      },
+      "source": "https://www.gov.pl/web/cyfryzacja/sejm-uchwalil-ustawe-o-europejskim-portfelu-tozsamosci-cyfrowej"
+    },
+    {
+      "code": "PT",
+      "status": "national-app",
+      "name": "gov.pt",
+      "fact": {
+        "en": "The app stores documents with the same legal value as the originals within Portugal. The official page does not mention the European wallet.",
+        "es": "La aplicación guarda documentos con el mismo valor legal que los originales dentro de Portugal. La página oficial no habla de la cartera europea."
+      },
+      "source": "https://www.gov.pt/servicos/adicionar-documentos-de-identificacao-na-app-id-gov-pt"
+    },
+    {
+      "code": "RO",
+      "status": "announced",
+      "name": "RO Wallet",
+      "when": {
+        "en": "January 2027",
+        "es": "Enero de 2027"
+      },
+      "fact": {
+        "en": "The official project site says RO Wallet will launch in January 2027, before full European certification is complete.",
+        "es": "La web oficial del proyecto dice que RO Wallet se lanzará en enero de 2027, antes de completar la certificación europea."
+      },
+      "source": "https://rowallet.gov.ro/noutati/ro-wallet-10-mituri-verificate"
+    },
+    {
+      "code": "SE",
+      "status": "announced",
+      "when": {
+        "en": "2027; certified in 2029",
+        "es": "2027; certificada en 2029"
+      },
+      "fact": {
+        "en": "The digital government agency plans a test environment in December 2026, a wider launch in 2027 and a certified wallet in 2029.",
+        "es": "La agencia de administración digital prevé un entorno de pruebas en diciembre de 2026, un lanzamiento más amplio en 2027 y la certificación en 2029."
+      },
+      "source": "https://www.digg.se/digitala-tjanster/digital-identitetsplanbok/tidplan-for-stegvis-utveckling-av-digital-identitetsplanbok"
+    },
+    {
+      "code": "SI",
+      "status": "announced",
+      "name": "eDenarnica",
+      "when": {
+        "en": "Early 2027",
+        "es": "Principios de 2027"
+      },
+      "fact": {
+        "en": "The Commission reported in June 2026 that Slovenia expects to issue its first wallets for individuals in early 2027.",
+        "es": "La Comisión informó en junio de 2026 de que Eslovenia espera entregar las primeras carteras a particulares a principios de 2027."
+      },
+      "source": "https://data.consilium.europa.eu/doc/document/ST-10476-2026-ADD-54/en/pdf"
+    },
+    {
+      "code": "SK",
+      "status": "national-app",
+      "name": "eDoklady",
+      "fact": {
+        "en": "The Interior Ministry says eDoklady documents work only in Slovakia for now and that it is preparing a wallet usable across the EU.",
+        "es": "El Ministerio del Interior dice que eDoklady solo sirve por ahora en Eslovaquia y que prepara una cartera válida en toda la UE."
+      },
+      "source": "https://edoklady.minv.sk/pre-obcana/digitalne-doklady-a-ich-vyuzitie/"
+    }
+  ]
+}

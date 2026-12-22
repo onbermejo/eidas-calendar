@@ -8,13 +8,18 @@ import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 import { validateCalendar, validateUpdate } from '../src/calendar.mjs';
 import { addCivilDate, formatDate, isCivilDate, jurisdictionDate } from '../src/dates.mjs';
+import { explain, memberStates, validateCountries, validateExplanations } from '../src/explanations.mjs';
 import { validateFeedUpdate } from '../src/feed-update.mjs';
 import { feeds } from '../src/feeds.mjs';
 import { escapeText, foldLine, makeCalendar } from '../src/ics.mjs';
 import { renderPages, renderSitemap } from '../src/pages.mjs';
 import { distance, selectDates } from '../src/public/filters.mjs';
+import { countByMonth, monthWeeks, nearestMonth, nextDate, shiftMonth } from '../src/public/month.mjs';
 
-const release = JSON.parse(await readFile(new URL('../data/calendar.v1.json', import.meta.url), 'utf8'));
+const load = async (file) => JSON.parse(await readFile(new URL('../data/' + file, import.meta.url), 'utf8'));
+const release = await load('calendar.v1.json');
+const guide = await load('explanations.json');
+const wallets = await load('countries.json');
 const event = (id, data = release) => data.events.find((item) => item.id === id);
 const [major, minor, patch] = release.version.split('.').map(Number);
 const nextVersion = [major, minor, patch + 1].join('.');
@@ -251,8 +256,8 @@ test('review-only changes preserve calendar bytes and embedded source edits requ
 });
 
 test('both site languages have stable detail pages and working relative internal links under a prefix', () => {
-  const pages = renderPages(release);
-  const staticFiles = ['calendar.json', 'styles.css', 'client.mjs', 'filters.mjs', 'dates.mjs', ...Object.values(feeds).flat().map((feed) => feed.path)];
+  const pages = renderPages(release, guide, wallets);
+  const staticFiles = ['calendar.json', 'styles.css', 'client.mjs', 'explorer.mjs', 'filters.mjs', 'month.mjs', 'dates.mjs', ...Object.values(feeds).flat().map((feed) => feed.path)];
   assert.equal(pages.size, (1 + release.events.length + release.uncertainties.length) * 2);
   for (const [path, html] of pages) {
     assert.match(html, /^<!doctype html>\n<html lang="(?:es|en)">/);
@@ -345,6 +350,7 @@ test('a failed asset copy preserves the complete previous build', async (context
   await mkdir(join(fixture, 'data'));
   const sample = { ...release, events: [event('es-wallet-hearing-close')], uncertainties: [] };
   await writeFile(join(fixture, 'data', 'calendar.v1.json'), JSON.stringify(sample));
+  for (const file of ['explanations.json', 'countries.json']) await cp(join(root, 'data', file), join(fixture, 'data', file));
   const build = () => promisify(execFile)(process.execPath, ['scripts/build.mjs'], { cwd: fixture });
   await build();
   const css = join(fixture, 'dist', 'styles.css');
@@ -436,7 +442,7 @@ test('filters by topic and says how far a date is', () => {
 });
 
 test('pages carry their public address, the legal notice and a complete sitemap', () => {
-  const pages = renderPages(release);
+  const pages = renderPages(release, guide, wallets);
   for (const [path, html] of pages) {
     const address = release.site + path.replace('index.html', '');
     assert.ok(html.includes('<link rel="canonical" href="' + address + '">'), path);
@@ -448,4 +454,76 @@ test('pages carry their public address, the legal notice and a complete sitemap'
   const sitemap = renderSitemap(release, pages);
   assert.equal(sitemap.match(/<loc>/g).length, pages.size);
   assert.ok(sitemap.includes('<loc>' + release.site + '</loc>'));
+});
+
+test('every date has a plain explanation in both languages, and a gap stops the build', () => {
+  assert.equal(validateExplanations(release, guide), guide);
+  for (const item of [...release.events, ...release.uncertainties]) {
+    for (const lang of ['es', 'en']) {
+      const plain = explain(item, release, guide, lang);
+      for (const field of ['name', 'what', 'now', 'where', 'otherwise']) assert.ok(plain[field], field + ' of ' + item.id);
+      assert.doesNotMatch(Object.values(plain).join(' '), /undefined|\{date\}/);
+    }
+  }
+  const known = new Set([...release.events, ...release.uncertainties].map(({ id }) => id));
+  assert.deepEqual(Object.keys(guide.records).filter((id) => !known.has(id)), []);
+  const without = (change) => {
+    const copy = structuredClone(guide);
+    change(copy);
+    return () => validateExplanations(release, copy);
+  };
+  assert.throws(without((copy) => { delete copy.records['eu-wallet-provision']; }), /eu-wallet-provision/);
+  assert.throws(without((copy) => { copy.records['es-wallet-decree'].what.en = ''; }), /es-wallet-decree/);
+  assert.throws(without((copy) => { delete copy.acts['eu-2024-1183']; }), /explanation of the act/);
+});
+
+test('explanations of publications and entries into force follow the review date', () => {
+  const before = { ...release, reviewedOn: '2024-05-01' };
+  const entry = event('eu-2024-1183-entry');
+  assert.match(explain(entry, before, guide, 'en').now, /^Not yet in force\./);
+  assert.match(explain(entry, release, guide, 'es').now, /^En vigor desde ese día\./);
+  assert.match(explain(event('eu-2024-1183-publication'), before, guide, 'en').now, /It enters into force on 20 May 2024/);
+  assert.match(explain(event('eu-2024-1183-publication'), release, guide, 'es').now, /Entró en vigor el 20 de mayo de 2024/);
+});
+
+test('the country table lists the 27 Member States with a source for each claim', () => {
+  assert.equal(memberStates.length, 27);
+  assert.equal(validateCountries(wallets), wallets);
+  const changed = (change) => {
+    const copy = structuredClone(wallets);
+    change(copy.countries);
+    return () => validateCountries(copy);
+  };
+  assert.throws(changed((list) => list.pop()), /27 Member States/);
+  assert.throws(changed((list) => { list[0] = { ...list[0], status: 'available', source: undefined }; }), /Missing source for AT/);
+  const pages = renderPages(release, guide, wallets);
+  assert.equal(pages.get('plazos/eu-wallet-provision/index.html').match(/<li data-wallet="[^"]+"><h3>/g).length, 27);
+  assert.ok(![...pages].some(([path, html]) => !path.includes('eu-wallet-provision') && html.includes('id="countries"')));
+});
+
+test('month grid starts on Monday and keeps leap days', () => {
+  const december = monthWeeks('2026-12');
+  assert.deepEqual(december[0], [null, '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06']);
+  assert.equal(december[3][3], '2026-12-24');
+  assert.ok(monthWeeks('2028-02').flat().includes('2028-02-29'));
+  assert.ok(!monthWeeks('2027-02').flat().includes('2027-02-29'));
+  for (const month of ['2026-02', '2026-08', '2027-01']) assert.ok(monthWeeks(month).every((week) => week.length === 7));
+  assert.equal(shiftMonth('2026-12', 1), '2027-01');
+  assert.equal(shiftMonth('2027-01', -1), '2026-12');
+  const counts = countByMonth(release.events);
+  assert.equal([...counts.values()].reduce((sum, count) => sum + count, 0), release.events.length);
+  assert.equal(nearestMonth(new Map([['2026-05', 1], ['2027-01', 2]]), '2026-08', 1), '2027-01');
+  assert.equal(nearestMonth(new Map([['2026-05', 1], ['2027-01', 2]]), '2026-08', -1), '2026-05');
+  assert.equal(nearestMonth(new Map([['2026-05', 1]]), '2026-08', 1), undefined);
+});
+
+test('the next date is the nearest one, with the highlighted record first', () => {
+  const dates = release.events.map((item) => ({ ...item, highlight: Boolean(guide.records[item.id]?.highlight) }))
+    .filter((item) => !['publication', 'entry-into-force'].includes(item.kind));
+  const next = nextDate(dates, { EU: '2026-12-22', ES: '2026-12-22' });
+  assert.equal(next.event.id, 'eu-wallet-provision');
+  assert.equal(next.others, dates.filter((item) => item.date === '2026-12-24').length - 1);
+  assert.equal(nextDate(dates, { EU: '2026-12-24', ES: '2026-12-24' }).event.date, '2026-12-24');
+  assert.ok(nextDate(dates, { EU: '2026-12-25', ES: '2026-12-25' }).event.date > '2026-12-24');
+  assert.equal(nextDate(dates, { EU: '2099-01-01', ES: '2099-01-01' }), undefined);
 });

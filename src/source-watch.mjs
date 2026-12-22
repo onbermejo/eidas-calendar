@@ -47,7 +47,14 @@ export function gazetteItems(summary) {
   return items;
 }
 
-export function review({ data, reviewed, acts, corrections, documents, law, gazette }) {
+// Countries with a wallet in one of the signed lists of the Commission. Only the contents are read, not the signature.
+export function listedCountries(jws) {
+  const list = JSON.parse(Buffer.from(jws.trim().split('.')[1] ?? '', 'base64url').toString('utf8') || '{}').LoCW;
+  if (!list?.ListAndSchemeInformation) throw new Error('A list of wallets has an unknown format');
+  return (list.CertifiedWalletList ?? []).map((entry) => entry.CountryCode).sort();
+}
+
+export function review({ data, reviewed, acts, corrections, documents, law, gazette, wallets = {} }) {
   const findings = [];
   const add = (id, message) => findings.push({ id, message });
   const sources = new Map(Object.entries(data.sources).map(([id, source]) => [celexOf(source), id]).filter(([celex]) => celex));
@@ -75,6 +82,11 @@ export function review({ data, reviewed, acts, corrections, documents, law, gaze
   }
   if (law.updated !== reviewed.law.updated) {
     add(law.id, 'The BOE updated its consolidated text on ' + law.updated + '. The review covers ' + reviewed.law.updated + '.');
+  }
+  for (const [list, countries] of Object.entries(wallets)) {
+    if (countries.join() !== reviewed.wallets[list].join()) {
+      add('wallets', 'The list of ' + list + ' wallets has changed: ' + (countries.join(', ') || 'none') + '. Review data/countries.json and the page of the wallet deadline.');
+    }
   }
   for (const { id, title } of gazette) {
     if (topic.test(title) && !reviewed.documents.includes(id)) add(id, 'BOE, general provisions: ' + title);

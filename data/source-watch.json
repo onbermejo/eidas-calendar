@@ -50,5 +50,13 @@
   "law": {
     "id": "BOE-A-2020-14046",
     "updated": "20251220T114232Z"
+  },
+  "wallets": {
+    "certified": [],
+    "candidates": [
+      "ES",
+      "FI",
+      "LU"
+    ]
   }
 }

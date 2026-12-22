@@ -1,0 +1,1347 @@
+{
+  "acts": {
+    "es-2020-6": {
+      "duty": "providers-es",
+      "about": {
+        "en": "This is the Spanish law that completes the EU eIDAS Regulation. It says what companies that issue electronic certificates, signatures and seals must do in Spain, who watches them and what the fines are.",
+        "es": "Es la ley española que completa el reglamento europeo eIDAS. Dice qué deben hacer en España las empresas que emiten certificados, firmas y sellos electrónicos, quién las vigila y qué multas hay."
+      }
+    },
+    "eu-2024-1183": {
+      "duty": "states",
+      "about": {
+        "en": "This is the reform known as eIDAS2. It creates the European Digital Identity Wallet: a voluntary app, free for individuals, to prove who you are and show digital documents across the EU.",
+        "es": "Es la reforma conocida como eIDAS2. Crea la cartera europea de identidad digital: una aplicación voluntaria, y gratuita para las personas, con la que identificarte y enseñar documentos digitales en toda la UE."
+      }
+    },
+    "eu-2024-2977": {
+      "duty": "wallet-providers",
+      "about": {
+        "en": "It sets which identity data the wallet holds and how your data and digital documents get into it.",
+        "es": "Fija qué datos de identidad lleva la cartera y cómo llegan a ella tus datos y tus documentos digitales."
+      }
+    },
+    "eu-2024-2979": {
+      "duty": "wallet-providers",
+      "about": {
+        "en": "It sets how the wallet must work inside to be secure, and the least it must be able to do.",
+        "es": "Fija cómo tiene que funcionar la cartera por dentro para ser segura y lo que debe poder hacer como mínimo."
+      }
+    },
+    "eu-2024-2980": {
+      "duty": "states",
+      "about": {
+        "en": "It makes each country report who provides its wallet, who registers the businesses that use it and where to check all this.",
+        "es": "Obliga a cada país a comunicar quién ofrece su cartera, quién registra a las empresas que la usan y dónde se puede comprobar."
+      }
+    },
+    "eu-2024-2981": {
+      "duty": "states",
+      "about": {
+        "en": "It explains how a wallet is examined to certify that it is secure.",
+        "es": "Explica cómo se examina una cartera para certificar que es segura."
+      }
+    },
+    "eu-2024-2982": {
+      "duty": "wallet-providers",
+      "about": {
+        "en": "It sets the common language the wallet uses to receive documents and show them to a website, so that it works the same way in every country.",
+        "es": "Fija el lenguaje común con el que la cartera recibe documentos y se los enseña a una web, para que funcione igual en todos los países."
+      }
+    },
+    "eu-2024-1183-corrigendum": {
+      "duty": "none",
+      "about": {
+        "en": "It corrects mistakes in the eIDAS2 Regulation. The wallet deadlines do not change.",
+        "es": "Corrige erratas del reglamento eIDAS2. Los plazos de la cartera no cambian."
+      }
+    },
+    "eu-2025-846": {
+      "duty": "states",
+      "about": {
+        "en": "It lets a public body in another country know that you are you and link you to the file it already has on you, without mixing you up with someone else.",
+        "es": "Sirve para que una administración de otro país sepa que eres tú y te una al expediente que ya tiene de ti, sin confundirte con otra persona."
+      }
+    },
+    "eu-2025-847": {
+      "duty": "states",
+      "about": {
+        "en": "It says what a country must do when a wallet's security fails: warn people, suspend it and, in serious cases, withdraw it.",
+        "es": "Dice qué debe hacer un país si falla la seguridad de una cartera: avisar, suspenderla y, en los casos graves, retirarla."
+      }
+    },
+    "eu-2025-848": {
+      "duty": "relying-parties",
+      "about": {
+        "en": "Businesses and public bodies that want to ask your wallet for data must register first and say which data they ask for and why.",
+        "es": "Las empresas y administraciones que quieran pedir datos a tu cartera tienen que registrarse antes y decir qué datos piden y para qué."
+      }
+    },
+    "eu-2025-849": {
+      "duty": "states",
+      "about": {
+        "en": "It says what each country sends so that the Commission can publish the list of certified wallets.",
+        "es": "Dice qué información envía cada país para que la Comisión publique la lista de carteras certificadas."
+      }
+    },
+    "eu-2025-1566": {
+      "duty": "providers",
+      "about": {
+        "en": "It says how your identity must be checked by whoever gives you a qualified certificate or a qualified digital credential.",
+        "es": "Dice cómo debe comprobar tu identidad quien te da un certificado cualificado o una credencial digital cualificada."
+      }
+    },
+    "eu-2025-1567": {
+      "duty": "providers",
+      "about": {
+        "en": "It sets technical requirements for services that keep the key you sign with on their servers, so that you can sign remotely.",
+        "es": "Pone requisitos técnicos a los servicios que guardan en sus servidores la clave con la que firmas, para que puedas firmar a distancia."
+      }
+    },
+    "eu-2025-1568": {
+      "duty": "states",
+      "about": {
+        "en": "It organises how countries review each other's electronic identification systems.",
+        "es": "Organiza cómo los países revisan entre sí sus sistemas de identificación electrónica."
+      }
+    },
+    "eu-2025-1569": {
+      "duty": "issuers",
+      "about": {
+        "en": "It covers the digital credentials you will be able to carry in the wallet, such as a degree or a licence, and how to check that they are genuine.",
+        "es": "Regula las credenciales digitales que podrás llevar en la cartera, como un título o un permiso, y cómo se comprueba que son auténticas."
+      }
+    },
+    "eu-2025-1570": {
+      "duty": "states",
+      "about": {
+        "en": "It says how each country tells the Commission which devices are certified to create qualified signatures and seals.",
+        "es": "Dice cómo avisa cada país a la Comisión de qué dispositivos están certificados para crear firmas y sellos cualificados."
+      }
+    },
+    "eu-2025-1570-corrigendum": {
+      "duty": "none",
+      "about": {
+        "en": "It corrects a date: that act applies from 19 November 2025, not from 19 December.",
+        "es": "Corrige una fecha: esa norma se aplica desde el 19 de noviembre de 2025, y no desde el 19 de diciembre."
+      }
+    },
+    "eu-2025-1571": {
+      "duty": "states",
+      "about": {
+        "en": "It sets what the bodies that watch over wallets and trust services tell the Commission every year.",
+        "es": "Fija qué cuentan cada año a la Comisión los organismos que vigilan las carteras y los servicios de confianza."
+      }
+    },
+    "eu-2025-1572": {
+      "duty": "applicants",
+      "about": {
+        "en": "It explains the steps for a company to start offering a qualified trust service and how the supervisory body checks it.",
+        "es": "Explica los pasos para que una empresa empiece a ofrecer un servicio de confianza cualificado y cómo lo comprueba el organismo supervisor."
+      }
+    },
+    "eu-2025-1929": {
+      "duty": "providers",
+      "about": {
+        "en": "It sets technical requirements for qualified time stamps, which prove that a document existed at a given moment. Following these standards is the direct way to show compliance; a provider may show it another way.",
+        "es": "Pone requisitos técnicos a los sellos de tiempo cualificados, que prueban que un documento existía en un momento dado. Seguir estas normas técnicas es la vía directa para demostrar que se cumple; el prestador puede demostrarlo de otra forma."
+      }
+    },
+    "eu-2025-1942": {
+      "duty": "providers",
+      "about": {
+        "en": "It sets technical requirements for qualified services that check whether an electronic signature or seal is valid. Following these standards is the direct way to show compliance; a provider may show it another way.",
+        "es": "Pone requisitos técnicos a los servicios cualificados que comprueban si una firma o un sello electrónico es válido. Seguir estas normas técnicas es la vía directa para demostrar que se cumple; el prestador puede demostrarlo de otra forma."
+      }
+    },
+    "eu-2025-1943": {
+      "duty": "providers",
+      "about": {
+        "en": "It sets technical requirements for the qualified certificates people sign with and organisations seal with. Following these standards is the direct way to show compliance; a provider may show it another way.",
+        "es": "Pone requisitos técnicos a los certificados cualificados con los que firman las personas y sellan las organizaciones. Seguir estas normas técnicas es la vía directa para demostrar que se cumple; el prestador puede demostrarlo de otra forma."
+      }
+    },
+    "eu-2025-1944": {
+      "duty": "providers",
+      "about": {
+        "en": "It sets technical requirements for qualified electronic registered delivery, something like a digital registered letter. Following these standards is the direct way to show compliance; a provider may show it another way.",
+        "es": "Pone requisitos técnicos a la entrega electrónica certificada cualificada, algo parecido a una carta certificada en digital. Seguir estas normas técnicas es la vía directa para demostrar que se cumple; el prestador puede demostrarlo de otra forma."
+      }
+    },
+    "eu-2025-1945": {
+      "duty": "validation",
+      "about": {
+        "en": "It says which rules are used to check whether an electronic signature or seal is valid.",
+        "es": "Dice con qué reglas se comprueba si una firma o un sello electrónico es válido."
+      }
+    },
+    "eu-2025-1946": {
+      "duty": "providers",
+      "about": {
+        "en": "It sets technical requirements for qualified services that preserve signatures and seals so that they can still be checked years later. Following these standards is the direct way to show compliance; a provider may show it another way.",
+        "es": "Pone requisitos técnicos a los servicios cualificados que conservan firmas y sellos para que se puedan comprobar años después. Seguir estas normas técnicas es la vía directa para demostrar que se cumple; el prestador puede demostrarlo de otra forma."
+      }
+    },
+    "eu-2025-2160": {
+      "duty": "non-qualified",
+      "about": {
+        "en": "It says how trust service providers that are not qualified must manage their risks. Following these standards is the direct way to show compliance; a provider may show it another way.",
+        "es": "Dice cómo deben gestionar sus riesgos los prestadores de servicios de confianza que no son cualificados. Seguir estas normas técnicas es la vía directa para demostrar que se cumple; el prestador puede demostrarlo de otra forma."
+      }
+    },
+    "eu-2025-2162": {
+      "duty": "auditors",
+      "about": {
+        "en": "It says what the organisations that audit qualified providers must comply with.",
+        "es": "Dice qué deben cumplir las entidades que auditan a los prestadores cualificados."
+      }
+    },
+    "eu-2025-2162-corrigendum": {
+      "duty": "none",
+      "about": {
+        "en": "It corrects several technical standards cited in an annex. The dates do not change.",
+        "es": "Corrige varias normas técnicas citadas en un anexo. Las fechas no cambian."
+      }
+    },
+    "eu-2025-2164": {
+      "duty": "states",
+      "about": {
+        "en": "It updates the format of the trusted lists, where each country publishes which providers and services are qualified.",
+        "es": "Actualiza el formato de las listas de confianza, donde cada país publica qué prestadores y servicios son cualificados."
+      }
+    },
+    "eu-2025-2527": {
+      "duty": "providers",
+      "about": {
+        "en": "It sets technical requirements for the qualified certificates that say who is behind a website.",
+        "es": "Pone requisitos técnicos a los certificados cualificados que dicen quién está detrás de una web."
+      }
+    },
+    "eu-2025-2530": {
+      "duty": "providers",
+      "about": {
+        "en": "It spells out duties of qualified providers: report important changes, manage their risks and have a plan in case they stop the service. Following these standards is the direct way to show compliance; a provider may show it another way.",
+        "es": "Detalla obligaciones de los prestadores cualificados: avisar de los cambios importantes, gestionar sus riesgos y tener un plan por si dejan de prestar el servicio. Seguir estas normas técnicas es la vía directa para demostrar que se cumple; el prestador puede demostrarlo de otra forma."
+      }
+    },
+    "eu-2025-2531": {
+      "duty": "providers",
+      "about": {
+        "en": "It sets technical requirements for qualified electronic ledgers, records that show whether someone has changed an entry. Following these standards is the direct way to show compliance; a provider may show it another way.",
+        "es": "Pone requisitos técnicos a los libros mayores electrónicos cualificados, registros en los que se nota si alguien cambia lo anotado. Seguir estas normas técnicas es la vía directa para demostrar que se cumple; el prestador puede demostrarlo de otra forma."
+      }
+    },
+    "eu-2025-2532": {
+      "duty": "providers",
+      "about": {
+        "en": "It sets requirements for qualified electronic archiving services, which keep digital documents unaltered. Following these standards is the direct way to show compliance; a provider may show it another way.",
+        "es": "Pone requisitos a los servicios cualificados de archivo electrónico, que guardan documentos digitales sin que se alteren. Seguir estas normas técnicas es la vía directa para demostrar que se cumple; el prestador puede demostrarlo de otra forma."
+      }
+    },
+    "eu-2026-248": {
+      "duty": "states",
+      "about": {
+        "en": "It says which advanced electronic signature formats a public body must accept when it asks for that kind of signature.",
+        "es": "Dice qué formatos de firma electrónica avanzada tiene que aceptar una administración que pide ese tipo de firma."
+      }
+    },
+    "eu-2026-798": {
+      "duty": "states",
+      "about": {
+        "en": "It explains how you can sign up for the wallet remotely, starting from an electronic ID you already have, and how your identity is checked.",
+        "es": "Explica cómo puedes darte de alta en la cartera a distancia, a partir de una identificación electrónica que ya tengas, y cómo se comprueba que eres tú."
+      }
+    },
+    "eu-2026-1730": {
+      "duty": "relying-parties",
+      "about": {
+        "en": "It adjusts the rules for registering the businesses and public bodies that ask the wallet for data.",
+        "es": "Retoca las reglas del registro de empresas y administraciones que piden datos a la cartera."
+      }
+    },
+    "eu-2026-1731": {
+      "duty": "wallet-providers",
+      "about": {
+        "en": "It changes several technical rules of the wallet, including those that protect your photo.",
+        "es": "Cambia varias normas técnicas de la cartera, entre ellas las que protegen tu foto."
+      }
+    },
+    "eu-2026-1735": {
+      "duty": "issuers",
+      "about": {
+        "en": "It adjusts the rules for digital credentials and how they are checked against public registers.",
+        "es": "Retoca las reglas de las credenciales digitales y de cómo se comprueban con los registros públicos."
+      }
+    }
+  },
+  "duties": {
+    "non-qualified": {
+      "en": "The supervisory body can order the provider to fix it, and there may be a fine.",
+      "es": "El supervisor puede exigir al prestador que lo corrija, y puede haber multa."
+    },
+    "auditors": {
+      "en": "A body that does not comply can lose its accreditation and stop auditing qualified providers.",
+      "es": "Una entidad que no cumpla puede perder la acreditación y dejar de auditar a prestadores cualificados."
+    },
+    "applicants": {
+      "en": "Without passing that examination and appearing in its country's trusted list, a company cannot offer the service as qualified.",
+      "es": "Sin pasar ese examen y aparecer en la lista de confianza de su país, una empresa no puede ofrecer el servicio como cualificado."
+    },
+    "validation": {
+      "en": "If a check does not follow these rules, its correctness has to be shown another way.",
+      "es": "Si la comprobación no sigue estas reglas, hay que demostrar de otra forma que es correcta."
+    },
+    "wallet-providers": {
+      "en": "The supervisory body can order the wallet provider to fix it and, if it does not, to stop offering the wallet.",
+      "es": "El supervisor puede exigir al proveedor de la cartera que lo corrija y, si no lo hace, ordenarle que deje de ofrecerla."
+    },
+    "relying-parties": {
+      "en": "Anyone asking for more data than declared can have their registration suspended or cancelled.",
+      "es": "A quien pida más datos de los declarados le pueden suspender o cancelar el registro."
+    },
+    "issuers": {
+      "en": "The supervisory body can order the provider to fix it and, if it does not, withdraw its qualified status. EU law requires each country's maximum fine to be at least EUR 5 million or, for companies, 1% of annual worldwide turnover if higher. The Spanish trust services law still sets a maximum of EUR 300,000. Public bodies have no such status: their country answers for them.",
+      "es": "El supervisor puede exigir al prestador que lo corrija y, si no lo hace, retirarle la condición de cualificado. La norma europea exige que la multa máxima de cada país llegue al menos a 5 millones de euros o, en las empresas, al 1 % de la facturación anual mundial si es más. La ley española de servicios de confianza sigue fijando un máximo de 300.000. Las administraciones no tienen esa condición: responde su país."
+    },
+    "states": {
+      "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+      "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+    },
+    "providers": {
+      "en": "The supervisory body can order the provider to fix it and, if it does not, withdraw its qualified status. EU law requires each country's maximum fine to be at least EUR 5 million or, for companies, 1% of annual worldwide turnover if higher. The Spanish trust services law still sets a maximum of EUR 300,000.",
+      "es": "El supervisor puede exigir al prestador que lo corrija y, si no lo hace, retirarle la condición de cualificado. La norma europea exige que la multa máxima de cada país llegue al menos a 5 millones de euros o, en las empresas, al 1 % de la facturación anual mundial si es más. La ley española de servicios de confianza sigue fijando un máximo de 300.000."
+    },
+    "providers-es": {
+      "en": "The Spanish law sorts infringements into minor, serious and very serious, with fines of up to EUR 300,000.",
+      "es": "La ley española clasifica las infracciones en leves, graves y muy graves, con multas de hasta 300.000 euros."
+    },
+    "none": {
+      "en": "It creates no new obligation, so there is nothing to breach.",
+      "es": "No crea ninguna obligación nueva, así que no hay nada que incumplir."
+    }
+  },
+  "records": {
+    "eu-nis2-provider-security-transfer": {
+      "name": {
+        "en": "Provider security moves to NIS2",
+        "es": "La seguridad de los prestadores pasa a NIS2"
+      },
+      "what": {
+        "en": "The security rules for companies that issue certificates and signatures mostly move from eIDAS to the EU cybersecurity directive, NIS2. eIDAS keeps some: managing service risks and reporting serious failures within 24 hours.",
+        "es": "Las reglas de seguridad de las empresas que emiten certificados y firmas pasan en su mayor parte de eIDAS a la directiva europea de ciberseguridad, NIS2. eIDAS conserva algunas: gestionar los riesgos del servicio y avisar de fallos graves en 24 horas."
+      },
+      "now": {
+        "en": "The change is already made in EU law. As it is a directive, each country has to write it into its own law.",
+        "es": "El cambio ya está hecho en la norma europea. Al ser una directiva, cada país tiene que llevarla a su propia ley."
+      },
+      "you": {
+        "en": "Nothing changes in your signature or certificate.",
+        "es": "No cambia nada en tu firma o tu certificado."
+      },
+      "otherwise": {
+        "en": "The penalties are the ones each country sets when it applies NIS2.",
+        "es": "Las sanciones son las que fije cada país al aplicar NIS2."
+      }
+    },
+    "eu-commission-wallet-acts-mandate": {
+      "name": {
+        "en": "Deadline to write the wallet rules",
+        "es": "Plazo para escribir las normas de la cartera"
+      },
+      "what": {
+        "en": "The European Commission had until this day to write the first technical rules for the wallet.",
+        "es": "La Comisión Europea tenía hasta ese día para escribir las primeras normas técnicas de la cartera."
+      },
+      "now": {
+        "en": "The first five sets of rules were published on 4 December 2024, a few days after the deadline. Others with the same deadline came in May and July 2025.",
+        "es": "Las cinco primeras normas se publicaron el 4 de diciembre de 2024, unos días después del plazo. Otras con el mismo plazo llegaron en mayo y julio de 2025."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "The delay had a practical effect: the wallet deadlines are counted from the day those rules entered into force.",
+        "es": "El retraso tuvo un efecto práctico: los plazos de la cartera se cuentan desde que esas normas entraron en vigor."
+      }
+    },
+    "eu-commission-trust-service-acts-mandate": {
+      "name": {
+        "en": "Deadline for signature and certificate rules",
+        "es": "Plazo para las normas de firmas y certificados"
+      },
+      "what": {
+        "en": "This was the European Commission's deadline to set the technical rules for trust services: signatures, time stamps, certificates, archiving and others.",
+        "es": "Era el plazo de la Comisión Europea para fijar las normas técnicas de los servicios de confianza: firmas, sellos de tiempo, certificados, archivo y otros."
+      },
+      "now": {
+        "en": "The rules came later, between July 2025 and February 2026. Each one has its own page.",
+        "es": "Las normas llegaron después, entre julio de 2025 y febrero de 2026. Cada una tiene su ficha."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "There is no fine for the Commission. If it fails to act, another institution or a country can go to the Court of Justice of the EU.",
+        "es": "No hay multa para la Comisión. Si no actúa, otra institución o un país puede reclamar ante el Tribunal de Justicia de la UE."
+      }
+    },
+    "eu-2025-1570-application": {
+      "name": {
+        "en": "Certified signature devices are reported",
+        "es": "Aviso de los dispositivos de firma certificados"
+      },
+      "what": {
+        "en": "Countries switch to a common electronic channel to tell the Commission which devices are certified to create qualified signatures and seals.",
+        "es": "Los países pasan a usar un canal electrónico común para avisar a la Comisión de qué dispositivos están certificados para crear firmas y sellos cualificados."
+      },
+      "now": {
+        "en": "It has applied since that day. The original date was a month later and was corrected.",
+        "es": "Se aplica desde ese día. La fecha original era un mes más tarde y se corrigió."
+      },
+      "you": {
+        "en": "Only indirectly: it helps your qualified signature to be recognised in other countries.",
+        "es": "Solo de lejos: ayuda a que tu firma cualificada se reconozca en otros países."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-commission-notification-system": {
+      "name": {
+        "en": "A channel to report wallets",
+        "es": "Un canal para comunicar las carteras"
+      },
+      "what": {
+        "en": "The Commission had to open a secure electronic system for each country to report who provides its wallet and who registers the businesses that use it.",
+        "es": "La Comisión debía abrir un sistema electrónico seguro para que cada país comunique quién ofrece su cartera y quién registra a las empresas que la usan."
+      },
+      "now": {
+        "en": "The deadline has passed. This page records the date. It does not confirm when the system started to work.",
+        "es": "El plazo ya pasó. Esta ficha recoge la fecha, no confirma cuándo empezó a funcionar el sistema."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "There is no fine for the Commission. If it fails to act, another institution or a country can go to the Court of Justice of the EU.",
+        "es": "No hay multa para la Comisión. Si no actúa, otra institución o un país puede reclamar ante el Tribunal de Justicia de la UE."
+      }
+    },
+    "eu-trusted-list-format-application": {
+      "name": {
+        "en": "New format for the trusted lists",
+        "es": "Nuevo formato de las listas de confianza"
+      },
+      "what": {
+        "en": "Each country publishes a trusted list of its qualified providers and services. From this day they use an updated format.",
+        "es": "Cada país publica una lista de confianza con los prestadores y servicios cualificados. Desde ese día usan un formato actualizado."
+      },
+      "now": {
+        "en": "It has applied since that day.",
+        "es": "Se aplica desde ese día."
+      },
+      "you": {
+        "en": "Only indirectly: the programs that check signatures read these lists.",
+        "es": "Solo de lejos: los programas que comprueban firmas leen esas listas."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-wallet-security-reporting-application": {
+      "name": {
+        "en": "A channel to report security failures",
+        "es": "Un canal para avisar de fallos de seguridad"
+      },
+      "what": {
+        "en": "If a wallet has a security failure, the country affected warns the Commission and the other countries through a common channel.",
+        "es": "Si una cartera tiene un fallo de seguridad, el país afectado avisa a la Comisión y a los demás países por un canal común."
+      },
+      "now": {
+        "en": "It has applied since that day.",
+        "es": "Se aplica desde ese día."
+      },
+      "you": {
+        "en": "It protects you: the country must also warn users if a failure puts their data at risk.",
+        "es": "Te protege: el país también tiene que avisar a los usuarios si un fallo pone en riesgo sus datos."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-commission-eidas-review-report": {
+      "name": {
+        "en": "Report on how eIDAS is working",
+        "es": "Informe sobre cómo funciona eIDAS"
+      },
+      "what": {
+        "en": "The Commission had to tell the European Parliament and the Council how eIDAS is working.",
+        "es": "La Comisión debía contar al Parlamento Europeo y al Consejo cómo está funcionando eIDAS."
+      },
+      "now": {
+        "en": "The deadline has passed. This page records the date. It does not confirm that the report was presented.",
+        "es": "El plazo ya pasó. Esta ficha recoge la fecha, no confirma que el informe se presentara."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "There is no fine for the Commission. If it fails to act, another institution or a country can go to the Court of Justice of the EU.",
+        "es": "No hay multa para la Comisión. Si no actúa, otra institución o un país puede reclamar ante el Tribunal de Justicia de la UE."
+      }
+    },
+    "eu-legacy-signature-certificates-transition-end": {
+      "name": {
+        "en": "End of certificates under the 1999 rules",
+        "es": "Fin de los certificados de la norma de 1999"
+      },
+      "what": {
+        "en": "Signature certificates issued under the previous EU rules, from 1999, stop counting as qualified.",
+        "es": "Dejan de valer como cualificados los certificados de firma emitidos con la norma europea anterior, de 1999."
+      },
+      "now": {
+        "en": "The transition is over.",
+        "es": "La transición ha terminado."
+      },
+      "you": {
+        "en": "Only if you were still using a very old certificate. Certificates expire after a few years, so current ones already follow the newer rules.",
+        "es": "Solo si seguías usando un certificado muy antiguo. Los certificados caducan a los pocos años, así que los actuales ya cumplen la norma nueva."
+      },
+      "otherwise": {
+        "en": "A new signature made with one of those certificates no longer counts as qualified by this route.",
+        "es": "Una firma nueva hecha con uno de esos certificados ya no cuenta como cualificada por esta vía."
+      }
+    },
+    "eu-qualified-provider-conformity-report": {
+      "name": {
+        "en": "Audit of providers already qualified",
+        "es": "Auditoría de los prestadores ya cualificados"
+      },
+      "what": {
+        "en": "Providers that were already qualified before the reform had to show, with an audit, that they follow the new rules on how to check your identity.",
+        "es": "Los prestadores que ya eran cualificados antes de la reforma debían demostrar con una auditoría que cumplen las reglas nuevas sobre cómo comprobar tu identidad."
+      },
+      "now": {
+        "en": "The deadline has passed. The Spanish and English versions do not say exactly the same about whether that day counts.",
+        "es": "El plazo ya pasó. La versión española y la inglesa no dicen exactamente lo mismo sobre si ese día cuenta."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "The supervisory body can order the provider to fix it and, if it does not, withdraw its qualified status. EU law requires each country's maximum fine to be at least EUR 5 million or, for companies, 1% of annual worldwide turnover if higher. The Spanish trust services law still sets a maximum of EUR 300,000.",
+        "es": "El supervisor puede exigir al prestador que lo corrija y, si no lo hace, retirarle la condición de cualificado. La norma europea exige que la multa máxima de cada país llegue al menos a 5 millones de euros o, en las empresas, al 1 % de la facturación anual mundial si es más. La ley española de servicios de confianza sigue fijando un máximo de 300.000."
+      }
+    },
+    "eu-remote-device-management-transition-end": {
+      "name": {
+        "en": "Remote signing transition ends",
+        "es": "Fin de la adaptación de la firma a distancia"
+      },
+      "what": {
+        "en": "Providers that already managed remote signatures had until this day to go through the new qualification process.",
+        "es": "Los prestadores que ya gestionaban firmas a distancia tenían hasta ese día para pasar por el nuevo proceso de cualificación."
+      },
+      "now": {
+        "en": "The transition is over. The Spanish and English versions describe the service differently.",
+        "es": "La transición ha terminado. La versión española y la inglesa describen el servicio de forma distinta."
+      },
+      "you": {
+        "en": "If you sign with a cloud service, this is the provider's job. You do not have to do anything.",
+        "es": "Si firmas con un servicio en la nube, es cosa del proveedor. Tú no tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "From that date, a provider without the qualification for this service cannot offer it as qualified.",
+        "es": "Desde esa fecha, quien no tenga la cualificación para este servicio no puede prestarlo como cualificado."
+      }
+    },
+    "eu-2025-1572-application": {
+      "name": {
+        "en": "New procedure to become a qualified provider",
+        "es": "Nuevo trámite para ser prestador cualificado"
+      },
+      "what": {
+        "en": "The procedure for a company to start offering a qualified trust service changes: which documents it files and how the supervisor examines it.",
+        "es": "Cambia el trámite para que una empresa empiece a ofrecer un servicio de confianza cualificado: qué papeles presenta y cómo la examina el supervisor."
+      },
+      "now": {
+        "en": "It has applied since that day.",
+        "es": "Se aplica desde ese día."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "Without passing that examination and appearing in its country's trusted list, a company cannot offer the service as qualified.",
+        "es": "Sin pasar ese examen y aparecer en la lista de confianza de su país, una empresa no puede ofrecer el servicio como cualificado."
+      }
+    },
+    "eu-attribute-attestation-partial-application": {
+      "name": {
+        "en": "Digital credentials: catalogues and checks",
+        "es": "Credenciales digitales: catálogos y comprobación"
+      },
+      "what": {
+        "en": "The rules start to apply on the catalogues of digital credentials and on how to check them against public registers, for example a degree against the register of degrees.",
+        "es": "Empiezan a funcionar las reglas sobre los catálogos de credenciales digitales y sobre cómo comprobarlas con los registros públicos, por ejemplo un título con el registro de títulos."
+      },
+      "now": {
+        "en": "It has applied since that day, except for a technical part that starts on 1 January 2027.",
+        "es": "Se aplica desde ese día, salvo una parte técnica que empieza el 1 de enero de 2027."
+      },
+      "you": {
+        "en": "It is the basis for carrying a degree or a licence in the wallet and having others trust it.",
+        "es": "Es la base para que puedas llevar un título o un permiso en la cartera y que otros se fíen de él."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "es-wallet-hearing-close": {
+      "name": {
+        "en": "Comments on Spain’s decree close",
+        "es": "Fin del plazo para opinar sobre el decreto español"
+      },
+      "what": {
+        "en": "The period to comment on Spain's draft decree on the wallet ended.",
+        "es": "Terminó el plazo para opinar sobre el proyecto de real decreto que organiza la cartera en España."
+      },
+      "now": {
+        "en": "Closed. The final decree has not been published in the BOE.",
+        "es": "Cerrado. El decreto definitivo no está publicado en el BOE."
+      },
+      "you": {
+        "en": "It was the chance for any person or company to send comments.",
+        "es": "Era la ocasión para que cualquier persona o empresa enviara comentarios."
+      },
+      "otherwise": {
+        "en": "Comments sent after the deadline do not have to be taken into account.",
+        "es": "Los comentarios enviados fuera de plazo no tienen por qué tenerse en cuenta."
+      }
+    },
+    "eu-wallet-lists-notice-publication": {
+      "name": {
+        "en": "Where the official wallet lists are",
+        "es": "Dónde están las listas oficiales de la cartera"
+      },
+      "what": {
+        "en": "The Commission publishes where to find the official lists of who can take part in the wallet system, and how to check that the lists are genuine.",
+        "es": "La Comisión publica dónde están las listas oficiales que dicen quién puede participar en el sistema de la cartera, y cómo comprobar que esas listas son auténticas."
+      },
+      "now": {
+        "en": "Published. When reviewed that same day, the addresses of the lists returned access denied.",
+        "es": "Publicado. Al revisarlo el mismo día, las direcciones de las listas daban acceso denegado."
+      },
+      "you": {
+        "en": "Not directly. It is what your wallet will look up to know whether it can trust whoever asks for your data.",
+        "es": "No directamente. Es lo que consultará tu cartera para saber si se puede fiar de quien te pide datos."
+      },
+      "otherwise": {
+        "en": "A business or public body that accepts wallets without checking those lists may trust someone who is not authorised.",
+        "es": "La empresa o administración que acepte carteras sin comprobar esas listas puede fiarse de alguien no autorizado."
+      }
+    },
+    "eu-wallet-provision": {
+      "name": {
+        "en": "Every country must offer its digital wallet",
+        "es": "Cada país debe ofrecer su cartera digital"
+      },
+      "what": {
+        "en": "This is the day by which every EU country must have at least one digital identity wallet ready: a phone app to prove who you are and show documents, such as a driving licence or a degree.",
+        "es": "Es el día en que cada país de la UE debe tener lista al menos una cartera de identidad digital: una aplicación del móvil para demostrar quién eres y enseñar documentos, como el permiso de conducir o un título."
+      },
+      "now": {
+        "en": "The Commission’s official list of certified wallets is empty. Another list has three candidates: those of Spain, Finland and Luxembourg. The Spanish one is being certified and we found no official launch date. The Commission expects wallets to roll out across countries during 2027.",
+        "es": "La lista oficial de carteras certificadas de la Comisión está vacía. Otra lista recoge tres candidatas: las de España, Finlandia y Luxemburgo. La española está en fase de certificación y no hemos encontrado una fecha oficial de lanzamiento. La Comisión espera que las carteras se extiendan por los países durante 2027."
+      },
+      "you": {
+        "en": "Using it will be voluntary, and free for individuals. You can keep using your ID card, certificates and the other means that already exist, and nobody can put you at a disadvantage for not using it.",
+        "es": "Usarla será voluntario, y gratis para las personas. Podrás seguir con el DNI, los certificados y los demás medios que ya existen, y nadie puede perjudicarte por no usarla."
+      },
+      "otherwise": {
+        "en": "Nobody is left without identification: the wallet does not replace the other means. If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Nadie se queda sin identificación: la cartera no sustituye a los demás medios. Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      },
+      "where": {
+        "en": "In all 27 EU countries, and each must also accept the wallets of the others. Not all of them will be on time.",
+        "es": "En los 27 países de la UE, y cada uno debe aceptar también las carteras de los demás. No todos llegan a tiempo."
+      },
+      "highlight": true
+    },
+    "eu-authentic-source-verification": {
+      "name": {
+        "en": "Checking your data against public registers",
+        "es": "Comprobar tus datos en los registros públicos"
+      },
+      "what": {
+        "en": "Countries must let qualified credential issuers check a fact about you in the public register, if you ask: age, address, qualifications or licences.",
+        "es": "Los países deben dejar que los emisores cualificados de credenciales comprueben en el registro público, si tú lo pides, un dato tuyo: edad, dirección, títulos o permisos."
+      },
+      "now": {
+        "en": "It falls due on the same day as the wallet. We found no official list of which countries have it ready.",
+        "es": "Vence el mismo día que la cartera. No hemos encontrado una lista oficial de qué países lo tienen listo."
+      },
+      "you": {
+        "en": "It will let you get a digital credential without bringing papers. The check is only made if you ask for it.",
+        "es": "Servirá para pedir una credencial digital sin llevar papeles. Solo se comprueba si tú lo pides."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-cross-border-matching-application": {
+      "name": {
+        "en": "Identifying yourself to another EU country",
+        "es": "Identificarte ante otro país de la UE"
+      },
+      "what": {
+        "en": "When you use your wallet or electronic ID on the website of a public body in another country, it will have to know whether it already has you on file and not mix you up with someone else.",
+        "es": "Cuando entres con tu cartera o tu identificación electrónica en la web de una administración de otro país, tendrá que saber si ya te conoce y no confundirte con otra persona."
+      },
+      "now": {
+        "en": "It starts to apply on that day.",
+        "es": "Empieza a aplicarse ese día."
+      },
+      "you": {
+        "en": "Yes, if you deal with public bodies in another EU country. If they cannot confirm that it is you, they must explain it and tell you whether there is another way in.",
+        "es": "Sí, si haces trámites en otro país de la UE. Si no logran saber que eres tú, tienen que explicártelo y decirte si hay otra forma de entrar."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-relying-party-registration-application": {
+      "name": {
+        "en": "Register of who asks your wallet for data",
+        "es": "Registro de quienes piden datos a tu cartera"
+      },
+      "what": {
+        "en": "Businesses and public bodies that want to ask your wallet for data must first register in their country and say which data they ask for and why.",
+        "es": "Las empresas y administraciones que quieran pedir datos a tu cartera tienen que registrarse antes en su país y decir qué datos piden y para qué."
+      },
+      "now": {
+        "en": "It starts to apply on that day.",
+        "es": "Empieza a aplicarse ese día."
+      },
+      "you": {
+        "en": "It protects you: your wallet will be able to show you who is asking for the data before you accept.",
+        "es": "Te protege: tu cartera podrá enseñarte quién te pide los datos antes de que aceptes."
+      },
+      "otherwise": {
+        "en": "Anyone who is not registered will not have the access certificate needed to ask the wallet for data.",
+        "es": "Quien no esté registrado no tendrá el certificado de acceso que necesita para pedir datos a la cartera."
+      }
+    },
+    "eu-attribute-verification-amendment-application": {
+      "name": {
+        "en": "Technical rules for checking credentials",
+        "es": "Requisitos técnicos para comprobar credenciales"
+      },
+      "what": {
+        "en": "New technical requirements start to apply for checking a fact about you in a public register and signing the result.",
+        "es": "Empiezan a aplicarse los requisitos técnicos nuevos para comprobar un dato tuyo en un registro público y firmar el resultado."
+      },
+      "now": {
+        "en": "It is the part of the credential rules that was left pending in August 2026.",
+        "es": "Es la parte de las reglas de credenciales que quedaba pendiente desde agosto de 2026."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-qwac-standards-application": {
+      "name": {
+        "en": "Certificates that say who is behind a website",
+        "es": "Certificados que dicen quién está detrás de una web"
+      },
+      "what": {
+        "en": "Qualified website certificates, which say which company or body is behind a website, get common technical requirements.",
+        "es": "Los certificados cualificados de sitios web, que dicen qué empresa u organismo está detrás de una web, pasan a tener requisitos técnicos comunes."
+      },
+      "now": {
+        "en": "The act is published and in force. It starts to apply on that day.",
+        "es": "La norma está publicada y en vigor. Ese día empieza a aplicarse."
+      },
+      "you": {
+        "en": "If your browser shows it, you will see who is behind some websites. You do not have to do anything.",
+        "es": "Si tu navegador lo muestra, podrás ver quién está detrás de algunas webs. No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "The supervisory body can order the provider to fix it and, if it does not, withdraw its qualified status. EU law requires each country's maximum fine to be at least EUR 5 million or, for companies, 1% of annual worldwide turnover if higher. The Spanish trust services law still sets a maximum of EUR 300,000.",
+        "es": "El supervisor puede exigir al prestador que lo corrija y, si no lo hace, retirarle la condición de cualificado. La norma europea exige que la multa máxima de cada país llegue al menos a 5 millones de euros o, en las empresas, al 1 % de la facturación anual mundial si es más. La ley española de servicios de confianza sigue fijando un máximo de 300.000."
+      }
+    },
+    "es-trust-provider-activity-report-2027": {
+      "name": {
+        "en": "Spain: providers’ annual report",
+        "es": "España: informe anual de los prestadores"
+      },
+      "what": {
+        "en": "Every year, the qualified providers supervised by Spain send the Ministry a report on their activity in the previous year.",
+        "es": "Cada año, los prestadores cualificados que supervisa España envían al Ministerio un informe de su actividad del año anterior."
+      },
+      "now": {
+        "en": "It is repeated every year. This page is for the report on 2026.",
+        "es": "Se repite cada año. Esta ficha es la del informe sobre 2026."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "The Spanish law treats it as a minor infringement, with a fine of up to EUR 50,000.",
+        "es": "La ley española lo trata como infracción leve, con multa de hasta 50.000 euros."
+      }
+    },
+    "eu-public-signature-format-application": {
+      "name": {
+        "en": "Public bodies accept the new signature formats",
+        "es": "Las administraciones aceptan los nuevos formatos de firma"
+      },
+      "what": {
+        "en": "If a public body asks you for an advanced electronic signature, it must accept the formats on the new list, wherever the signature comes from.",
+        "es": "Si una administración te pide una firma electrónica avanzada, tendrá que aceptar los formatos de la lista nueva, venga de donde venga la firma."
+      },
+      "now": {
+        "en": "The act is already in force. This part starts to apply on that day.",
+        "es": "La norma ya está en vigor. Esta parte empieza a aplicarse ese día."
+      },
+      "you": {
+        "en": "Yes, if you file signed documents in another EU country: they cannot reject your signature over the format if it is on the list.",
+        "es": "Sí, si presentas documentos firmados en otro país de la UE: no podrán rechazar tu firma por el formato si está en la lista."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-eidas-statistics-report-2027": {
+      "name": {
+        "en": "Countries’ annual statistics",
+        "es": "Estadísticas anuales de los países"
+      },
+      "what": {
+        "en": "Every year, countries send the Commission statistics on the use of wallets and qualified trust services.",
+        "es": "Cada año, los países mandan a la Comisión estadísticas sobre el uso de las carteras y de los servicios de confianza cualificados."
+      },
+      "now": {
+        "en": "It is repeated every year. This page is for the 2027 report.",
+        "es": "Se repite cada año. Esta ficha es la del envío de 2027."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-trust-supervision-report-2027": {
+      "name": {
+        "en": "Annual report on signatures and certificates",
+        "es": "Informe anual sobre firmas y certificados"
+      },
+      "what": {
+        "en": "The bodies that supervise trust service providers tell the Commission what they did during the year.",
+        "es": "Los organismos que vigilan a los prestadores de servicios de confianza cuentan a la Comisión lo que han hecho durante el año."
+      },
+      "now": {
+        "en": "It is repeated every year. This page is for the report on 2026.",
+        "es": "Se repite cada año. Esta ficha es la del informe sobre 2026."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-wallet-supervision-report-2027": {
+      "name": {
+        "en": "Annual report on wallets",
+        "es": "Informe anual sobre las carteras"
+      },
+      "what": {
+        "en": "The bodies that supervise wallets tell the Commission what they did during the year.",
+        "es": "Los organismos que vigilan las carteras cuentan a la Comisión lo que han hecho durante el año."
+      },
+      "now": {
+        "en": "It is repeated every year. This page is for the report on 2026.",
+        "es": "Se repite cada año. Esta ficha es la del informe sobre 2026."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-conformity-body-accreditation-transition-end": {
+      "name": {
+        "en": "Auditors need the new accreditation",
+        "es": "Los auditores necesitan la acreditación nueva"
+      },
+      "what": {
+        "en": "Organisations that audit qualified providers must have the new accreditation by now. The old ones stop counting.",
+        "es": "Las entidades que auditan a los prestadores cualificados deben tener ya la acreditación nueva. Las antiguas dejan de valer."
+      },
+      "now": {
+        "en": "Old accreditations remain valid until that day.",
+        "es": "Las acreditaciones antiguas siguen valiendo hasta ese día."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "An auditor without the new accreditation will not be able to assess qualified providers, which would have to find another one.",
+        "es": "Un auditor sin la acreditación nueva no podrá evaluar a prestadores cualificados, que tendrían que buscar otro."
+      }
+    },
+    "eu-legacy-signature-devices-transition-end": {
+      "name": {
+        "en": "End of signature devices under the 1999 rules",
+        "es": "Fin de los dispositivos de firma de la norma de 1999"
+      },
+      "what": {
+        "en": "Signature devices, such as some smart cards, approved under the 1999 EU rules stop counting as qualified.",
+        "es": "Dejan de contar como cualificados los dispositivos de firma, como algunas tarjetas, aprobados con la norma europea de 1999."
+      },
+      "now": {
+        "en": "They remain valid until that day.",
+        "es": "Siguen valiendo hasta ese día."
+      },
+      "you": {
+        "en": "Only if your device's model was approved under the 1999 rules, even if you got it later. Ask whoever gave it to you whether it is still qualified.",
+        "es": "Solo si el modelo de tu dispositivo se aprobó con la norma de 1999, aunque te lo dieran después. Pregunta a quien te lo dio si sigue siendo cualificado."
+      },
+      "otherwise": {
+        "en": "A new signature made with one of those devices will no longer count as qualified by this route.",
+        "es": "Una firma nueva hecha con uno de esos dispositivos ya no contará como cualificada por esta vía."
+      }
+    },
+    "eu-mutual-assistance-guidance-2027": {
+      "name": {
+        "en": "Guidance on mutual help between supervisors",
+        "es": "Orientaciones para que los supervisores se ayuden"
+      },
+      "what": {
+        "en": "Every two years, the group that brings countries together publishes guidance on how supervisory bodies help each other.",
+        "es": "El grupo que reúne a los países publica cada dos años orientaciones sobre cómo se ayudan entre sí los organismos supervisores."
+      },
+      "now": {
+        "en": "The first date was 21 May 2025. This is the second.",
+        "es": "La primera fecha era el 21 de mayo de 2025. Esta es la segunda."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "This is guidance. The Regulation sets no penalty if it comes late.",
+        "es": "Son orientaciones. El Reglamento no prevé una sanción si llegan tarde."
+      }
+    },
+    "eu-2025-1566-application": {
+      "name": {
+        "en": "Common rules for checking your identity",
+        "es": "Reglas comunes para comprobar tu identidad"
+      },
+      "what": {
+        "en": "Whoever gives you a qualified certificate or a qualified digital credential will have to check your identity using common technical rules, in person or remotely.",
+        "es": "Quien te dé un certificado cualificado o una credencial digital cualificada tendrá que comprobar tu identidad con unas reglas técnicas comunes, en persona o a distancia."
+      },
+      "now": {
+        "en": "The act is published and in force. Providers have until that day to adapt.",
+        "es": "La norma está publicada y en vigor. Los prestadores tienen hasta ese día para adaptarse."
+      },
+      "you": {
+        "en": "Some steps may change when you request or renew your certificate.",
+        "es": "Puede que cambie algún paso al pedir o renovar tu certificado."
+      },
+      "otherwise": {
+        "en": "The supervisory body can order the provider to fix it and, if it does not, withdraw its qualified status. EU law requires each country's maximum fine to be at least EUR 5 million or, for companies, 1% of annual worldwide turnover if higher. The Spanish trust services law still sets a maximum of EUR 300,000.",
+        "es": "El supervisor puede exigir al prestador que lo corrija y, si no lo hace, retirarle la condición de cualificado. La norma europea exige que la multa máxima de cada país llegue al menos a 5 millones de euros o, en las empresas, al 1 % de la facturación anual mundial si es más. La ley española de servicios de confianza sigue fijando un máximo de 300.000."
+      }
+    },
+    "eu-2025-1567-application": {
+      "name": {
+        "en": "Requirements for cloud signing",
+        "es": "Requisitos para la firma en la nube"
+      },
+      "what": {
+        "en": "Qualified services that keep the key you sign with on their servers will have to meet common technical requirements.",
+        "es": "Los servicios cualificados que guardan en sus servidores la clave con la que firmas tendrán que cumplir unos requisitos técnicos comunes."
+      },
+      "now": {
+        "en": "The act is published and in force. Providers have until that day to adapt.",
+        "es": "La norma está publicada y en vigor. Los prestadores tienen hasta ese día para adaptarse."
+      },
+      "you": {
+        "en": "If you sign with a cloud service, this is the provider's job. You do not have to do anything.",
+        "es": "Si firmas con un servicio en la nube, es cosa del proveedor. Tú no tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "The supervisory body can order the provider to fix it and, if it does not, withdraw its qualified status. EU law requires each country's maximum fine to be at least EUR 5 million or, for companies, 1% of annual worldwide turnover if higher. The Spanish trust services law still sets a maximum of EUR 300,000.",
+        "es": "El supervisor puede exigir al prestador que lo corrija y, si no lo hace, retirarle la condición de cualificado. La norma europea exige que la multa máxima de cada país llegue al menos a 5 millones de euros o, en las empresas, al 1 % de la facturación anual mundial si es más. La ley española de servicios de confianza sigue fijando un máximo de 300.000."
+      }
+    },
+    "eu-attestation-legacy-crypto-certification-end": {
+      "name": {
+        "en": "End of two old security certifications",
+        "es": "Fin de dos certificaciones de seguridad antiguas"
+      },
+      "what": {
+        "en": "Qualified issuers, and public bodies that issue credentials from their own registers, keep their keys in certified equipment. On this day two old certifications stop counting.",
+        "es": "Los emisores cualificados y las administraciones que emiten credenciales a partir de sus registros guardan sus claves en equipos certificados. Ese día dejan de valer dos certificaciones antiguas."
+      },
+      "now": {
+        "en": "They remain valid until that day, one of them only in systems that already had it.",
+        "es": "Siguen valiendo hasta ese día, una de ellas solo en sistemas que ya la tenían."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "The supervisory body can order the provider to fix it and, if it does not, withdraw its qualified status. EU law requires each country's maximum fine to be at least EUR 5 million or, for companies, 1% of annual worldwide turnover if higher. The Spanish trust services law still sets a maximum of EUR 300,000. Public bodies have no such status: their country answers for them.",
+        "es": "El supervisor puede exigir al prestador que lo corrija y, si no lo hace, retirarle la condición de cualificado. La norma europea exige que la multa máxima de cada país llegue al menos a 5 millones de euros o, en las empresas, al 1 % de la facturación anual mundial si es más. La ley española de servicios de confianza sigue fijando un máximo de 300.000. Las administraciones no tienen esa condición: responde su país."
+      }
+    },
+    "eu-private-wallet-acceptance": {
+      "name": {
+        "en": "Banks and other companies must accept the wallet",
+        "es": "Bancos y otras empresas deben aceptar la cartera"
+      },
+      "what": {
+        "en": "Banks, telecoms, energy companies and others that must identify you with strong authentication, by law or by contract, will also have to accept the wallet if you want to use it.",
+        "es": "Bancos, operadoras, energéticas y otras empresas que por ley o por contrato deben identificarte con autenticación reforzada tendrán que aceptar también la cartera, si tú quieres usarla."
+      },
+      "now": {
+        "en": "It comes one year after the deadline for countries to offer the wallet.",
+        "es": "Llega un año después del plazo que tienen los países para ofrecer la cartera."
+      },
+      "you": {
+        "en": "You will be able to choose the wallet, or keep signing in as you do now. Micro and small businesses are not covered.",
+        "es": "Podrás elegir la cartera, y también seguir entrando como hasta ahora. Las microempresas y las pequeñas empresas no están obligadas."
+      },
+      "otherwise": {
+        "en": "Each country sets its own penalties, which must be effective, proportionate and dissuasive. The Regulation gives no figure for these companies.",
+        "es": "Cada país fija sus sanciones, que deben ser efectivas, proporcionadas y disuasorias. El Reglamento no da una cifra para estas empresas."
+      },
+      "highlight": true
+    },
+    "eu-legacy-signature-format-recognition-end": {
+      "name": {
+        "en": "End of the old signature formats",
+        "es": "Fin de los formatos de firma antiguos"
+      },
+      "what": {
+        "en": "Public bodies are no longer required to accept new signatures made in the old formats.",
+        "es": "Las administraciones dejan de estar obligadas a aceptar firmas nuevas hechas en los formatos antiguos."
+      },
+      "now": {
+        "en": "Until that day the old and new formats live side by side.",
+        "es": "Hasta ese día conviven los formatos antiguos y los nuevos."
+      },
+      "you": {
+        "en": "What you signed before that day will still be accepted. To sign after it, your signing software will have to be up to date.",
+        "es": "Lo que firmaste antes de ese día se seguirá aceptando. Para firmar después, tu programa de firma tendrá que estar al día."
+      },
+      "otherwise": {
+        "en": "A public body may reject a document signed from that day in an old format.",
+        "es": "Una administración podrá rechazar un documento firmado desde ese día en un formato antiguo."
+      }
+    },
+    "eu-wallet-portrait-application": {
+      "name": {
+        "en": "Your photo in the wallet",
+        "es": "Tu foto en la cartera"
+      },
+      "what": {
+        "en": "The wallet will include your photo among your identity data, with rules to protect it.",
+        "es": "La cartera llevará tu foto entre tus datos de identidad, con reglas para protegerla."
+      },
+      "now": {
+        "en": "The act is published and in force. This part starts to apply on that day.",
+        "es": "La norma está publicada y en vigor. Esta parte empieza a aplicarse ese día."
+      },
+      "you": {
+        "en": "Your country may let you refuse to include the photo. If someone asks for it, the wallet must warn you before showing it.",
+        "es": "Tu país puede permitirte decir que no a incluir la foto. Si alguien te la pide, la cartera debe avisarte antes de enseñarla."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-wallet-registration-cert-validation-application": {
+      "name": {
+        "en": "The wallet checks who asks for your data",
+        "es": "La cartera comprueba quién te pide datos"
+      },
+      "what": {
+        "en": "Your wallet will check the registration certificate of whoever asks for your data, which says what they may ask for and why.",
+        "es": "Tu cartera comprobará el certificado de registro de quien te pide datos, que dice qué puede pedirte y para qué."
+      },
+      "now": {
+        "en": "The act is published and in force. This part starts to apply on that day.",
+        "es": "La norma está publicada y en vigor. Esta parte empieza a aplicarse ese día."
+      },
+      "you": {
+        "en": "It protects you: it will be easier to see if someone asks for more data than they declared.",
+        "es": "Te protege: será más fácil ver si alguien te pide más datos de los que declaró."
+      },
+      "otherwise": {
+        "en": "The supervisory body can order the wallet provider to fix it and, if it does not, to stop offering the wallet.",
+        "es": "El supervisor puede exigir al proveedor de la cartera que lo corrija y, si no lo hace, ordenarle que deje de ofrecerla."
+      }
+    },
+    "eu-commission-progress-report-2030": {
+      "name": {
+        "en": "The Commission’s 2030 review",
+        "es": "Balance de la Comisión en 2030"
+      },
+      "what": {
+        "en": "The Commission tells the European Parliament and the Council whether European digital identity is meeting its goals.",
+        "es": "La Comisión cuenta al Parlamento Europeo y al Consejo si la identidad digital europea está logrando sus objetivos."
+      },
+      "now": {
+        "en": "It is planned. The English text adds that it is repeated every four years and the Spanish one does not say so.",
+        "es": "Está previsto. El texto inglés añade que se repita cada cuatro años y el español no lo dice."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "There is no fine for the Commission. If it fails to act, another institution or a country can go to the Court of Justice of the EU.",
+        "es": "No hay multa para la Comisión. Si no actúa, otra institución o un país puede reclamar ante el Tribunal de Justicia de la UE."
+      }
+    },
+    "eu-fips-140-3-acceptance-end": {
+      "name": {
+        "en": "End of FIPS 140-3 certification",
+        "es": "Fin de la certificación FIPS 140-3"
+      },
+      "what": {
+        "en": "Qualified providers keep their keys in certified security equipment. On this day the US certification FIPS 140-3 stops counting and the European and international ones remain.",
+        "es": "Los prestadores cualificados guardan sus claves en equipos de seguridad certificados. Ese día deja de valer la certificación estadounidense FIPS 140-3 y quedan las europeas e internacionales."
+      },
+      "now": {
+        "en": "It remains valid until that day.",
+        "es": "Sigue valiendo hasta ese día."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "A provider that keeps using it loses the direct way to show compliance and must do it another way. For qualified credentials, the standard is mandatory.",
+        "es": "El prestador que siga usándola pierde la vía directa para demostrar que cumple y tendrá que hacerlo de otra forma. En las credenciales cualificadas, la norma sí es obligatoria."
+      }
+    },
+    "es-wallet-decree": {
+      "name": {
+        "en": "Spain’s wallet decree",
+        "es": "El decreto español de la cartera"
+      },
+      "what": {
+        "en": "This is the rule that will say who does what in Spain: who provides the wallet, who certifies it and who supervises it.",
+        "es": "Es la norma que dirá quién hace qué en España: quién ofrece la cartera, quién la certifica y quién la vigila."
+      },
+      "now": {
+        "en": "It is a draft. The period for comments ended on 13 October 2026 and the final text is not in the BOE.",
+        "es": "Es un proyecto. El plazo para opinar terminó el 13 de octubre de 2026 y el texto definitivo no está en el BOE."
+      },
+      "you": {
+        "en": "It will shape how you get and use the wallet in Spain.",
+        "es": "Marcará cómo pides y usas la cartera en España."
+      },
+      "otherwise": {
+        "en": "Without the decree, the EU deadline still runs for Spain.",
+        "es": "Sin decreto, el plazo europeo sigue corriendo para España."
+      }
+    },
+    "eu-public-wallet-acceptance": {
+      "name": {
+        "en": "Public bodies must accept the wallet",
+        "es": "Las administraciones deben aceptar la cartera"
+      },
+      "what": {
+        "en": "If a public body asks you to identify yourself online, it will also have to accept the wallet, from your country and from the others.",
+        "es": "Si una administración te pide identificarte por internet, tendrá que aceptar también la cartera, la de tu país y la de los demás."
+      },
+      "now": {
+        "en": "The law sets no date of its own. In practice it counts from when wallets exist, and the deadline to have them is 24 December 2026.",
+        "es": "La norma no pone una fecha propia. En la práctica cuenta desde que haya carteras, y el plazo para tenerlas es el 24 de diciembre de 2026."
+      },
+      "you": {
+        "en": "You will be able to deal with public bodies using the wallet, or as you do now.",
+        "es": "Podrás hacer trámites con la cartera, y también como hasta ahora."
+      },
+      "otherwise": {
+        "en": "If a country does not comply, the European Commission can open an infringement procedure and may end up taking it to the Court of Justice of the EU. There is no automatic fine.",
+        "es": "Si un país no cumple, la Comisión Europea puede abrirle un procedimiento de infracción y acabar llevándolo al Tribunal de Justicia de la UE. No hay una multa automática."
+      }
+    },
+    "eu-very-large-platform-wallet-acceptance": {
+      "name": {
+        "en": "Large platforms must accept the wallet",
+        "es": "Las grandes plataformas deben aceptar la cartera"
+      },
+      "what": {
+        "en": "The largest online platforms that ask you to sign in will have to let you do it with the wallet if you want.",
+        "es": "Las plataformas más grandes de internet que te piden iniciar sesión tendrán que dejarte hacerlo con la cartera si tú quieres."
+      },
+      "now": {
+        "en": "The law sets no date of its own for this.",
+        "es": "La norma no pone una fecha propia para esto."
+      },
+      "you": {
+        "en": "It will be optional, and the platform may only ask for the minimum data needed for that service.",
+        "es": "Será opcional, y la plataforma solo podrá pedir los datos mínimos necesarios para ese servicio."
+      },
+      "otherwise": {
+        "en": "Each country sets its own penalties, which must be effective, proportionate and dissuasive.",
+        "es": "Cada país fija sus sanciones, que deben ser efectivas, proporcionadas y disuasorias."
+      }
+    },
+    "eu-wallet-post-deployment-assessment": {
+      "name": {
+        "en": "Study on how the wallet is used",
+        "es": "Estudio sobre el uso de la cartera"
+      },
+      "what": {
+        "en": "The Commission will study whether people use the wallet, whether it is available and whether it is easy to use.",
+        "es": "La Comisión estudiará si la gente usa la cartera, si está disponible y si es fácil de usar."
+      },
+      "now": {
+        "en": "It has two years from when the wallets are running. It is not yet known from which day this counts.",
+        "es": "Tiene dos años desde que las carteras estén en marcha. Todavía no se sabe qué día empieza a contar."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "There is no fine for the Commission. If it fails to act, another institution or a country can go to the Court of Justice of the EU.",
+        "es": "No hay multa para la Comisión. Si no actúa, otra institución o un país puede reclamar ante el Tribunal de Justicia de la UE."
+      }
+    },
+    "eu-remote-wallet-date-adjustments": {
+      "name": {
+        "en": "If the deadline falls on a holiday",
+        "es": "Si el plazo cae en festivo"
+      },
+      "what": {
+        "en": "The 24- and 36-month periods end on 24 December. When a period ends on a holiday, there may be rules that move it.",
+        "es": "Los plazos de 24 y 36 meses caen el 24 de diciembre. Cuando un plazo acaba en festivo puede haber reglas que lo muevan."
+      },
+      "now": {
+        "en": "It is open: it depends on each case and each country.",
+        "es": "Está abierto: hay que mirar cada caso y cada país."
+      },
+      "you": {
+        "en": "As a rule of thumb, go with 24 December.",
+        "es": "Para hacerte una idea, quédate con el 24 de diciembre."
+      },
+      "otherwise": {
+        "en": "At most, the deadline would move by a few days.",
+        "es": "Como mucho, el plazo se movería unos días."
+      }
+    },
+    "eu-language-differences-articles-49-and-51": {
+      "name": {
+        "en": "When the Spanish and English texts differ",
+        "es": "Cuando el español y el inglés no dicen lo mismo"
+      },
+      "what": {
+        "en": "EU laws are equally valid in every language, but on three points of the eIDAS reform the Spanish and English versions do not say exactly the same.",
+        "es": "Las leyes europeas valen igual en todos los idiomas, pero en tres puntos de la reforma de eIDAS la versión española y la inglesa no dicen exactamente lo mismo."
+      },
+      "now": {
+        "en": "Not clarified. Each page affected says what each language states.",
+        "es": "Sin aclarar. Cada ficha afectada dice qué pone en cada idioma."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "If there were a dispute, the courts compare all the versions and look at what the law aims for.",
+        "es": "Si hubiera un conflicto, los tribunales comparan todas las versiones y miran qué busca la norma."
+      },
+      "where": {
+        "en": "Across the EU. Only Spanish and English are compared here.",
+        "es": "En toda la UE. Aquí se comparan solo el español y el inglés."
+      }
+    },
+    "eu-business-wallets-regulation": {
+      "name": {
+        "en": "A digital wallet for businesses",
+        "es": "Una cartera digital para empresas"
+      },
+      "what": {
+        "en": "This is a proposal to create a digital wallet for businesses: identify themselves, sign and send official documents to any public body in the EU.",
+        "es": "Es una propuesta para crear una cartera digital de empresas: identificarse, firmar y mandar documentos oficiales a cualquier administración de la UE."
+      },
+      "now": {
+        "en": "Parliament and Council reached a political agreement on 11 December 2026. It still has to be adopted and published.",
+        "es": "El Parlamento y el Consejo llegaron a un acuerdo político el 11 de diciembre de 2026. Falta aprobarla y publicarla."
+      },
+      "you": {
+        "en": "Yes, if you run a company or are self-employed. There is nothing to do yet.",
+        "es": "Sí, si tienes una empresa o eres autónomo. Todavía no hay nada que hacer."
+      },
+      "otherwise": {
+        "en": "Until it is published, it binds nobody.",
+        "es": "Mientras no se publique, no obliga a nadie."
+      }
+    },
+    "eu-digital-omnibus-incident-reporting": {
+      "name": {
+        "en": "A single report for security incidents",
+        "es": "Un solo aviso para los incidentes de seguridad"
+      },
+      "what": {
+        "en": "This is a proposal for companies to report a security incident only once, through a single channel, instead of repeating it to several bodies.",
+        "es": "Es una propuesta para que las empresas avisen de un incidente de seguridad una sola vez, por una única vía, en lugar de repetirlo ante varios organismos."
+      },
+      "now": {
+        "en": "It is a proposal. It has not been adopted.",
+        "es": "Es una propuesta. No está aprobada."
+      },
+      "you": {
+        "en": "You do not have to do anything.",
+        "es": "No tienes que hacer nada."
+      },
+      "otherwise": {
+        "en": "Until it is adopted, the current reporting channels remain.",
+        "es": "Mientras no se apruebe, siguen las vías de aviso actuales."
+      }
+    }
+  }
+}

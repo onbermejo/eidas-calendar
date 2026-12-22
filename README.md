@@ -2,6 +2,11 @@
 
 A bilingual calendar of verifiable EU and Spanish dates for the European Digital Identity Wallet and trust services.
 Each milestone links to its official text and identifies the provision, affected parties, review date and status.
+Every date also has a short explanation for readers who are not lawyers: what it is, where it stands, whether it affects
+them, where it applies and what happens if it is not met.
+
+The home page has a month calendar, a table of all the years and the next date. The same dates are below as a list, which
+also works without JavaScript.
 
 It is an independent project, not linked to the European Commission or any public administration. The official texts
 prevail over anything shown here, and nothing here is legal advice.
@@ -41,6 +46,20 @@ address used in canonical links, the sitemap and the feeds. Git preserves each r
 The calendar covers every implementing act based on eIDAS since the 2024 reform, the dates those acts set and a
 selection of Spanish national rules. See the [source review](docs/source-review.md) for the date checks and limitations.
 
+## Plain explanations and countries
+
+[data/explanations.json](data/explanations.json) holds the plain texts in both languages, apart from the dataset. Rewording
+one does not change a calendar entry that people have already subscribed to, so it needs no new version.
+
+- `records` explains each deadline, application, end of a transition, hearing and undated item under its ID.
+  `highlight` puts a record first among the dates of the same day.
+- `acts` says what each act is about, for its publication and its entry into force, and `duties` what happens when it
+  is not met.
+
+[data/countries.json](data/countries.json) says where the wallet stands in each of the 27 Member States, with the source
+of each claim and the date of the check. The page of the wallet deadline shows it. The build stops when an explanation or
+a country is missing.
+
 ## Source check
 
 ```sh
@@ -54,6 +73,7 @@ The check asks the [EU Publications Office](https://publications.europa.eu/webap
 - a date in the official record or in the text of an act that no event covers
 - a recent EU document whose title mentions digital identity, trust services or business wallets
 - a new consolidated version of Law 6/2020, or a general provision in the BOE about the same subjects
+- a change of countries in the Commission's lists of certified and candidate wallets
 
 No date goes unexplained. Each one is either an event that cites the act or has a written reason in
 [data/source-watch.json](data/source-watch.json), which also lists the acts already reviewed. The check ends with 0 when

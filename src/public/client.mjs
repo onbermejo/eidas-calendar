@@ -1,4 +1,5 @@
 import { jurisdictionDate } from './dates.mjs';
+import { startExplorer } from './explorer.mjs';
 import { distance, selectDates } from './filters.mjs';
 
 const form = document.querySelector('.filters');
@@ -35,31 +36,40 @@ function refresh() {
   empty.hidden = matches.size > 0;
 }
 
+// A page left open overnight moves on to the new day.
+function followDay() {
+  const today = localToday();
+  if (today.EU === displayedDay.EU && today.ES === displayedDay.ES) return;
+  refresh();
+  redrawExplorer();
+}
+
 form.addEventListener('submit', (event) => event.preventDefault());
 form.addEventListener('input', refresh);
 form.addEventListener('reset', () => setTimeout(refresh, 0));
 window.addEventListener('pageshow', refresh);
 document.addEventListener('visibilitychange', () => {
-  if (!document.hidden) refresh();
+  if (!document.hidden) followDay();
 });
 refresh();
 form.hidden = false;
-setInterval(() => {
-  const today = localToday();
-  if (today.EU !== displayedDay.EU || today.ES !== displayedDay.ES) refresh();
-}, 60_000);
+const redrawExplorer = startExplorer(rows, localToday);
+if (location.hash === '#calendar') document.querySelector('#calendar').scrollIntoView();
+setInterval(followDay, 60_000);
 
 const choice = document.querySelector('[data-feed]');
 const download = document.querySelector('[data-feed-download]');
 const subscription = document.querySelector('[data-subscription]');
 const address = subscription.querySelector('input');
 const open = subscription.querySelector('[data-open-feed]');
+const google = subscription.querySelector('[data-google-feed]');
 const status = subscription.querySelector('[role="status"]');
 
 function chooseFeed() {
   download.href = choice.value;
   address.value = download.href;
   open.href = download.href.replace(/^https?:/, 'webcal:');
+  google.href = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(open.href);
   status.textContent = '';
 }
 choice.addEventListener('change', chooseFeed);

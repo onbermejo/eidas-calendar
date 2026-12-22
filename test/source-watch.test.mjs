@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { celexOf, gazetteItems, laterDates, plainText, review } from '../src/source-watch.mjs';
+import { celexOf, gazetteItems, laterDates, listedCountries, plainText, review } from '../src/source-watch.mjs';
 
 const source = (celex) => ({ type: 'law', url: { en: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A' + encodeURIComponent(celex) } });
 const known = 'This act was published. It shall apply from 1 March 2031.';
@@ -53,6 +53,19 @@ test('reports corrections, documents, BOE updates and general provisions once', 
   input.reviewed.documents = ['32030R0001R(01)', '52030PC0001', 'BOE-A-2030-7'];
   input.reviewed.law.updated = input.law.updated;
   assert.deepEqual(messages(input), []);
+});
+
+test('reports a change in the lists of wallets', () => {
+  const list = (codes) => 'e30.' + Buffer.from(JSON.stringify({ LoCW: { ListAndSchemeInformation: {}, ...codes && { CertifiedWalletList: codes.map((CountryCode) => ({ CountryCode })) } } })).toString('base64url') + '.x';
+  assert.deepEqual(listedCountries(list()), []);
+  assert.deepEqual(listedCountries(list(['FI', 'ES'])), ['ES', 'FI']);
+  assert.throws(() => listedCountries('<html></html>'), /unknown format/);
+  const input = sample();
+  input.reviewed.wallets = { certified: [], candidates: ['ES', 'FI'] };
+  input.wallets = { certified: [], candidates: ['ES', 'FI'] };
+  assert.deepEqual(messages(input), []);
+  input.wallets.certified = ['ES'];
+  assert.match(messages(input).join(), /list of certified wallets has changed: ES/);
 });
 
 test('an incomplete answer stops the check', () => {
